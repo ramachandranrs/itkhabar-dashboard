@@ -1,16 +1,16 @@
 {
-  "updated": "2026-12-01T07:08:48.441893+00:00",
-  "updated_display": "01 Dec 2026, 07:08 UTC",
+  "updated": "2026-12-01T12:00:06.611832+00:00",
+  "updated_display": "01 Dec 2026, 12:00 UTC",
   "prices": {
     "TCS": {
-      "price": 2583.4,
-      "display": "\u20b92,583",
-      "change": -0.6
+      "price": 2625.1,
+      "display": "\u20b92,625",
+      "change": 1.0
     },
     "INFY": {
-      "price": 1165.1,
-      "display": "\u20b91,165",
-      "change": -1.6
+      "price": 1176.7,
+      "display": "\u20b91,177",
+      "change": -0.7
     },
     "CTSH": {
       "price": 63.39,
@@ -18,39 +18,39 @@
       "change": -0.0
     },
     "HCLT": {
-      "price": 1427.2,
-      "display": "\u20b91,427",
-      "change": -0.5
+      "price": 1433.6,
+      "display": "\u20b91,434",
+      "change": -0.1
     },
     "WIPRO": {
-      "price": 193.9,
-      "display": "\u20b9194",
-      "change": 0.2
+      "price": 195.68,
+      "display": "\u20b9196",
+      "change": 1.1
     },
     "TECHM": {
-      "price": 916.4,
-      "display": "\u20b9916",
-      "change": -3.6
+      "price": 924.45,
+      "display": "\u20b9924",
+      "change": -2.7
     },
     "LTIM": {
-      "price": 4340.9,
-      "display": "\u20b94,341",
-      "change": -0.9
+      "price": 4365.0,
+      "display": "\u20b94,365",
+      "change": -0.3
     },
     "MPHL": {
-      "price": 2442.6,
-      "display": "\u20b92,443",
-      "change": 0.1
+      "price": 2468.0,
+      "display": "\u20b92,468",
+      "change": 1.0
     },
     "PSYS": {
-      "price": 6271.5,
-      "display": "\u20b96,272",
-      "change": -0.8
+      "price": 6290.0,
+      "display": "\u20b96,290",
+      "change": -2.4
     },
     "COFG": {
-      "price": 2054.5,
-      "display": "\u20b92,054",
-      "change": -2.2
+      "price": 2082.0,
+      "display": "\u20b92,082",
+      "change": -0.9
     },
     "ACN": {
       "price": 238.35,
@@ -58,14 +58,14 @@
       "change": -1.4
     },
     "CAP": {
-      "price": 121.75,
-      "display": "\u20ac122",
-      "change": 0.6
+      "price": 120.0,
+      "display": "\u20ac120",
+      "change": 0.4
     },
     "ATOS": {
-      "price": 22.34,
-      "display": "\u20ac22.34",
-      "change": 6.1
+      "price": 22.38,
+      "display": "\u20ac22.38",
+      "change": 0.2
     },
     "DXC": {
       "price": 14.99,
@@ -80,24 +80,24 @@
   },
   "indices": {
     "SENSEX": {
-      "value": 84668.64,
-      "change": -0.41
+      "value": 84483.08,
+      "change": -0.63
     },
     "NIFTY_IT": {
-      "value": 32969.65,
-      "change": -1.42
+      "value": 33293.75,
+      "change": -0.45
     },
     "SP500": {
       "value": 7344.73,
       "change": 0.65
     },
     "USD_INR": {
-      "value": 91.93,
-      "change": -1.13
+      "value": 92.51,
+      "change": -0.51
     },
     "EUR_INR": {
-      "value": 100.14,
-      "change": 1.38
+      "value": 101.0,
+      "change": 2.25
     }
   },
   "historical": {
@@ -170,7 +170,7 @@
         2640.0,
         2572.0,
         2600.0,
-        2583.0
+        2625.0
       ],
       "dl": [
         "Nov 11",
@@ -308,7 +308,7 @@
         1183.0,
         1151.0,
         1184.0,
-        1165.0
+        1177.0
       ],
       "dl": [
         "Nov 11",
@@ -582,7 +582,7 @@
         1469.0,
         1424.0,
         1435.0,
-        1427.0
+        1434.0
       ],
       "dl": [
         "Nov 11",
@@ -720,7 +720,7 @@
         197.0,
         192.0,
         194.0,
-        194.0
+        196.0
       ],
       "dl": [
         "Nov 11",
@@ -858,7 +858,7 @@
         927.0,
         907.0,
         950.0,
-        916.0
+        924.0
       ],
       "dl": [
         "Nov 11",
@@ -996,7 +996,7 @@
         4407.0,
         4320.0,
         4379.0,
-        4341.0
+        4365.0
       ],
       "dl": [
         "Nov 11",
@@ -1133,7 +1133,8 @@
         2533.0,
         2510.0,
         2441.0,
-        2443.0
+        2444.0,
+        2468.0
       ],
       "dl": [
         "Nov 11",
@@ -1148,6 +1149,7 @@
         "Nov 25",
         "Nov 26",
         "Nov 27",
+        "Nov 30",
         "Dec 1"
       ],
       "mp": [
@@ -1269,7 +1271,8 @@
         6120.0,
         6200.0,
         6320.0,
-        6272.0
+        6442.0,
+        6290.0
       ],
       "dl": [
         "Nov 11",
@@ -1284,6 +1287,7 @@
         "Nov 25",
         "Nov 26",
         "Nov 27",
+        "Nov 30",
         "Dec 1"
       ],
       "mp": [
@@ -1406,7 +1410,7 @@
         2000.0,
         2071.0,
         2100.0,
-        2054.0
+        2082.0
       ],
       "dl": [
         "Nov 11",
@@ -1679,7 +1683,9 @@
         120.0,
         120.0,
         121.0,
-        122.0
+        122.0,
+        120.0,
+        120.0
       ],
       "dl": [
         "Nov 11",
@@ -1694,7 +1700,9 @@
         "Nov 24",
         "Nov 25",
         "Nov 26",
-        "Nov 27"
+        "Nov 27",
+        "Nov 30",
+        "Dec 1"
       ],
       "mp": [
         176.0,
@@ -1815,6 +1823,8 @@
         21.0,
         20.0,
         21.0,
+        22.0,
+        22.0,
         22.0
       ],
       "dl": [
@@ -1830,7 +1840,9 @@
         "Nov 24",
         "Nov 25",
         "Nov 26",
-        "Nov 27"
+        "Nov 27",
+        "Nov 30",
+        "Dec 1"
       ],
       "mp": [
         524.0,
@@ -2176,13 +2188,31 @@
       "url": "https://www.business-standard.com/markets/news/tech-mahindra-trades-ex-bonus-interarch-building-solutions-turns-ex-split-126113000315_1.html"
     },
     {
-      "time": "2026-11-30 01:08",
-      "tk": "TCS",
-      "src": "BusinessLine",
-      "cat": "ANALYST",
-      "hl": "Sensex today | Stock Market Live: Stock to buy today: TCS",
-      "detail": "Sensex, Nifty, Share Prices Live: The stock of TCS (Tata Consultancy Services) has been in a downtrend since early last year. But the price action since June this year shows that the bears have lost momentum. The chart shows the formation of a double-bottom c\u2026",
-      "url": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-30-november-2026/article71757997.ece"
+      "time": "2026-11-30 11:40",
+      "tk": "ACN",
+      "src": "Crypto Briefing",
+      "cat": "AI",
+      "hl": "Volkswagen and Accenture reportedly in talks to form AI-driven engineering joint venture",
+      "detail": "The joint venture could accelerate AI integration in automotive design, potentially reshaping industry standards and competitive dynamics.\nThe post Volkswagen and Accenture reportedly in talks to form AI-driven engineering joint venture appeared first on Cryp\u2026",
+      "url": "https://cryptobriefing.com/volkswagen-accenture-ai-engineering-joint-venture/"
+    },
+    {
+      "time": "2026-11-30 10:30",
+      "tk": "Sector",
+      "src": "The Times of India",
+      "cat": "AI",
+      "hl": "How BPM 3.0 is Leveraging AI to evolve and transform | Nasscom | The Economic Times",
+      "detail": "Business Process Management (BPM) is moving from a cost-arbitrage outsourcing model to a key driver of customer experience, digital transformation, analytics, automation, and artificial intelligence. In a podcast hosted by The Economic Times in collaboration \u2026",
+      "url": "https://economictimes.indiatimes.com/industry/services/consultancy-/-audit/how-bpm-3-0-is-leveraging-ai-to-evolve-and-transform-nasscom-the-economic-times/videoshow/136291591.cms"
+    },
+    {
+      "time": "2026-11-30 08:34",
+      "tk": "ACN",
+      "src": "Biztoc.com",
+      "cat": "AI",
+      "hl": "Auchan Retail, Accenture and Vusion Reinvent Everyday Store Operations with AI",
+      "detail": "With its next-generation hypermarket in Bordeaux-Bouliac, Auchan Retail is taking a new step in transforming its model. Together with Accenture and Vusion, the retailer is testing at scale technologies that simplify employees' day-to-day work, optimize shelf \u2026",
+      "url": "https://biztoc.com/x/6a72055331cd7fe7"
     },
     {
       "time": "2026-11-30 06:47",
@@ -2192,6 +2222,15 @@
       "hl": "Clariant to become a global Consumer Solutions leader through the acquisition of Ashland and the divestment of Adsorbents",
       "detail": "AD HOC ANNOUNCEMENT PURSUANT TO ART. 53 LR\n- Clariant to acquire Ashland in an all-cash transaction for USD 74 per share, implying an enterprise value of USD 4.7 billion representing an enterprise value / LTM Q3 2026 EBITDA multiple of 12.1x pre synergies and\u2026",
       "url": "https://biztoc.com/x/378c6323140a5ea6"
+    },
+    {
+      "time": "2026-11-30 07:16",
+      "tk": "COFG",
+      "src": "BusinessLine",
+      "cat": "DEAL",
+      "hl": "Meesho, Coforge, LIC, Adani Green Energy shares in focus as MSCI November rejig takes effect",
+      "detail": "All four stocks gained during the session, supported by expectations of passive fund inflows following their inclusion in the index.",
+      "url": "https://www.thehindubusinessline.com/markets/meesho-coforge-lic-adani-green-energy-shares-in-focus-as-msci-november-rejig-takes-effect/article71760128.ece"
     },
     {
       "time": "2026-11-30 00:30",
@@ -3078,9 +3117,9 @@
   },
   "forex_rates": {
     "USD": 1.0,
-    "EUR": 1.089443,
-    "JPY": 0.006253,
-    "CAD": 0.701311,
-    "INR": 0.010878
+    "EUR": 1.092299,
+    "JPY": 0.006258,
+    "CAD": 0.701366,
+    "INR": 0.01081
   }
 }
