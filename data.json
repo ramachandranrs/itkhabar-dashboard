@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-02T14:00:10.550120+00:00",
-  "updated_display": "02 Dec 2026, 14:00 UTC",
+  "updated": "2026-12-02T18:22:59.392420+00:00",
+  "updated_display": "02 Dec 2026, 18:22 UTC",
   "prices": {
     "TCS": {
       "price": 2522.3,
@@ -13,9 +13,9 @@
       "change": -1.8
     },
     "CTSH": {
-      "price": 62.7,
-      "display": "$62.70",
-      "change": -1.1
+      "price": 63.56,
+      "display": "$63.56",
+      "change": 1.4
     },
     "HCLT": {
       "price": 1395.0,
@@ -53,29 +53,29 @@
       "change": -0.9
     },
     "ACN": {
-      "price": 227.66,
-      "display": "$228",
-      "change": -4.5
+      "price": 232.69,
+      "display": "$233",
+      "change": 2.2
     },
     "CAP": {
-      "price": 120.55,
+      "price": 121.4,
       "display": "\u20ac121",
-      "change": 0.7
+      "change": 1.4
     },
     "ATOS": {
-      "price": 21.78,
-      "display": "\u20ac21.78",
-      "change": -2.0
+      "price": 22.4,
+      "display": "\u20ac22.40",
+      "change": 0.8
     },
     "DXC": {
-      "price": 14.71,
-      "display": "$14.71",
-      "change": -1.9
+      "price": 14.82,
+      "display": "$14.82",
+      "change": 0.7
     },
     "GIB": {
-      "price": 82.42,
-      "display": "$82.42",
-      "change": -0.1
+      "price": 83.14,
+      "display": "$83.14",
+      "change": 0.9
     }
   },
   "indices": {
@@ -88,16 +88,16 @@
       "change": -2.24
     },
     "SP500": {
-      "value": 7404.2,
-      "change": 0.81
+      "value": 7420.8,
+      "change": 0.22
     },
     "USD_INR": {
-      "value": 92.98,
-      "change": 0.77
+      "value": 92.97,
+      "change": 0.76
     },
     "EUR_INR": {
-      "value": 101.04,
-      "change": 0.65
+      "value": 100.95,
+      "change": 0.56
     }
   },
   "historical": {
@@ -445,7 +445,8 @@
         63.0,
         63.0,
         63.0,
-        63.0
+        63.0,
+        64.0
       ],
       "dl": [
         "Nov 12",
@@ -460,7 +461,8 @@
         "Nov 25",
         "Nov 27",
         "Nov 30",
-        "Dec 1"
+        "Dec 1",
+        "Dec 2"
       ],
       "mp": [
         71.0,
@@ -1547,7 +1549,8 @@
         240.0,
         242.0,
         238.0,
-        228.0
+        228.0,
+        233.0
       ],
       "dl": [
         "Nov 12",
@@ -1562,7 +1565,8 @@
         "Nov 25",
         "Nov 27",
         "Nov 30",
-        "Dec 1"
+        "Dec 1",
+        "Dec 2"
       ],
       "mp": [
         331.0,
@@ -1963,6 +1967,7 @@
         15.0,
         15.0,
         15.0,
+        15.0,
         15.0
       ],
       "dl": [
@@ -1978,7 +1983,8 @@
         "Nov 25",
         "Nov 27",
         "Nov 30",
-        "Dec 1"
+        "Dec 1",
+        "Dec 2"
       ],
       "mp": [
         23.0,
@@ -2099,7 +2105,8 @@
         83.0,
         84.0,
         82.0,
-        82.0
+        82.0,
+        83.0
       ],
       "dl": [
         "Nov 12",
@@ -2114,7 +2121,8 @@
         "Nov 25",
         "Nov 27",
         "Nov 30",
-        "Dec 1"
+        "Dec 1",
+        "Dec 2"
       ],
       "mp": [
         106.0,
@@ -2170,6 +2178,123 @@
   },
   "news": [
     {
+      "time": "2026-12-01 17:43",
+      "tk": "WIPRO",
+      "src": "BusinessLine",
+      "cat": "MACRO",
+      "hl": "Scaler turns to Wipro\u2019s 10.47-lakh sq ft B vacant campuses for university expansion",
+      "detail": "Scaler leases Wipro\u2019s vacant EC-2/EC-3 campuses for a 30-year university, signaling a shift from IT offices to edtech campuses.",
+      "url": "https://www.thehindubusinessline.com/info-tech/scaler-turns-to-wipros-1047-lakh-sq-ft-b-vacant-campuses-for-university-expansion/article71765277.ece"
+    },
+    {
+      "time": "2026-12-01 16:18",
+      "tk": "Sector",
+      "src": "BusinessLine",
+      "cat": "RESULTS",
+      "hl": "Share of revenue from top clients dips for Indian IT services players",
+      "detail": "Indian IT giants see declining revenue reliance on top clients as AI boosts smaller deals and enterprises curb tech spend.",
+      "url": "https://www.thehindubusinessline.com/info-tech/share-of-revenue-from-top-clients-dips-for-indian-it-services-players/article71765256.ece"
+    },
+    {
+      "time": "2026-12-01 15:24",
+      "tk": "TCS",
+      "src": "The Times of India",
+      "cat": "DEAL",
+      "hl": "Ramgarh College principal among two to secure patent for cyberattack prevention system",
+      "detail": "Ramgarh College principal Bimal Kumar Mishra and TCS engineer Prafful Mishra win South African patent for AI-blockchain e-commerce cyberattack prevention system.",
+      "url": "https://timesofindia.indiatimes.com/city/ranchi/ramgarh-college-principal-among-two-to-secure-patent-for-cyberattack-prevention-system/articleshow/136338237.cms"
+    },
+    {
+      "time": "2026-12-01 14:52",
+      "tk": "TCS",
+      "src": "Livemint",
+      "cat": "ANALYST",
+      "hl": "Car buyers alert: How to claim a 1% TCS refund on vehicles priced above \u20b910 lakh through income tax returns",
+      "detail": "A refund may be due if the TCS collected exceeds your final tax liability.",
+      "url": "https://www.livemint.com/money/personal-finance/car-buyers-alert-how-to-claim-a-1-tcs-refund-on-vehicles-priced-above-10-lakh-through-income-tax-returns-11796134826495.html"
+    },
+    {
+      "time": "2026-12-01 18:20",
+      "tk": "CTSH",
+      "src": "The Times of India",
+      "cat": "DEAL",
+      "hl": "Tamil Nadu IT Campus Hiring Drops 20% as AI Reshapes Placements",
+      "detail": "The bulk-hiring model has changed, with IT companies now looking for candidates with higher-order skills, says Ramkumar Ramamoorthy, partner at Catalincs and former CMD of Cognizant India. He has served on the governing bodies of several universities and bodi\u2026",
+      "url": "https://timesofindia.indiatimes.com/city/chennai/tamil-nadu-it-campus-hiring-drops-20-as-ai-reshapes-placements/articleshow/136344901.cms"
+    },
+    {
+      "time": "2026-12-01 15:23",
+      "tk": "LTIM",
+      "src": "Pypi.org",
+      "cat": "AI",
+      "hl": "memtomem-stm 0.8.0",
+      "detail": "MCP proxy for AI agents: compresses and caches tool responses, and surfaces relevant memories from memtomem LTM",
+      "url": "https://pypi.org/project/memtomem-stm/0.8.0/"
+    },
+    {
+      "time": "2026-12-01 07:36",
+      "tk": "MPHL",
+      "src": "Livemint",
+      "cat": "RESULTS",
+      "hl": "Mphasis employees pay the price for weak margins",
+      "detail": "Mphasis withholds employee variable pay as margin pressures mount, making it the first large IT services firm to explicitly link the payout decision to weak profitability.",
+      "url": "https://www.livemint.com/companies/news/mphasis-withholds-variable-pay-for-all-employees-margin-pressure-11796063462656.html"
+    },
+    {
+      "time": "2026-12-01 05:46",
+      "tk": "INFY",
+      "src": "BusinessLine",
+      "cat": "RESULTS",
+      "hl": "IT stocks in focus: Nomura sees FY28 IT revenue growth outpacing FY27, favours mid-caps",
+      "detail": "Except OFSS, all constituents traded in negative territory, with heavyweight stocks Tech Mahindra, TCS and Infosys emerging as the top losers",
+      "url": "https://www.thehindubusinessline.com/markets/it-stocks-in-focus-nomura-sees-fy28-it-revenue-growth-outpacing-fy27-favours-mid-caps/article71763981.ece"
+    },
+    {
+      "time": "2026-12-01 05:33",
+      "tk": "TECHM",
+      "src": "Business Standard",
+      "cat": "DEAL",
+      "hl": "Nifty IT falls 2% as rupee, AI rally weigh on sentiment; TechM top loser",
+      "detail": "Sharp appreciation of the rupee against the US dollar, with the exchange rate moving below 93 per dollar, has emerged as a significant headwind for Indian IT exporters.",
+      "url": "https://www.business-standard.com/markets/news/nifty-it-falls-2-as-rupee-ai-rally-weigh-on-sentiment-techm-top-loser-126120100253_1.html"
+    },
+    {
+      "time": "2026-12-01 03:48",
+      "tk": "LTIM",
+      "src": "Economictimes.com",
+      "cat": "ANALYST",
+      "hl": "Nomura upgrades 3 IT stocks to Buy, sees attractive sector valuations and faster growth in midcaps in 2027. Here\u2019s why",
+      "detail": "Nomura has upgraded LTM, eClerx Services and IKS Health to Buy, citing attractive valuations and improving IT sector growth prospects over the next 12\u201318 months. The brokerage believes AI disruption fears are overstated, expects midcaps to outperform largecap\u2026",
+      "url": "https://m.economictimes.com/markets/stocks/news/nomura-upgrades-3-it-stocks-to-buy-sees-attractive-sector-valuations-and-faster-growth-in-midcaps-in-2027-heres-why/articleshow/136312884.cms"
+    },
+    {
+      "time": "2026-12-01 02:22",
+      "tk": "COFG",
+      "src": "Business Standard",
+      "cat": "ANALYST",
+      "hl": "ITC, Coforge: Kotak Neo's Shrikant Chouhan sees value in two stocks",
+      "detail": "Stocks to buy today: Shrikant Chouhan of Kotak Neo has shared a bullish view on two stocks -- ITC Ltd and Coforge.",
+      "url": "https://www.business-standard.com/markets/news/stocks-to-buy-today-itc-coforge-kotak-neo-s-shrikant-chouhan-sees-value-in-two-stocks-126120100092_1.html"
+    },
+    {
+      "time": "2026-12-01 07:41",
+      "tk": "Sector",
+      "src": "The Times of India",
+      "cat": "AI",
+      "hl": "Trump\u2019s US visa curbs push tech firms to shift more work to India as H-1B sponsorship comes under scrutiny, but returning IT sector workers and AI adoption could limit the boost to local hiring",
+      "detail": "The country\u2019s well-established global capability centre (GCC) ecosystem also gives multinational companies a ready platform for shifting work to India. However, a rise in overseas work may not lead to a proportionate increase in recruitment, as companies coul\u2026",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/trumps-us-visa-curbs-push-tech-firms-to-shift-more-work-to-india-as-h-1b-sponsorship-comes-under-scrutiny-but-returning-it-sector-workers-and-ai-adoption-could-limit-the-boost-to-local-hiring/articleshow/136316278.cms"
+    },
+    {
+      "time": "2026-11-30 14:59",
+      "tk": "Sector",
+      "src": "The Times of India",
+      "cat": "MACRO",
+      "hl": "India\u2019s tech job openings surge 29% in 2026, led by IT cos: Report",
+      "detail": "India\u2019s tech job openings to hit 134,000 in Dec 2026, up 29% YoY, led by IT services (77,000) and GCCs (20,000), says Xpheno.",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/indias-tech-job-openings-surge-29-in-2026-led-by-it-cos-report/articleshow/136300150.cms"
+    },
+    {
       "time": "2026-12-01 12:31",
       "tk": "WIPRO",
       "src": "Livemint",
@@ -2186,78 +2311,6 @@
       "hl": "Why trust is the new litmus test of AI-led BPM",
       "detail": "On the fourth episode of the Economic Times x Nasscom podcast series, industry leaders demystified what the intelligent era of BPM means and why reliable data, humans in the loop and accountable leadership hold the key to building trust.",
       "url": "https://m.economictimes.com/industry/services/consultancy-/-audit/why-trust-is-the-new-litmus-test-of-ai-led-bpm/articleshow/136324264.cms"
-    },
-    {
-      "time": "2026-12-01 07:41",
-      "tk": "Sector",
-      "src": "The Times of India",
-      "cat": "AI",
-      "hl": "Trump\u2019s US visa curbs push tech firms to shift more work to India as H-1B sponsorship comes under scrutiny, but returning IT sector workers and AI adoption could limit the boost to local hiring",
-      "detail": "The country\u2019s well-established global capability centre (GCC) ecosystem also gives multinational companies a ready platform for shifting work to India. However, a rise in overseas work may not lead to a proportionate increase in recruitment, as companies coul\u2026",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/trumps-us-visa-curbs-push-tech-firms-to-shift-more-work-to-india-as-h-1b-sponsorship-comes-under-scrutiny-but-returning-it-sector-workers-and-ai-adoption-could-limit-the-boost-to-local-hiring/articleshow/136316278.cms"
-    },
-    {
-      "time": "2026-12-01 05:48",
-      "tk": "CTSH",
-      "src": "Yahoo Entertainment",
-      "cat": "DEAL",
-      "hl": "Braves agree to contract with ex-Cardinals, Brewers reliever",
-      "detail": "With MLB teams being cognizant of the impending lockout on Tuesday night at 11:59 PM E.T. once the current collective bargaining agreement expires, they are conducting their business quickly to set themselves up for next season. The Atlanta Braves, to that en\u2026",
-      "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_16fca03c-6e68-4029-9526-e9b3294abd2a"
-    },
-    {
-      "time": "2026-12-01 05:46",
-      "tk": "INFY",
-      "src": "BusinessLine",
-      "cat": "RESULTS",
-      "hl": "IT stocks in focus: Nomura sees FY28 IT revenue growth outpacing FY27, favours mid-caps",
-      "detail": "Except OFSS, all constituents traded in negative territory, with heavyweight stocks Tech Mahindra, TCS and Infosys emerging as the top losers",
-      "url": "https://www.thehindubusinessline.com/markets/it-stocks-in-focus-nomura-sees-fy28-it-revenue-growth-outpacing-fy27-favours-mid-caps/article71763981.ece"
-    },
-    {
-      "time": "2026-12-01 03:48",
-      "tk": "LTIM",
-      "src": "Economictimes.com",
-      "cat": "ANALYST",
-      "hl": "Nomura upgrades 3 IT stocks to Buy, sees attractive sector valuations and faster growth in midcaps in 2027. Here\u2019s why",
-      "detail": "Nomura has upgraded LTM, eClerx Services and IKS Health to Buy, citing attractive valuations and improving IT sector growth prospects over the next 12\u201318 months. The brokerage believes AI disruption fears are overstated, expects midcaps to outperform largecap\u2026",
-      "url": "https://m.economictimes.com/markets/stocks/news/nomura-upgrades-3-it-stocks-to-buy-sees-attractive-sector-valuations-and-faster-growth-in-midcaps-in-2027-heres-why/articleshow/136312884.cms"
-    },
-    {
-      "time": "2026-12-01 07:36",
-      "tk": "MPHL",
-      "src": "Livemint",
-      "cat": "RESULTS",
-      "hl": "Mphasis employees pay the price for weak margins",
-      "detail": "Mphasis withholds employee variable pay as margin pressures mount, making it the first large IT services firm to explicitly link the payout decision to weak profitability.",
-      "url": "https://www.livemint.com/companies/news/mphasis-withholds-variable-pay-for-all-employees-margin-pressure-11796063462656.html"
-    },
-    {
-      "time": "2026-12-01 05:33",
-      "tk": "TECHM",
-      "src": "Business Standard",
-      "cat": "DEAL",
-      "hl": "Nifty IT falls 2% as rupee, AI rally weigh on sentiment; TechM top loser",
-      "detail": "Sharp appreciation of the rupee against the US dollar, with the exchange rate moving below 93 per dollar, has emerged as a significant headwind for Indian IT exporters.",
-      "url": "https://www.business-standard.com/markets/news/nifty-it-falls-2-as-rupee-ai-rally-weigh-on-sentiment-techm-top-loser-126120100253_1.html"
-    },
-    {
-      "time": "2026-12-01 02:22",
-      "tk": "COFG",
-      "src": "Business Standard",
-      "cat": "ANALYST",
-      "hl": "ITC, Coforge: Kotak Neo's Shrikant Chouhan sees value in two stocks",
-      "detail": "Stocks to buy today: Shrikant Chouhan of Kotak Neo has shared a bullish view on two stocks -- ITC Ltd and Coforge.",
-      "url": "https://www.business-standard.com/markets/news/stocks-to-buy-today-itc-coforge-kotak-neo-s-shrikant-chouhan-sees-value-in-two-stocks-126120100092_1.html"
-    },
-    {
-      "time": "2026-11-30 14:59",
-      "tk": "Sector",
-      "src": "The Times of India",
-      "cat": "MACRO",
-      "hl": "India\u2019s tech job openings surge 29% in 2026, led by IT cos: Report",
-      "detail": "India\u2019s tech job openings to hit 134,000 in Dec 2026, up 29% YoY, led by IT services (77,000) and GCCs (20,000), says Xpheno.",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/indias-tech-job-openings-surge-29-in-2026-led-by-it-cos-report/articleshow/136300150.cms"
     }
   ],
   "quarterly": {
@@ -3135,9 +3188,9 @@
   },
   "forex_rates": {
     "USD": 1.0,
-    "EUR": 1.085541,
-    "JPY": 0.006201,
-    "CAD": 0.701425,
-    "INR": 0.010755
+    "EUR": 1.084363,
+    "JPY": 0.006218,
+    "CAD": 0.702839,
+    "INR": 0.010756
   }
 }
