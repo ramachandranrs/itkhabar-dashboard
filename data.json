@@ -1,16 +1,16 @@
 {
-  "updated": "2026-12-02T08:39:06.555457+00:00",
-  "updated_display": "02 Dec 2026, 08:39 UTC",
+  "updated": "2026-12-02T14:00:10.550120+00:00",
+  "updated_display": "02 Dec 2026, 14:00 UTC",
   "prices": {
     "TCS": {
-      "price": 2527.0,
-      "display": "\u20b92,527",
-      "change": -3.7
+      "price": 2522.3,
+      "display": "\u20b92,522",
+      "change": -3.9
     },
     "INFY": {
-      "price": 1151.1,
-      "display": "\u20b91,151",
-      "change": -2.2
+      "price": 1156.0,
+      "display": "\u20b91,156",
+      "change": -1.8
     },
     "CTSH": {
       "price": 62.7,
@@ -18,39 +18,39 @@
       "change": -1.1
     },
     "HCLT": {
-      "price": 1389.6,
-      "display": "\u20b91,390",
-      "change": -3.1
-    },
-    "WIPRO": {
-      "price": 192.33,
-      "display": "\u20b9192",
-      "change": -1.7
-    },
-    "TECHM": {
-      "price": 904.1,
-      "display": "\u20b9904",
-      "change": -2.2
-    },
-    "LTIM": {
-      "price": 4218.3,
-      "display": "\u20b94,218",
-      "change": -3.4
-    },
-    "MPHL": {
-      "price": 2400.9,
-      "display": "\u20b92,401",
+      "price": 1395.0,
+      "display": "\u20b91,395",
       "change": -2.7
     },
-    "PSYS": {
-      "price": 6171.0,
-      "display": "\u20b96,171",
+    "WIPRO": {
+      "price": 193.02,
+      "display": "\u20b9193",
+      "change": -1.4
+    },
+    "TECHM": {
+      "price": 906.5,
+      "display": "\u20b9906",
       "change": -1.9
     },
+    "LTIM": {
+      "price": 4234.0,
+      "display": "\u20b94,234",
+      "change": -3.0
+    },
+    "MPHL": {
+      "price": 2424.5,
+      "display": "\u20b92,424",
+      "change": -1.8
+    },
+    "PSYS": {
+      "price": 6183.0,
+      "display": "\u20b96,183",
+      "change": -1.7
+    },
     "COFG": {
-      "price": 2054.3,
-      "display": "\u20b92,054",
-      "change": -1.3
+      "price": 2063.0,
+      "display": "\u20b92,063",
+      "change": -0.9
     },
     "ACN": {
       "price": 227.66,
@@ -58,14 +58,14 @@
       "change": -4.5
     },
     "CAP": {
-      "price": 119.75,
-      "display": "\u20ac120",
-      "change": 0.0
+      "price": 120.55,
+      "display": "\u20ac121",
+      "change": 0.7
     },
     "ATOS": {
-      "price": 21.64,
-      "display": "\u20ac21.64",
-      "change": -2.6
+      "price": 21.78,
+      "display": "\u20ac21.78",
+      "change": -2.0
     },
     "DXC": {
       "price": 14.71,
@@ -80,24 +80,24 @@
   },
   "indices": {
     "SENSEX": {
-      "value": 83457.76,
-      "change": -1.21
+      "value": 83630.69,
+      "change": -1.01
     },
     "NIFTY_IT": {
-      "value": 32454.85,
-      "change": -2.52
+      "value": 32547.25,
+      "change": -2.24
     },
     "SP500": {
       "value": 7404.2,
       "change": 0.81
     },
     "USD_INR": {
-      "value": 93.18,
-      "change": 0.98
+      "value": 92.98,
+      "change": 0.77
     },
     "EUR_INR": {
-      "value": 101.24,
-      "change": 0.85
+      "value": 101.04,
+      "change": 0.65
     }
   },
   "historical": {
@@ -170,7 +170,7 @@
         2572.0,
         2600.0,
         2625.0,
-        2527.0
+        2522.0
       ],
       "dl": [
         "Nov 12",
@@ -308,7 +308,7 @@
         1151.0,
         1184.0,
         1177.0,
-        1151.0
+        1156.0
       ],
       "dl": [
         "Nov 12",
@@ -582,7 +582,7 @@
         1424.0,
         1435.0,
         1434.0,
-        1390.0
+        1395.0
       ],
       "dl": [
         "Nov 12",
@@ -720,7 +720,7 @@
         192.0,
         194.0,
         196.0,
-        192.0
+        193.0
       ],
       "dl": [
         "Nov 12",
@@ -858,7 +858,7 @@
         907.0,
         950.0,
         924.0,
-        904.0
+        906.0
       ],
       "dl": [
         "Nov 12",
@@ -996,7 +996,7 @@
         4320.0,
         4379.0,
         4365.0,
-        4218.0
+        4234.0
       ],
       "dl": [
         "Nov 12",
@@ -1134,7 +1134,7 @@
         2441.0,
         2444.0,
         2468.0,
-        2400.0
+        2424.0
       ],
       "dl": [
         "Nov 12",
@@ -1272,7 +1272,7 @@
         6320.0,
         6442.0,
         6290.0,
-        6170.0
+        6183.0
       ],
       "dl": [
         "Nov 12",
@@ -1410,7 +1410,7 @@
         2071.0,
         2100.0,
         2082.0,
-        2054.0
+        2063.0
       ],
       "dl": [
         "Nov 12",
@@ -1685,7 +1685,7 @@
         122.0,
         120.0,
         120.0,
-        120.0
+        121.0
       ],
       "dl": [
         "Nov 12",
@@ -2170,6 +2170,24 @@
   },
   "news": [
     {
+      "time": "2026-12-01 12:31",
+      "tk": "WIPRO",
+      "src": "Livemint",
+      "cat": "DEAL",
+      "hl": "Wipro rents out Bengaluru's Electronic City campus space to InterviewBit",
+      "detail": "Wipro has leased about 1 million sq. ft of its Electronic City campus to InterviewBit in a 30-year deal worth roughly  \u20b91,680 crore in rental income. The agreement signals how IT firms are increasingly monetizing older campuses while educational institutions \u2026",
+      "url": "https://www.livemint.com/companies/wipro-rents-out-bengalurus-electronic-city-campus-space-to-interviewbit-11796096632169.html"
+    },
+    {
+      "time": "2026-12-01 09:54",
+      "tk": "Sector",
+      "src": "Economictimes.com",
+      "cat": "PEOPLE",
+      "hl": "Why trust is the new litmus test of AI-led BPM",
+      "detail": "On the fourth episode of the Economic Times x Nasscom podcast series, industry leaders demystified what the intelligent era of BPM means and why reliable data, humans in the loop and accountable leadership hold the key to building trust.",
+      "url": "https://m.economictimes.com/industry/services/consultancy-/-audit/why-trust-is-the-new-litmus-test-of-ai-led-bpm/articleshow/136324264.cms"
+    },
+    {
       "time": "2026-12-01 07:41",
       "tk": "Sector",
       "src": "The Times of India",
@@ -2177,24 +2195,6 @@
       "hl": "Trump\u2019s US visa curbs push tech firms to shift more work to India as H-1B sponsorship comes under scrutiny, but returning IT sector workers and AI adoption could limit the boost to local hiring",
       "detail": "The country\u2019s well-established global capability centre (GCC) ecosystem also gives multinational companies a ready platform for shifting work to India. However, a rise in overseas work may not lead to a proportionate increase in recruitment, as companies coul\u2026",
       "url": "https://timesofindia.indiatimes.com/business/india-business/trumps-us-visa-curbs-push-tech-firms-to-shift-more-work-to-india-as-h-1b-sponsorship-comes-under-scrutiny-but-returning-it-sector-workers-and-ai-adoption-could-limit-the-boost-to-local-hiring/articleshow/136316278.cms"
-    },
-    {
-      "time": "2026-12-01 07:36",
-      "tk": "MPHL",
-      "src": "Livemint",
-      "cat": "RESULTS",
-      "hl": "Mphasis employees pay the price for weak margins",
-      "detail": "Mphasis withholds employee variable pay as margin pressures mount, making it the first large IT services firm to explicitly link the payout decision to weak profitability.",
-      "url": "https://www.livemint.com/companies/news/mphasis-withholds-variable-pay-for-all-employees-margin-pressure-11796063462656.html"
-    },
-    {
-      "time": "2026-12-01 05:46",
-      "tk": "INFY",
-      "src": "BusinessLine",
-      "cat": "RESULTS",
-      "hl": "IT stocks in focus: Nomura sees FY28 IT revenue growth outpacing FY27, favours mid-caps",
-      "detail": "Except OFSS, all constituents traded in negative territory, with heavyweight stocks Tech Mahindra, TCS and Infosys emerging as the top losers",
-      "url": "https://www.thehindubusinessline.com/markets/it-stocks-in-focus-nomura-sees-fy28-it-revenue-growth-outpacing-fy27-favours-mid-caps/article71763981.ece"
     },
     {
       "time": "2026-12-01 05:48",
@@ -2206,6 +2206,15 @@
       "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_16fca03c-6e68-4029-9526-e9b3294abd2a"
     },
     {
+      "time": "2026-12-01 05:46",
+      "tk": "INFY",
+      "src": "BusinessLine",
+      "cat": "RESULTS",
+      "hl": "IT stocks in focus: Nomura sees FY28 IT revenue growth outpacing FY27, favours mid-caps",
+      "detail": "Except OFSS, all constituents traded in negative territory, with heavyweight stocks Tech Mahindra, TCS and Infosys emerging as the top losers",
+      "url": "https://www.thehindubusinessline.com/markets/it-stocks-in-focus-nomura-sees-fy28-it-revenue-growth-outpacing-fy27-favours-mid-caps/article71763981.ece"
+    },
+    {
       "time": "2026-12-01 03:48",
       "tk": "LTIM",
       "src": "Economictimes.com",
@@ -2213,6 +2222,15 @@
       "hl": "Nomura upgrades 3 IT stocks to Buy, sees attractive sector valuations and faster growth in midcaps in 2027. Here\u2019s why",
       "detail": "Nomura has upgraded LTM, eClerx Services and IKS Health to Buy, citing attractive valuations and improving IT sector growth prospects over the next 12\u201318 months. The brokerage believes AI disruption fears are overstated, expects midcaps to outperform largecap\u2026",
       "url": "https://m.economictimes.com/markets/stocks/news/nomura-upgrades-3-it-stocks-to-buy-sees-attractive-sector-valuations-and-faster-growth-in-midcaps-in-2027-heres-why/articleshow/136312884.cms"
+    },
+    {
+      "time": "2026-12-01 07:36",
+      "tk": "MPHL",
+      "src": "Livemint",
+      "cat": "RESULTS",
+      "hl": "Mphasis employees pay the price for weak margins",
+      "detail": "Mphasis withholds employee variable pay as margin pressures mount, making it the first large IT services firm to explicitly link the payout decision to weak profitability.",
+      "url": "https://www.livemint.com/companies/news/mphasis-withholds-variable-pay-for-all-employees-margin-pressure-11796063462656.html"
     },
     {
       "time": "2026-12-01 05:33",
@@ -2231,15 +2249,6 @@
       "hl": "ITC, Coforge: Kotak Neo's Shrikant Chouhan sees value in two stocks",
       "detail": "Stocks to buy today: Shrikant Chouhan of Kotak Neo has shared a bullish view on two stocks -- ITC Ltd and Coforge.",
       "url": "https://www.business-standard.com/markets/news/stocks-to-buy-today-itc-coforge-kotak-neo-s-shrikant-chouhan-sees-value-in-two-stocks-126120100092_1.html"
-    },
-    {
-      "time": "2026-11-30 18:16",
-      "tk": "WIPRO",
-      "src": "The Times of India",
-      "cat": "DEAL",
-      "hl": "My priority is to future-proof Wipro for the AI era: Pallia",
-      "detail": "Wipro CEO Srini Pallia on future-proofing for the AI era, consulting-led strategy, mega deals, and growth accelerating when enterprises prove AI ROI.",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/my-priority-is-to-future-proof-wipro-for-the-ai-era-pallia/articleshow/136305705.cms"
     },
     {
       "time": "2026-11-30 14:59",
@@ -3126,9 +3135,9 @@
   },
   "forex_rates": {
     "USD": 1.0,
-    "EUR": 1.086838,
-    "JPY": 0.006212,
-    "CAD": 0.701262,
-    "INR": 0.010732
+    "EUR": 1.085541,
+    "JPY": 0.006201,
+    "CAD": 0.701425,
+    "INR": 0.010755
   }
 }
