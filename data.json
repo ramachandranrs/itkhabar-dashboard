@@ -1,61 +1,61 @@
 {
-  "updated": "2026-12-03T18:20:21.807956+00:00",
-  "updated_display": "03 Dec 2026, 18:20 UTC",
+  "updated": "2026-12-03T22:13:28.614675+00:00",
+  "updated_display": "03 Dec 2026, 22:13 UTC",
   "prices": {
     "TCS": {
-      "price": 2500.0,
-      "display": "\u20b92,500",
-      "change": -0.9
+      "price": 2522.3,
+      "display": "\u20b92,522",
+      "change": -3.9
     },
     "INFY": {
-      "price": 1151.8,
-      "display": "\u20b91,152",
-      "change": -0.4
+      "price": 1156.0,
+      "display": "\u20b91,156",
+      "change": -1.8
     },
     "CTSH": {
-      "price": 64.71,
-      "display": "$64.71",
+      "price": 64.7,
+      "display": "$64.70",
       "change": 1.3
     },
     "HCLT": {
-      "price": 1378.5,
-      "display": "\u20b91,378",
-      "change": -1.2
+      "price": 1395.0,
+      "display": "\u20b91,395",
+      "change": -2.7
     },
     "WIPRO": {
-      "price": 190.55,
-      "display": "\u20b9191",
-      "change": -1.3
+      "price": 193.02,
+      "display": "\u20b9193",
+      "change": -1.4
     },
     "TECHM": {
-      "price": 896.0,
-      "display": "\u20b9896",
-      "change": -1.2
+      "price": 906.5,
+      "display": "\u20b9906",
+      "change": -1.9
     },
     "LTIM": {
-      "price": 4198.8,
-      "display": "\u20b94,199",
-      "change": -0.8
+      "price": 4234.0,
+      "display": "\u20b94,234",
+      "change": -3.0
     },
     "MPHL": {
-      "price": 2380.0,
-      "display": "\u20b92,380",
+      "price": 2424.5,
+      "display": "\u20b92,424",
       "change": -1.8
     },
     "PSYS": {
-      "price": 6148.0,
-      "display": "\u20b96,148",
-      "change": -0.6
+      "price": 6183.0,
+      "display": "\u20b96,183",
+      "change": -1.7
     },
     "COFG": {
-      "price": 2065.0,
-      "display": "\u20b92,065",
-      "change": 0.1
+      "price": 2063.0,
+      "display": "\u20b92,063",
+      "change": -0.9
     },
     "ACN": {
-      "price": 247.76,
-      "display": "$248",
-      "change": 5.2
+      "price": 249.7,
+      "display": "$250",
+      "change": 6.1
     },
     "CAP": {
       "price": 122.6,
@@ -68,36 +68,36 @@
       "change": 3.9
     },
     "DXC": {
-      "price": 15.31,
-      "display": "$15.31",
-      "change": 2.5
+      "price": 15.38,
+      "display": "$15.38",
+      "change": 3.0
     },
     "GIB": {
-      "price": 84.24,
-      "display": "$84.24",
+      "price": 84.29,
+      "display": "$84.29",
       "change": 1.1
     }
   },
   "indices": {
     "SENSEX": {
-      "value": 83367.37,
-      "change": -0.31
+      "value": 83630.69,
+      "change": -1.01
     },
     "NIFTY_IT": {
-      "value": 32296.95,
-      "change": -0.77
+      "value": 32547.25,
+      "change": -2.24
     },
     "SP500": {
-      "value": 7394.13,
-      "change": -0.1
+      "value": 7405.98,
+      "change": 0.06
     },
     "USD_INR": {
       "value": 92.87,
       "change": 0.38
     },
     "EUR_INR": {
-      "value": 100.51,
-      "change": 0.14
+      "value": 100.49,
+      "change": 0.13
     }
   },
   "historical": {
@@ -167,8 +167,7 @@
         2572.0,
         2600.0,
         2625.0,
-        2522.0,
-        2500.0
+        2522.0
       ],
       "dl": [
         "Nov 13",
@@ -183,8 +182,7 @@
         "Nov 27",
         "Nov 30",
         "Dec 1",
-        "Dec 2",
-        "Dec 3"
+        "Dec 2"
       ],
       "mp": [
         3448.0,
@@ -301,8 +299,7 @@
         1151.0,
         1184.0,
         1177.0,
-        1156.0,
-        1152.0
+        1156.0
       ],
       "dl": [
         "Nov 13",
@@ -317,8 +314,7 @@
         "Nov 27",
         "Nov 30",
         "Dec 1",
-        "Dec 2",
-        "Dec 3"
+        "Dec 2"
       ],
       "mp": [
         1390.0,
@@ -569,8 +565,7 @@
         1424.0,
         1435.0,
         1434.0,
-        1395.0,
-        1378.0
+        1395.0
       ],
       "dl": [
         "Nov 13",
@@ -585,8 +580,7 @@
         "Nov 27",
         "Nov 30",
         "Dec 1",
-        "Dec 2",
-        "Dec 3"
+        "Dec 2"
       ],
       "mp": [
         1303.0,
@@ -703,8 +697,7 @@
         192.0,
         194.0,
         196.0,
-        193.0,
-        191.0
+        193.0
       ],
       "dl": [
         "Nov 13",
@@ -719,8 +712,7 @@
         "Nov 27",
         "Nov 30",
         "Dec 1",
-        "Dec 2",
-        "Dec 3"
+        "Dec 2"
       ],
       "mp": [
         218.0,
@@ -837,8 +829,7 @@
         907.0,
         950.0,
         924.0,
-        906.0,
-        896.0
+        906.0
       ],
       "dl": [
         "Nov 13",
@@ -853,8 +844,7 @@
         "Nov 27",
         "Nov 30",
         "Dec 1",
-        "Dec 2",
-        "Dec 3"
+        "Dec 2"
       ],
       "mp": [
         582.0,
@@ -971,8 +961,7 @@
         4320.0,
         4379.0,
         4365.0,
-        4234.0,
-        4199.0
+        4234.0
       ],
       "dl": [
         "Nov 13",
@@ -987,8 +976,7 @@
         "Nov 27",
         "Nov 30",
         "Dec 1",
-        "Dec 2",
-        "Dec 3"
+        "Dec 2"
       ],
       "mp": [
         6022.0,
@@ -1105,8 +1093,7 @@
         2441.0,
         2444.0,
         2468.0,
-        2424.0,
-        2380.0
+        2424.0
       ],
       "dl": [
         "Nov 13",
@@ -1121,8 +1108,7 @@
         "Nov 27",
         "Nov 30",
         "Dec 1",
-        "Dec 2",
-        "Dec 3"
+        "Dec 2"
       ],
       "mp": [
         2561.0,
@@ -1239,8 +1225,7 @@
         6320.0,
         6442.0,
         6290.0,
-        6183.0,
-        6148.0
+        6183.0
       ],
       "dl": [
         "Nov 13",
@@ -1255,8 +1240,7 @@
         "Nov 27",
         "Nov 30",
         "Dec 1",
-        "Dec 2",
-        "Dec 3"
+        "Dec 2"
       ],
       "mp": [
         3625.0,
@@ -1373,8 +1357,7 @@
         2071.0,
         2100.0,
         2082.0,
-        2063.0,
-        2065.0
+        2063.0
       ],
       "dl": [
         "Nov 13",
@@ -1389,8 +1372,7 @@
         "Nov 27",
         "Nov 30",
         "Dec 1",
-        "Dec 2",
-        "Dec 3"
+        "Dec 2"
       ],
       "mp": [
         1222.0,
@@ -1508,7 +1490,7 @@
         238.0,
         228.0,
         235.0,
-        248.0
+        250.0
       ],
       "dl": [
         "Nov 13",
@@ -2127,6 +2109,15 @@
       "url": "https://www.thehindubusinessline.com/portfolio/day-trading-guide/day-trading-guide-for-december-03/article71768951.ece"
     },
     {
+      "time": "2026-12-02 21:10",
+      "tk": "ACN",
+      "src": "The Times of India",
+      "cat": "ANALYST",
+      "hl": "Jio Platforms, Accenture to pump $480 million into venture",
+      "detail": "MUMBAI: Jio Platforms and Accenture will form a 50:50 joint venture to build and sell products that allow large enterprises to run operations",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/jio-platforms-accenture-to-pump-480-million-into-venture/articleshow/136391092.cms"
+    },
+    {
       "time": "2026-12-02 01:57",
       "tk": "TCS",
       "src": "Economictimes.com",
@@ -2206,24 +2197,6 @@
       "hl": "Share of revenue from top clients dips for Indian IT services players",
       "detail": "Indian IT giants see declining revenue reliance on top clients as AI boosts smaller deals and enterprises curb tech spend.",
       "url": "https://www.thehindubusinessline.com/info-tech/share-of-revenue-from-top-clients-dips-for-indian-it-services-players/article71765256.ece"
-    },
-    {
-      "time": "2026-12-02 14:58",
-      "tk": "ACN",
-      "src": "TelecomTV",
-      "cat": "AI",
-      "hl": "What\u2019s up with\u2026 Jio Platforms & Accenture, Vodafone, Millicom",
-      "detail": "Jio, Accenture form $480m automation ventureVodafone banks Euro funds for African rolloutsMillicom expands its reach to 13 markets",
-      "url": "https://www.telecomtv.com/content/digital-platforms-services/what-s-up-with-jio-platforms-accenture-vodafone-millicom-56801/"
-    },
-    {
-      "time": "2026-12-02 12:22",
-      "tk": "ACN",
-      "src": "Livemint",
-      "cat": "ANALYST",
-      "hl": "Mukesh Ambani's Jio, Accenture launch $480 million AI venture targeting US, Europe in telecom, retail & energy",
-      "detail": "Jio Platforms and Accenture will invest $480 million in an AI venture to build autonomous products for businesses across telecom, retail and energy.",
-      "url": "https://www.livemint.com/companies/news/mukesh-ambanis-jio-accenture-launch-480-million-ai-venture-targeting-us-europe-in-telecom-retail-and-energy-11796210867321.html"
     },
     {
       "time": "2026-12-02 11:57",
@@ -3111,8 +3084,8 @@
   "forex_rates": {
     "USD": 1.0,
     "EUR": 1.081666,
-    "JPY": 0.006221,
-    "CAD": 0.700874,
+    "JPY": 0.006219,
+    "CAD": 0.701026,
     "INR": 0.010767
   }
 }
