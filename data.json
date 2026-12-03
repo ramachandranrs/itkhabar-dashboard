@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-03T13:12:45.928696+00:00",
-  "updated_display": "03 Dec 2026, 13:12 UTC",
+  "updated": "2026-12-03T18:20:21.807956+00:00",
+  "updated_display": "03 Dec 2026, 18:20 UTC",
   "prices": {
     "TCS": {
       "price": 2500.0,
@@ -13,9 +13,9 @@
       "change": -0.4
     },
     "CTSH": {
-      "price": 63.88,
-      "display": "$63.88",
-      "change": 1.9
+      "price": 64.71,
+      "display": "$64.71",
+      "change": 1.3
     },
     "HCLT": {
       "price": 1378.5,
@@ -53,28 +53,28 @@
       "change": 0.1
     },
     "ACN": {
-      "price": 235.43,
-      "display": "$235",
-      "change": 3.4
+      "price": 247.76,
+      "display": "$248",
+      "change": 5.2
     },
     "CAP": {
-      "price": 122.05,
-      "display": "\u20ac122",
-      "change": 0.5
+      "price": 122.6,
+      "display": "\u20ac123",
+      "change": 1.0
     },
     "ATOS": {
-      "price": 23.14,
-      "display": "\u20ac23.14",
-      "change": 3.3
+      "price": 23.28,
+      "display": "\u20ac23.28",
+      "change": 3.9
     },
     "DXC": {
-      "price": 14.93,
-      "display": "$14.93",
-      "change": 1.5
+      "price": 15.31,
+      "display": "$15.31",
+      "change": 2.5
     },
     "GIB": {
-      "price": 83.35,
-      "display": "$83.35",
+      "price": 84.24,
+      "display": "$84.24",
       "change": 1.1
     }
   },
@@ -88,16 +88,16 @@
       "change": -0.77
     },
     "SP500": {
-      "value": 7401.26,
-      "change": -0.04
+      "value": 7394.13,
+      "change": -0.1
     },
     "USD_INR": {
-      "value": 92.96,
-      "change": 0.47
+      "value": 92.87,
+      "change": 0.38
     },
     "EUR_INR": {
-      "value": 100.69,
-      "change": 0.33
+      "value": 100.51,
+      "change": 0.14
     }
   },
   "historical": {
@@ -435,7 +435,8 @@
         63.0,
         63.0,
         63.0,
-        64.0
+        64.0,
+        65.0
       ],
       "dl": [
         "Nov 13",
@@ -450,7 +451,8 @@
         "Nov 27",
         "Nov 30",
         "Dec 1",
-        "Dec 2"
+        "Dec 2",
+        "Dec 3"
       ],
       "mp": [
         71.0,
@@ -1505,7 +1507,8 @@
         242.0,
         238.0,
         228.0,
-        235.0
+        235.0,
+        248.0
       ],
       "dl": [
         "Nov 13",
@@ -1520,7 +1523,8 @@
         "Nov 27",
         "Nov 30",
         "Dec 1",
-        "Dec 2"
+        "Dec 2",
+        "Dec 3"
       ],
       "mp": [
         331.0,
@@ -1639,7 +1643,7 @@
         120.0,
         120.0,
         121.0,
-        122.0
+        123.0
       ],
       "dl": [
         "Nov 13",
@@ -1909,6 +1913,7 @@
         15.0,
         15.0,
         15.0,
+        15.0,
         15.0
       ],
       "dl": [
@@ -1924,7 +1929,8 @@
         "Nov 27",
         "Nov 30",
         "Dec 1",
-        "Dec 2"
+        "Dec 2",
+        "Dec 3"
       ],
       "mp": [
         23.0,
@@ -2041,7 +2047,8 @@
         84.0,
         82.0,
         82.0,
-        83.0
+        83.0,
+        84.0
       ],
       "dl": [
         "Nov 13",
@@ -2056,7 +2063,8 @@
         "Nov 27",
         "Nov 30",
         "Dec 1",
-        "Dec 2"
+        "Dec 2",
+        "Dec 3"
       ],
       "mp": [
         106.0,
@@ -2110,58 +2118,13 @@
   },
   "news": [
     {
-      "time": "2026-12-02 10:48",
-      "tk": "TCS",
+      "time": "2026-12-02 13:27",
+      "tk": "INFY",
       "src": "BusinessLine",
       "cat": "MACRO",
-      "hl": "Sensex today | Stock Market Highlights: Sensex falls 852 pts to end at 83,630, Nifty closes below 25,700; TCS, IndiGo top losers",
-      "detail": "Sensex, Nifty, Share Prices Highlights: Markets end in negative territory for second consecutive session. Sensex ended 852.39 pts or 1.01% lower at 83,630.69. Nifty 50 shed 223.25 pts or 0.86% to 25,670.00.",
-      "url": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-highlights-2nd-december-2026/article71765417.ece"
-    },
-    {
-      "time": "2026-12-02 09:00",
-      "tk": "MPHL",
-      "src": "SiliconANGLE News",
-      "cat": "AI",
-      "hl": "HPE expands sovereign and AI cloud infrastructure with emphasis on control and cost",
-      "detail": "Hewlett Packard Enterprise Co. is expanding its sovereign cloud and artificial intelligence infrastructure portfolios with new capabilities that give enterprises more control over where AI workloads run, what autonomous agents can do and how much organization\u2026",
-      "url": "https://siliconangle.com/2026/12/02/hpe-expands-sovereign-and-ai-cloud-infrastructure-with-emphasis-on-control-and-cost/"
-    },
-    {
-      "time": "2026-12-02 13:08",
-      "tk": "CTSH",
-      "src": "BusinessLine",
-      "cat": "DEAL",
-      "hl": "Cognizant acquires insurance-tech firm illumifin",
-      "detail": "Cognizant completes acquisition of illumifin to boost insurance tech, AI-driven operations, and scalable policy administration capabilities.",
-      "url": "https://www.thehindubusinessline.com/companies/cognizant-acquires-insurance-tech-firm-illumifin/article71769294.ece"
-    },
-    {
-      "time": "2026-12-02 13:02",
-      "tk": "ACN",
-      "src": "TechCrunch",
-      "cat": "ANALYST",
-      "hl": "Ambani's Jio takes aim at the U.S. enterprise AI market in $480M venture with Accenture | TechCrunch",
-      "detail": "The venture will use Reliance's businesses to develop and test AI products and tap Accenture's global customer base to sell them.",
-      "url": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/"
-    },
-    {
-      "time": "2026-12-02 11:57",
-      "tk": "ACN",
-      "src": "BusinessLine",
-      "cat": "MACRO",
-      "hl": "Accenture and Jio to launch new company to offer autonomy to global enterprises in 2027",
-      "detail": "Accenture and Jio launch a new company in 2027 to deliver autonomous, AI-enabled enterprise solutions for US and European markets.",
-      "url": "https://www.thehindubusinessline.com/info-tech/accenture-and-jio-to-launch-new-company-to-offer-autonomy-to-global-enterprises-in-2027/article71768956.ece"
-    },
-    {
-      "time": "2026-12-02 11:37",
-      "tk": "ACN",
-      "src": "Business Standard",
-      "cat": "AI",
-      "hl": "Accenture, Jio Platforms to invest $480 million in enterprise AI venture",
-      "detail": "Accenture and Jio Platforms will invest $240 million each in the new company, which will initially serve customers in the US and Europe and focus on telecom, retail and energy",
-      "url": "https://www.business-standard.com/companies/news/accenture-jio-platforms-to-invest-480-million-in-enterprise-ai-venture-126120200829_1.html"
+      "hl": "Day Trading Guide for Day Trading Guide For December 3, 2026: Intraday supports, resistances for Nifty 50 stocks",
+      "detail": "Day Trading Guide gives you the key intraday supports and resistances to watch out for on the Nifty Futures and other widely traded stocks such as Reliance Industries, Infosys, HDFC Bank, TCS, SBI",
+      "url": "https://www.thehindubusinessline.com/portfolio/day-trading-guide/day-trading-guide-for-december-03/article71768951.ece"
     },
     {
       "time": "2026-12-02 01:57",
@@ -2218,13 +2181,13 @@
       "url": "https://www.business-standard.com/markets/news/stocks-to-buy-today-itc-coforge-kotak-neo-s-shrikant-chouhan-sees-value-in-two-stocks-126120100092_1.html"
     },
     {
-      "time": "2026-12-01 16:18",
-      "tk": "Sector",
-      "src": "BusinessLine",
-      "cat": "RESULTS",
-      "hl": "Share of revenue from top clients dips for Indian IT services players",
-      "detail": "Indian IT giants see declining revenue reliance on top clients as AI boosts smaller deals and enterprises curb tech spend.",
-      "url": "https://www.thehindubusinessline.com/info-tech/share-of-revenue-from-top-clients-dips-for-indian-it-services-players/article71765256.ece"
+      "time": "2026-12-02 14:25",
+      "tk": "ACN",
+      "src": "Livemint",
+      "cat": "DEAL",
+      "hl": "Jio takes first step towards global expansion with $480 mn Accenture venture",
+      "detail": "The equal partnership will develop AI-powered enterprise products, using Reliance's businesses to test them before taking the technology to customers in the US and Europe.",
+      "url": "https://www.livemint.com/companies/news/jio-takes-first-step-towards-global-expansion-with-480-mn-accenture-venture-11796216587159.html"
     },
     {
       "time": "2026-12-01 07:41",
@@ -2234,6 +2197,42 @@
       "hl": "Trump\u2019s US visa curbs push tech firms to shift more work to India as H-1B sponsorship comes under scrutiny, but returning IT sector workers and AI adoption could limit the boost to local hiring",
       "detail": "The country\u2019s well-established global capability centre (GCC) ecosystem also gives multinational companies a ready platform for shifting work to India. However, a rise in overseas work may not lead to a proportionate increase in recruitment, as companies coul\u2026",
       "url": "https://timesofindia.indiatimes.com/business/india-business/trumps-us-visa-curbs-push-tech-firms-to-shift-more-work-to-india-as-h-1b-sponsorship-comes-under-scrutiny-but-returning-it-sector-workers-and-ai-adoption-could-limit-the-boost-to-local-hiring/articleshow/136316278.cms"
+    },
+    {
+      "time": "2026-12-01 16:18",
+      "tk": "Sector",
+      "src": "BusinessLine",
+      "cat": "RESULTS",
+      "hl": "Share of revenue from top clients dips for Indian IT services players",
+      "detail": "Indian IT giants see declining revenue reliance on top clients as AI boosts smaller deals and enterprises curb tech spend.",
+      "url": "https://www.thehindubusinessline.com/info-tech/share-of-revenue-from-top-clients-dips-for-indian-it-services-players/article71765256.ece"
+    },
+    {
+      "time": "2026-12-02 14:58",
+      "tk": "ACN",
+      "src": "TelecomTV",
+      "cat": "AI",
+      "hl": "What\u2019s up with\u2026 Jio Platforms & Accenture, Vodafone, Millicom",
+      "detail": "Jio, Accenture form $480m automation ventureVodafone banks Euro funds for African rolloutsMillicom expands its reach to 13 markets",
+      "url": "https://www.telecomtv.com/content/digital-platforms-services/what-s-up-with-jio-platforms-accenture-vodafone-millicom-56801/"
+    },
+    {
+      "time": "2026-12-02 12:22",
+      "tk": "ACN",
+      "src": "Livemint",
+      "cat": "ANALYST",
+      "hl": "Mukesh Ambani's Jio, Accenture launch $480 million AI venture targeting US, Europe in telecom, retail & energy",
+      "detail": "Jio Platforms and Accenture will invest $480 million in an AI venture to build autonomous products for businesses across telecom, retail and energy.",
+      "url": "https://www.livemint.com/companies/news/mukesh-ambanis-jio-accenture-launch-480-million-ai-venture-targeting-us-europe-in-telecom-retail-and-energy-11796210867321.html"
+    },
+    {
+      "time": "2026-12-02 11:57",
+      "tk": "ACN",
+      "src": "BusinessLine",
+      "cat": "MACRO",
+      "hl": "Accenture and Jio to launch new company to offer autonomy to global enterprises in 2027",
+      "detail": "Accenture and Jio launch a new company in 2027 to deliver autonomous, AI-enabled enterprise solutions for US and European markets.",
+      "url": "https://www.thehindubusinessline.com/info-tech/accenture-and-jio-to-launch-new-company-to-offer-autonomy-to-global-enterprises-in-2027/article71768956.ece"
     }
   ],
   "quarterly": {
@@ -3111,9 +3110,9 @@
   },
   "forex_rates": {
     "USD": 1.0,
-    "EUR": 1.083072,
-    "JPY": 0.006236,
-    "CAD": 0.701174,
-    "INR": 0.010757
+    "EUR": 1.081666,
+    "JPY": 0.006221,
+    "CAD": 0.700874,
+    "INR": 0.010767
   }
 }
