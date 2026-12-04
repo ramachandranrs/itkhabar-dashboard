@@ -1,16 +1,16 @@
 {
-  "updated": "2026-12-03T22:13:28.614675+00:00",
-  "updated_display": "03 Dec 2026, 22:13 UTC",
+  "updated": "2026-12-04T11:37:31.348766+00:00",
+  "updated_display": "04 Dec 2026, 11:37 UTC",
   "prices": {
     "TCS": {
-      "price": 2522.3,
-      "display": "\u20b92,522",
-      "change": -3.9
+      "price": 2546.0,
+      "display": "\u20b92,546",
+      "change": 1.8
     },
     "INFY": {
-      "price": 1156.0,
-      "display": "\u20b91,156",
-      "change": -1.8
+      "price": 1171.3,
+      "display": "\u20b91,171",
+      "change": 1.7
     },
     "CTSH": {
       "price": 64.7,
@@ -18,39 +18,39 @@
       "change": 1.3
     },
     "HCLT": {
-      "price": 1395.0,
-      "display": "\u20b91,395",
-      "change": -2.7
+      "price": 1438.8,
+      "display": "\u20b91,439",
+      "change": 4.4
     },
     "WIPRO": {
-      "price": 193.02,
-      "display": "\u20b9193",
-      "change": -1.4
+      "price": 195.49,
+      "display": "\u20b9195",
+      "change": 2.6
     },
     "TECHM": {
-      "price": 906.5,
-      "display": "\u20b9906",
-      "change": -1.9
+      "price": 913.9,
+      "display": "\u20b9914",
+      "change": 2.0
     },
     "LTIM": {
-      "price": 4234.0,
-      "display": "\u20b94,234",
-      "change": -3.0
+      "price": 4260.8,
+      "display": "\u20b94,261",
+      "change": 1.5
     },
     "MPHL": {
-      "price": 2424.5,
-      "display": "\u20b92,424",
-      "change": -1.8
+      "price": 2368.0,
+      "display": "\u20b92,368",
+      "change": -0.5
     },
     "PSYS": {
-      "price": 6183.0,
-      "display": "\u20b96,183",
-      "change": -1.7
+      "price": 6160.0,
+      "display": "\u20b96,160",
+      "change": 0.2
     },
     "COFG": {
-      "price": 2063.0,
-      "display": "\u20b92,063",
-      "change": -0.9
+      "price": 2122.0,
+      "display": "\u20b92,122",
+      "change": 2.8
     },
     "ACN": {
       "price": 249.7,
@@ -58,14 +58,14 @@
       "change": 6.1
     },
     "CAP": {
-      "price": 122.6,
-      "display": "\u20ac123",
-      "change": 1.0
+      "price": 126.2,
+      "display": "\u20ac126",
+      "change": 2.9
     },
     "ATOS": {
-      "price": 23.28,
-      "display": "\u20ac23.28",
-      "change": 3.9
+      "price": 24.06,
+      "display": "\u20ac24.06",
+      "change": 3.4
     },
     "DXC": {
       "price": 15.38,
@@ -80,24 +80,24 @@
   },
   "indices": {
     "SENSEX": {
-      "value": 83630.69,
-      "change": -1.01
+      "value": 83796.94,
+      "change": 0.52
     },
     "NIFTY_IT": {
-      "value": 32547.25,
-      "change": -2.24
+      "value": 32923.9,
+      "change": 1.94
     },
     "SP500": {
       "value": 7405.98,
       "change": 0.06
     },
     "USD_INR": {
-      "value": 92.87,
-      "change": 0.38
+      "value": 92.97,
+      "change": -0.02
     },
     "EUR_INR": {
-      "value": 100.49,
-      "change": 0.13
+      "value": 100.42,
+      "change": -0.25
     }
   },
   "historical": {
@@ -140,7 +140,7 @@
         2530.0,
         2503.0,
         2498.0,
-        2442.0
+        2408.0
       ],
       "wl": [
         "Sep 11",
@@ -155,7 +155,6 @@
         "Nov 13"
       ],
       "dp": [
-        2408.0,
         2405.0,
         2407.0,
         2380.0,
@@ -167,10 +166,11 @@
         2572.0,
         2600.0,
         2625.0,
-        2522.0
+        2522.0,
+        2500.0,
+        2546.0
       ],
       "dl": [
-        "Nov 13",
         "Nov 16",
         "Nov 17",
         "Nov 18",
@@ -182,7 +182,9 @@
         "Nov 27",
         "Nov 30",
         "Dec 1",
-        "Dec 2"
+        "Dec 2",
+        "Dec 3",
+        "Dec 4"
       ],
       "mp": [
         3448.0,
@@ -206,7 +208,7 @@
         2530.0,
         2503.0,
         2498.0,
-        2442.0
+        2408.0
       ],
       "ml": [
         "Q4'23",
@@ -272,7 +274,7 @@
         1128.0,
         1158.0,
         1181.0,
-        1151.0
+        1142.0
       ],
       "wl": [
         "Sep 11",
@@ -287,7 +289,6 @@
         "Nov 13"
       ],
       "dp": [
-        1142.0,
         1145.0,
         1130.0,
         1109.0,
@@ -299,10 +300,11 @@
         1151.0,
         1184.0,
         1177.0,
-        1156.0
+        1156.0,
+        1152.0,
+        1171.0
       ],
       "dl": [
-        "Nov 13",
         "Nov 16",
         "Nov 17",
         "Nov 18",
@@ -314,7 +316,9 @@
         "Nov 27",
         "Nov 30",
         "Dec 1",
-        "Dec 2"
+        "Dec 2",
+        "Dec 3",
+        "Dec 4"
       ],
       "mp": [
         1390.0,
@@ -338,7 +342,7 @@
         1128.0,
         1158.0,
         1181.0,
-        1151.0
+        1142.0
       ],
       "ml": [
         "Q4'23",
@@ -419,7 +423,6 @@
         "Nov 13"
       ],
       "dp": [
-        63.0,
         62.0,
         60.0,
         58.0,
@@ -435,7 +438,6 @@
         65.0
       ],
       "dl": [
-        "Nov 13",
         "Nov 16",
         "Nov 17",
         "Nov 18",
@@ -538,7 +540,7 @@
         1422.0,
         1428.0,
         1440.0,
-        1381.0
+        1378.0
       ],
       "wl": [
         "Sep 11",
@@ -553,7 +555,6 @@
         "Nov 13"
       ],
       "dp": [
-        1378.0,
         1385.0,
         1356.0,
         1345.0,
@@ -565,10 +566,11 @@
         1424.0,
         1435.0,
         1434.0,
-        1395.0
+        1395.0,
+        1378.0,
+        1439.0
       ],
       "dl": [
-        "Nov 13",
         "Nov 16",
         "Nov 17",
         "Nov 18",
@@ -580,7 +582,9 @@
         "Nov 27",
         "Nov 30",
         "Dec 1",
-        "Dec 2"
+        "Dec 2",
+        "Dec 3",
+        "Dec 4"
       ],
       "mp": [
         1303.0,
@@ -604,7 +608,7 @@
         1422.0,
         1428.0,
         1440.0,
-        1381.0
+        1378.0
       ],
       "ml": [
         "Q4'23",
@@ -670,7 +674,7 @@
         190.0,
         198.0,
         198.0,
-        196.0
+        195.0
       ],
       "wl": [
         "Sep 11",
@@ -685,7 +689,6 @@
         "Nov 13"
       ],
       "dp": [
-        195.0,
         194.0,
         190.0,
         185.0,
@@ -697,10 +700,11 @@
         192.0,
         194.0,
         196.0,
-        193.0
+        193.0,
+        191.0,
+        195.0
       ],
       "dl": [
-        "Nov 13",
         "Nov 16",
         "Nov 17",
         "Nov 18",
@@ -712,7 +716,9 @@
         "Nov 27",
         "Nov 30",
         "Dec 1",
-        "Dec 2"
+        "Dec 2",
+        "Dec 3",
+        "Dec 4"
       ],
       "mp": [
         218.0,
@@ -736,7 +742,7 @@
         190.0,
         198.0,
         198.0,
-        196.0
+        195.0
       ],
       "ml": [
         "Q4'23",
@@ -802,7 +808,7 @@
         895.0,
         895.0,
         916.0,
-        887.0
+        882.0
       ],
       "wl": [
         "Sep 11",
@@ -817,7 +823,6 @@
         "Nov 13"
       ],
       "dp": [
-        882.0,
         888.0,
         881.0,
         875.0,
@@ -829,10 +834,11 @@
         907.0,
         950.0,
         924.0,
-        906.0
+        906.0,
+        896.0,
+        914.0
       ],
       "dl": [
-        "Nov 13",
         "Nov 16",
         "Nov 17",
         "Nov 18",
@@ -844,7 +850,9 @@
         "Nov 27",
         "Nov 30",
         "Dec 1",
-        "Dec 2"
+        "Dec 2",
+        "Dec 3",
+        "Dec 4"
       ],
       "mp": [
         582.0,
@@ -868,7 +876,7 @@
         895.0,
         895.0,
         916.0,
-        887.0
+        882.0
       ],
       "ml": [
         "Q4'23",
@@ -934,7 +942,7 @@
         4134.0,
         4234.0,
         4338.0,
-        4304.0
+        4256.0
       ],
       "wl": [
         "Sep 11",
@@ -949,7 +957,6 @@
         "Nov 13"
       ],
       "dp": [
-        4256.0,
         4200.0,
         4118.0,
         4075.0,
@@ -961,10 +968,11 @@
         4320.0,
         4379.0,
         4365.0,
-        4234.0
+        4234.0,
+        4199.0,
+        4261.0
       ],
       "dl": [
-        "Nov 13",
         "Nov 16",
         "Nov 17",
         "Nov 18",
@@ -976,7 +984,9 @@
         "Nov 27",
         "Nov 30",
         "Dec 1",
-        "Dec 2"
+        "Dec 2",
+        "Dec 3",
+        "Dec 4"
       ],
       "mp": [
         6022.0,
@@ -1000,7 +1010,7 @@
         4134.0,
         4234.0,
         4338.0,
-        4304.0
+        4256.0
       ],
       "ml": [
         "Q4'23",
@@ -1066,7 +1076,7 @@
         2480.0,
         2526.0,
         2520.0,
-        2410.0
+        2455.0
       ],
       "wl": [
         "Sep 11",
@@ -1081,7 +1091,6 @@
         "Nov 13"
       ],
       "dp": [
-        2455.0,
         2433.0,
         2445.0,
         2397.0,
@@ -1093,10 +1102,11 @@
         2441.0,
         2444.0,
         2468.0,
-        2424.0
+        2424.0,
+        2380.0,
+        2368.0
       ],
       "dl": [
-        "Nov 13",
         "Nov 16",
         "Nov 17",
         "Nov 18",
@@ -1108,7 +1118,9 @@
         "Nov 27",
         "Nov 30",
         "Dec 1",
-        "Dec 2"
+        "Dec 2",
+        "Dec 3",
+        "Dec 4"
       ],
       "mp": [
         2561.0,
@@ -1132,7 +1144,7 @@
         2480.0,
         2526.0,
         2520.0,
-        2410.0
+        2455.0
       ],
       "ml": [
         "Q4'23",
@@ -1198,7 +1210,7 @@
         5728.0,
         6048.0,
         6054.0,
-        6030.0
+        6003.0
       ],
       "wl": [
         "Sep 11",
@@ -1213,7 +1225,6 @@
         "Nov 13"
       ],
       "dp": [
-        6003.0,
         5978.0,
         5911.0,
         5857.0,
@@ -1225,10 +1236,11 @@
         6320.0,
         6442.0,
         6290.0,
-        6183.0
+        6183.0,
+        6148.0,
+        6160.0
       ],
       "dl": [
-        "Nov 13",
         "Nov 16",
         "Nov 17",
         "Nov 18",
@@ -1240,7 +1252,9 @@
         "Nov 27",
         "Nov 30",
         "Dec 1",
-        "Dec 2"
+        "Dec 2",
+        "Dec 3",
+        "Dec 4"
       ],
       "mp": [
         3625.0,
@@ -1264,7 +1278,7 @@
         5728.0,
         6048.0,
         6054.0,
-        6030.0
+        6003.0
       ],
       "ml": [
         "Q4'23",
@@ -1330,7 +1344,7 @@
         1900.0,
         2045.0,
         2076.0,
-        2034.0
+        2028.0
       ],
       "wl": [
         "Sep 11",
@@ -1345,7 +1359,6 @@
         "Nov 13"
       ],
       "dp": [
-        2028.0,
         2010.0,
         2041.0,
         2049.0,
@@ -1357,10 +1370,11 @@
         2071.0,
         2100.0,
         2082.0,
-        2063.0
+        2063.0,
+        2065.0,
+        2122.0
       ],
       "dl": [
-        "Nov 13",
         "Nov 16",
         "Nov 17",
         "Nov 18",
@@ -1372,7 +1386,9 @@
         "Nov 27",
         "Nov 30",
         "Dec 1",
-        "Dec 2"
+        "Dec 2",
+        "Dec 3",
+        "Dec 4"
       ],
       "mp": [
         1222.0,
@@ -1396,7 +1412,7 @@
         1900.0,
         2045.0,
         2076.0,
-        2034.0
+        2028.0
       ],
       "ml": [
         "Q4'23",
@@ -1477,7 +1493,6 @@
         "Nov 13"
       ],
       "dp": [
-        250.0,
         248.0,
         239.0,
         227.0,
@@ -1493,7 +1508,6 @@
         250.0
       ],
       "dl": [
-        "Nov 13",
         "Nov 16",
         "Nov 17",
         "Nov 18",
@@ -1611,7 +1625,6 @@
         "Nov 13"
       ],
       "dp": [
-        127.0,
         126.0,
         121.0,
         119.0,
@@ -1625,10 +1638,10 @@
         120.0,
         120.0,
         121.0,
-        123.0
+        123.0,
+        126.0
       ],
       "dl": [
-        "Nov 13",
         "Nov 16",
         "Nov 17",
         "Nov 18",
@@ -1642,7 +1655,8 @@
         "Nov 30",
         "Dec 1",
         "Dec 2",
-        "Dec 3"
+        "Dec 3",
+        "Dec 4"
       ],
       "mp": [
         176.0,
@@ -1747,7 +1761,6 @@
         "Nov 13"
       ],
       "dp": [
-        24.0,
         23.0,
         22.0,
         22.0,
@@ -1761,10 +1774,10 @@
         22.0,
         22.0,
         22.0,
-        23.0
+        23.0,
+        24.0
       ],
       "dl": [
-        "Nov 13",
         "Nov 16",
         "Nov 17",
         "Nov 18",
@@ -1778,7 +1791,8 @@
         "Nov 30",
         "Dec 1",
         "Dec 2",
-        "Dec 3"
+        "Dec 3",
+        "Dec 4"
       ],
       "mp": [
         524.0,
@@ -1884,7 +1898,6 @@
       ],
       "dp": [
         15.0,
-        15.0,
         14.0,
         14.0,
         13.0,
@@ -1899,7 +1912,6 @@
         15.0
       ],
       "dl": [
-        "Nov 13",
         "Nov 16",
         "Nov 17",
         "Nov 18",
@@ -2017,7 +2029,6 @@
         "Nov 13"
       ],
       "dp": [
-        82.0,
         81.0,
         80.0,
         80.0,
@@ -2033,7 +2044,6 @@
         84.0
       ],
       "dl": [
-        "Nov 13",
         "Nov 16",
         "Nov 17",
         "Nov 18",
@@ -2100,22 +2110,67 @@
   },
   "news": [
     {
-      "time": "2026-12-02 13:27",
-      "tk": "INFY",
-      "src": "BusinessLine",
-      "cat": "MACRO",
-      "hl": "Day Trading Guide for Day Trading Guide For December 3, 2026: Intraday supports, resistances for Nifty 50 stocks",
-      "detail": "Day Trading Guide gives you the key intraday supports and resistances to watch out for on the Nifty Futures and other widely traded stocks such as Reliance Industries, Infosys, HDFC Bank, TCS, SBI",
-      "url": "https://www.thehindubusinessline.com/portfolio/day-trading-guide/day-trading-guide-for-december-03/article71768951.ece"
+      "time": "2026-12-03 11:24",
+      "tk": "TECHM",
+      "src": "The Times of India",
+      "cat": "DEAL",
+      "hl": "Apple Maps takes a new road in India, but Google still owns the streets",
+      "detail": "Apple is enhancing its Maps app for the Indian market by incorporating key local landmarks into navigation prompts. The update introduces bilingual map labels and augmented reality features to enrich user interaction. Partnering with Tech Mahindra, Apple aims\u2026",
+      "url": "https://timesofindia.indiatimes.com/technology/tech-news/apple-maps-takes-a-new-road-in-india-but-google-still-owns-the-streets/articleshow/136415767.cms"
     },
     {
-      "time": "2026-12-02 21:10",
+      "time": "2026-12-03 11:04",
+      "tk": "HCLT",
+      "src": "Harvard Business Review",
+      "cat": "RESULTS",
+      "hl": "Innovation Summit 2026: HCLTech\u2019s C Vijayakumar on Pivoting for the AI Era",
+      "detail": "In this special bonus episode, recorded live at HBR\u2019s Innovation Summit, C Vijayakumar, CEO of HCLTech, talks with Alison Beard about how to lead with transparent communication in times of transition, the company\u2019s ambitions plan to double their revenue with \u2026",
+      "url": "https://hbr.org/podcast/2026/12/innovation-summit-2026-hcltechs-c-vijayakumar-on-pivoting-for-the-ai-era"
+    },
+    {
+      "time": "2026-12-03 06:18",
+      "tk": "Sector",
+      "src": "Economictimes.com",
+      "cat": "RESULTS",
+      "hl": "AI to impact up to 75% of Indian IT business by FY27-end, growth recovery likely from FY29: HSBC",
+      "detail": "Artificial intelligence (AI) is expected to affect up to 75 per cent of the business of Indian IT services companies by the end of FY27, with sector growth likely to recover to mid-single digits from FY29 as the impact of AI-led deflation eases, according to \u2026",
+      "url": "https://m.economictimes.com/tech/information-tech/ai-to-impact-up-to-75-of-indian-it-business-by-fy27-end-growth-recovery-likely-from-fy29-hsbc/articleshow/136404560.cms"
+    },
+    {
+      "time": "2026-12-03 08:05",
       "tk": "ACN",
-      "src": "The Times of India",
+      "src": "Digitimes",
       "cat": "ANALYST",
-      "hl": "Jio Platforms, Accenture to pump $480 million into venture",
-      "detail": "MUMBAI: Jio Platforms and Accenture will form a 50:50 joint venture to build and sell products that allow large enterprises to run operations",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/jio-platforms-accenture-to-pump-480-million-into-venture/articleshow/136391092.cms"
+      "hl": "Jio and Accenture form US$480 million venture to sell Reliance-tested AI to US and European firms",
+      "detail": "Jio Platforms is moving to sell AI tools it builds inside Reliance's businesses to companies in the US and Europe. Its new venture with Accenture plans to develop \"autonomous\" operations products for Reliance group companies first, then adapt them for other c\u2026",
+      "url": "https://www.digitimes.com/news/a20261203VL202/reliance-meta-telecom-ceo-google.html"
+    },
+    {
+      "time": "2026-12-03 06:27",
+      "tk": "ACN",
+      "src": "Livemint",
+      "cat": "ANALYST",
+      "hl": "Worth $480 million: What will Jio and Accenture\u2019s artificial intelligence venture spend its money on?",
+      "detail": "Jio Platforms and Accenture will invest $480 million to launch an AI products company, each holding an equal share. Expected to begin operations by mid-to-late 2027, the venture will initially target telecom, retail and energy businesses in the United States \u2026",
+      "url": "https://www.livemint.com/companies/news/worth-480-million-what-will-jio-and-accenture-s-artificial-intelligence-venture-spend-its-money-on-11796279000262.html"
+    },
+    {
+      "time": "2026-12-03 04:03",
+      "tk": "ACN",
+      "src": "Business Standard",
+      "cat": "DEAL",
+      "hl": "Jio Platforms shares gain 2% on Accenture JV; MOFSL decodes deal impact",
+      "detail": "Jio Platforms and Accenture will invest a combined $480 million to establish a new company focused on developing artificial intelligence products.",
+      "url": "https://www.business-standard.com/markets/news/jio-platforms-shares-gain-2-on-accenture-jv-mofsl-decodes-deal-impact-126120300161_1.html"
+    },
+    {
+      "time": "2026-12-03 05:44",
+      "tk": "PSYS",
+      "src": "Economictimes.com",
+      "cat": "RESULTS",
+      "hl": "\u200bKalyan Jewellers, Persistent Systems among 7 midcap stocks showing consistent sales growth over 5 years",
+      "detail": "In the Nifty Midcap 150 universe, around 16 stocks have shown consistent sales growth over the last five years (FY22 to FY26) on a rolling basis. Here is a detailed breakdown of seven stocks with over Rs 70,000 crore market cap based on data from ACE Equity. \u2026",
+      "url": "https://m.economictimes.com/markets/stocks/news/kalyan-jewellers-godfrey-phillips-among-7-midcap-stocks-showing-consistent-sales-growth-over-5-years/midcap-universe/slideshow/136404256.cms"
     },
     {
       "time": "2026-12-02 01:57",
@@ -2127,49 +2182,13 @@
       "url": "https://m.economictimes.com/markets/stocks/news/it-growth-to-be-better-in-fy28-with-ai-boost-says-nomura/articleshow/136354178.cms"
     },
     {
-      "time": "2026-12-01 07:36",
-      "tk": "MPHL",
-      "src": "Livemint",
-      "cat": "RESULTS",
-      "hl": "Mphasis employees pay the price for weak margins",
-      "detail": "Mphasis withholds employee variable pay as margin pressures mount, making it the first large IT services firm to explicitly link the payout decision to weak profitability.",
-      "url": "https://www.livemint.com/companies/news/mphasis-withholds-variable-pay-for-all-employees-margin-pressure-11796063462656.html"
-    },
-    {
-      "time": "2026-12-01 05:46",
-      "tk": "INFY",
-      "src": "BusinessLine",
-      "cat": "RESULTS",
-      "hl": "IT stocks in focus: Nomura sees FY28 IT revenue growth outpacing FY27, favours mid-caps",
-      "detail": "Except OFSS, all constituents traded in negative territory, with heavyweight stocks Tech Mahindra, TCS and Infosys emerging as the top losers",
-      "url": "https://www.thehindubusinessline.com/markets/it-stocks-in-focus-nomura-sees-fy28-it-revenue-growth-outpacing-fy27-favours-mid-caps/article71763981.ece"
-    },
-    {
-      "time": "2026-12-01 05:33",
-      "tk": "TECHM",
-      "src": "Business Standard",
-      "cat": "DEAL",
-      "hl": "Nifty IT falls 2% as rupee, AI rally weigh on sentiment; TechM top loser",
-      "detail": "Sharp appreciation of the rupee against the US dollar, with the exchange rate moving below 93 per dollar, has emerged as a significant headwind for Indian IT exporters.",
-      "url": "https://www.business-standard.com/markets/news/nifty-it-falls-2-as-rupee-ai-rally-weigh-on-sentiment-techm-top-loser-126120100253_1.html"
-    },
-    {
-      "time": "2026-12-01 03:48",
-      "tk": "LTIM",
-      "src": "Economictimes.com",
-      "cat": "ANALYST",
-      "hl": "Nomura upgrades 3 IT stocks to Buy, sees attractive sector valuations and faster growth in midcaps in 2027. Here\u2019s why",
-      "detail": "Nomura has upgraded LTM, eClerx Services and IKS Health to Buy, citing attractive valuations and improving IT sector growth prospects over the next 12\u201318 months. The brokerage believes AI disruption fears are overstated, expects midcaps to outperform largecap\u2026",
-      "url": "https://m.economictimes.com/markets/stocks/news/nomura-upgrades-3-it-stocks-to-buy-sees-attractive-sector-valuations-and-faster-growth-in-midcaps-in-2027-heres-why/articleshow/136312884.cms"
-    },
-    {
-      "time": "2026-12-01 02:22",
-      "tk": "COFG",
-      "src": "Business Standard",
-      "cat": "ANALYST",
-      "hl": "ITC, Coforge: Kotak Neo's Shrikant Chouhan sees value in two stocks",
-      "detail": "Stocks to buy today: Shrikant Chouhan of Kotak Neo has shared a bullish view on two stocks -- ITC Ltd and Coforge.",
-      "url": "https://www.business-standard.com/markets/news/stocks-to-buy-today-itc-coforge-kotak-neo-s-shrikant-chouhan-sees-value-in-two-stocks-126120100092_1.html"
+      "time": "2026-12-03 00:31",
+      "tk": "NTTD",
+      "src": "Yahoo Entertainment",
+      "cat": "MACRO",
+      "hl": "MICH\u5fae\u667a\u532f\u904b\u7b97\u651c\u624bNTT DATA\u555f\u52d5Oracle NetSuite\u5c08\u6848\u3000\u5efa\u69cb\u8de8\u570b\u591a\u6cd5\u4eba\u7ba1\u7406\u67b6\u69cb",
+      "detail": "\u3010\u8a18\u8005 \u90ed\u5922\u8fea\uff0f\u53f0\u5317 \u5831\u5c0e\u3011MICH \u5fae\u667a\u532f\u904b\u7b97\u651c\u624b NTT DATA Taiwan\uff08\u53f0\u7063\u6069\u608c\u608c\u6578\u64da\uff09\u555f\u52d5 O",
+      "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_bd7fa01a-93c6-4fa8-b356-53254259d915"
     },
     {
       "time": "2026-12-02 14:25",
@@ -2181,31 +2200,13 @@
       "url": "https://www.livemint.com/companies/news/jio-takes-first-step-towards-global-expansion-with-480-mn-accenture-venture-11796216587159.html"
     },
     {
-      "time": "2026-12-01 07:41",
-      "tk": "Sector",
-      "src": "The Times of India",
-      "cat": "AI",
-      "hl": "Trump\u2019s US visa curbs push tech firms to shift more work to India as H-1B sponsorship comes under scrutiny, but returning IT sector workers and AI adoption could limit the boost to local hiring",
-      "detail": "The country\u2019s well-established global capability centre (GCC) ecosystem also gives multinational companies a ready platform for shifting work to India. However, a rise in overseas work may not lead to a proportionate increase in recruitment, as companies coul\u2026",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/trumps-us-visa-curbs-push-tech-firms-to-shift-more-work-to-india-as-h-1b-sponsorship-comes-under-scrutiny-but-returning-it-sector-workers-and-ai-adoption-could-limit-the-boost-to-local-hiring/articleshow/136316278.cms"
-    },
-    {
-      "time": "2026-12-01 16:18",
-      "tk": "Sector",
-      "src": "BusinessLine",
+      "time": "2026-12-02 22:26",
+      "tk": "TCS",
+      "src": "Biztoc.com",
       "cat": "RESULTS",
-      "hl": "Share of revenue from top clients dips for Indian IT services players",
-      "detail": "Indian IT giants see declining revenue reliance on top clients as AI boosts smaller deals and enterprises curb tech spend.",
-      "url": "https://www.thehindubusinessline.com/info-tech/share-of-revenue-from-top-clients-dips-for-indian-it-services-players/article71765256.ece"
-    },
-    {
-      "time": "2026-12-02 11:57",
-      "tk": "ACN",
-      "src": "BusinessLine",
-      "cat": "MACRO",
-      "hl": "Accenture and Jio to launch new company to offer autonomy to global enterprises in 2027",
-      "detail": "Accenture and Jio launch a new company in 2027 to deliver autonomous, AI-enabled enterprise solutions for US and European markets.",
-      "url": "https://www.thehindubusinessline.com/info-tech/accenture-and-jio-to-launch-new-company-to-offer-autonomy-to-global-enterprises-in-2027/article71768956.ece"
+      "hl": "Tecsys Reports Financial Results for the Second Quarter of Fiscal 2027",
+      "detail": "Record Revenue Quarter with Elite\u2122 SaaS Revenuei Up 25%, Record Adjusted EBITDAii Up 59% MONTREAL, Dec. 2, 2026 /CNW/ -- Tecsys Inc. (TSX: TCS), an",
+      "url": "https://biztoc.com/x/4cd56801882efd14"
     }
   ],
   "quarterly": {
@@ -3083,9 +3084,9 @@
   },
   "forex_rates": {
     "USD": 1.0,
-    "EUR": 1.081666,
-    "JPY": 0.006219,
-    "CAD": 0.701026,
-    "INR": 0.010767
+    "EUR": 1.080614,
+    "JPY": 0.006209,
+    "CAD": 0.700128,
+    "INR": 0.010756
   }
 }
