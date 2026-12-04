@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-04T19:39:44.957991+00:00",
-  "updated_display": "04 Dec 2026, 19:39 UTC",
+  "updated": "2026-12-04T23:24:39.198079+00:00",
+  "updated_display": "04 Dec 2026, 23:24 UTC",
   "prices": {
     "TCS": {
       "price": 2500.0,
@@ -13,9 +13,9 @@
       "change": -0.4
     },
     "CTSH": {
-      "price": 66.04,
-      "display": "$66.04",
-      "change": 2.1
+      "price": 66.02,
+      "display": "$66.02",
+      "change": 2.0
     },
     "HCLT": {
       "price": 1378.5,
@@ -53,19 +53,19 @@
       "change": 0.1
     },
     "ACN": {
-      "price": 258.08,
-      "display": "$258",
-      "change": 3.4
+      "price": 256.63,
+      "display": "$257",
+      "change": 2.8
     },
     "CAP": {
-      "price": 127.85,
-      "display": "\u20ac128",
-      "change": 4.3
+      "price": 122.6,
+      "display": "\u20ac123",
+      "change": 1.0
     },
     "ATOS": {
-      "price": 24.0,
-      "display": "\u20ac24.00",
-      "change": 3.1
+      "price": 23.28,
+      "display": "\u20ac23.28",
+      "change": 3.9
     },
     "DXC": {
       "price": 15.76,
@@ -73,9 +73,9 @@
       "change": 2.5
     },
     "GIB": {
-      "price": 85.88,
-      "display": "$85.88",
-      "change": 1.9
+      "price": 85.73,
+      "display": "$85.73",
+      "change": 1.7
     }
   },
   "indices": {
@@ -88,16 +88,16 @@
       "change": -0.77
     },
     "SP500": {
-      "value": 7310.72,
-      "change": -1.29
+      "value": 7297.07,
+      "change": -1.47
     },
     "USD_INR": {
       "value": 92.96,
       "change": -0.03
     },
     "EUR_INR": {
-      "value": 100.7,
-      "change": 0.02
+      "value": 100.68,
+      "change": 0.01
     }
   },
   "historical": {
@@ -1490,7 +1490,7 @@
         228.0,
         235.0,
         250.0,
-        258.0
+        257.0
       ],
       "dl": [
         "Nov 16",
@@ -1624,8 +1624,7 @@
         120.0,
         120.0,
         121.0,
-        123.0,
-        128.0
+        123.0
       ],
       "dl": [
         "Nov 16",
@@ -1641,8 +1640,7 @@
         "Nov 30",
         "Dec 1",
         "Dec 2",
-        "Dec 3",
-        "Dec 4"
+        "Dec 3"
       ],
       "mp": [
         176.0,
@@ -1760,8 +1758,7 @@
         22.0,
         22.0,
         22.0,
-        23.0,
-        24.0
+        23.0
       ],
       "dl": [
         "Nov 16",
@@ -1777,8 +1774,7 @@
         "Nov 30",
         "Dec 1",
         "Dec 2",
-        "Dec 3",
-        "Dec 4"
+        "Dec 3"
       ],
       "mp": [
         524.0,
@@ -2172,24 +2168,6 @@
       "url": "https://hbr.org/podcast/2026/12/innovation-summit-2026-hcltechs-c-vijayakumar-on-pivoting-for-the-ai-era"
     },
     {
-      "time": "2026-12-03 08:05",
-      "tk": "ACN",
-      "src": "Digitimes",
-      "cat": "ANALYST",
-      "hl": "Jio and Accenture form US$480 million venture to sell Reliance-tested AI to US and European firms",
-      "detail": "Jio Platforms is moving to sell AI tools it builds inside Reliance's businesses to companies in the US and Europe. Its new venture with Accenture plans to develop \"autonomous\" operations products for Reliance group companies first, then adapt them for other c\u2026",
-      "url": "https://www.digitimes.com/news/a20261203VL202/reliance-meta-telecom-ceo-google.html"
-    },
-    {
-      "time": "2026-12-03 06:27",
-      "tk": "ACN",
-      "src": "Livemint",
-      "cat": "ANALYST",
-      "hl": "Worth $480 million: What will Jio and Accenture\u2019s artificial intelligence venture spend its money on?",
-      "detail": "Jio Platforms and Accenture will invest $480 million to launch an AI products company, each holding an equal share. Expected to begin operations by mid-to-late 2027, the venture will initially target telecom, retail and energy businesses in the United States \u2026",
-      "url": "https://www.livemint.com/companies/news/worth-480-million-what-will-jio-and-accenture-s-artificial-intelligence-venture-spend-its-money-on-11796279000262.html"
-    },
-    {
       "time": "2026-12-03 05:44",
       "tk": "PSYS",
       "src": "Economictimes.com",
@@ -2208,6 +2186,15 @@
       "url": "https://m.economictimes.com/markets/stocks/news/it-growth-to-be-better-in-fy28-with-ai-boost-says-nomura/articleshow/136354178.cms"
     },
     {
+      "time": "2026-12-03 19:45",
+      "tk": "NTTD",
+      "src": "Presseportal.de",
+      "cat": "DEAL",
+      "hl": "NTT DATA Business Solutions launches GLASSWING for SAP Cloud ERP",
+      "detail": "Bielefeld, Germany (ots) - NTT DATA Business Solutions today announced the availability of its innovative software solution GLASSWING for SAP Cloud ERP, an SAP-certified cloud...",
+      "url": "https://www.presseportal.de/en/pm/24336/6402984"
+    },
+    {
       "time": "2026-12-03 00:31",
       "tk": "NTTD",
       "src": "Yahoo Entertainment",
@@ -2224,6 +2211,15 @@
       "hl": "Tecsys Reports Financial Results for the Second Quarter of Fiscal 2027",
       "detail": "Record Revenue Quarter with Elite\u2122 SaaS Revenuei Up 25%, Record Adjusted EBITDAii Up 59% MONTREAL, Dec. 2, 2026 /CNW/ -- Tecsys Inc. (TSX: TCS), an",
       "url": "https://biztoc.com/x/4cd56801882efd14"
+    },
+    {
+      "time": "2026-12-03 06:27",
+      "tk": "ACN",
+      "src": "Livemint",
+      "cat": "ANALYST",
+      "hl": "Worth $480 million: What will Jio and Accenture\u2019s artificial intelligence venture spend its money on?",
+      "detail": "Jio Platforms and Accenture will invest $480 million to launch an AI products company, each holding an equal share. Expected to begin operations by mid-to-late 2027, the venture will initially target telecom, retail and energy businesses in the United States \u2026",
+      "url": "https://www.livemint.com/companies/news/worth-480-million-what-will-jio-and-accenture-s-artificial-intelligence-venture-spend-its-money-on-11796279000262.html"
     },
     {
       "time": "2026-12-03 04:03",
@@ -3110,9 +3106,9 @@
   },
   "forex_rates": {
     "USD": 1.0,
-    "EUR": 1.083189,
+    "EUR": 1.082954,
     "JPY": 0.006223,
-    "CAD": 0.703497,
+    "CAD": 0.702543,
     "INR": 0.010757
   }
 }
