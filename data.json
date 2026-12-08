@@ -1,16 +1,16 @@
 {
-  "updated": "2026-12-08T00:25:01.381646+00:00",
-  "updated_display": "08 Dec 2026, 00:25 UTC",
+  "updated": "2026-12-08T05:16:45.981060+00:00",
+  "updated_display": "08 Dec 2026, 05:16 UTC",
   "prices": {
     "TCS": {
-      "price": 2546.0,
-      "display": "\u20b92,546",
-      "change": 1.8
+      "price": 2688.0,
+      "display": "\u20b92,688",
+      "change": 0.9
     },
     "INFY": {
-      "price": 1171.3,
-      "display": "\u20b91,171",
-      "change": 1.7
+      "price": 1248.9,
+      "display": "\u20b91,249",
+      "change": 2.2
     },
     "CTSH": {
       "price": 63.88,
@@ -18,39 +18,39 @@
       "change": -3.2
     },
     "HCLT": {
-      "price": 1438.8,
-      "display": "\u20b91,439",
-      "change": 4.4
-    },
-    "WIPRO": {
-      "price": 195.49,
-      "display": "\u20b9195",
-      "change": 2.6
-    },
-    "TECHM": {
-      "price": 913.9,
-      "display": "\u20b9914",
+      "price": 1542.1,
+      "display": "\u20b91,542",
       "change": 2.0
     },
+    "WIPRO": {
+      "price": 201.96,
+      "display": "\u20b9202",
+      "change": 0.5
+    },
+    "TECHM": {
+      "price": 948.1,
+      "display": "\u20b9948",
+      "change": -1.6
+    },
     "LTIM": {
-      "price": 4260.8,
-      "display": "\u20b94,261",
-      "change": 1.5
+      "price": 4517.9,
+      "display": "\u20b94,518",
+      "change": 1.1
     },
     "MPHL": {
-      "price": 2368.0,
-      "display": "\u20b92,368",
-      "change": -0.5
+      "price": 2431.5,
+      "display": "\u20b92,432",
+      "change": 2.7
     },
     "PSYS": {
-      "price": 6160.0,
-      "display": "\u20b96,160",
-      "change": 0.2
+      "price": 6447.0,
+      "display": "\u20b96,447",
+      "change": 0.7
     },
     "COFG": {
-      "price": 2122.0,
-      "display": "\u20b92,122",
-      "change": 2.8
+      "price": 2259.4,
+      "display": "\u20b92,259",
+      "change": 0.3
     },
     "ACN": {
       "price": 247.95,
@@ -80,24 +80,24 @@
   },
   "indices": {
     "SENSEX": {
-      "value": 83796.94,
-      "change": 0.52
+      "value": 85165.95,
+      "change": 0.81
     },
     "NIFTY_IT": {
-      "value": 32923.9,
-      "change": 1.94
+      "value": 34784.8,
+      "change": 0.99
     },
     "SP500": {
       "value": 7222.54,
       "change": -1.02
     },
     "USD_INR": {
-      "value": 92.71,
-      "change": -0.28
+      "value": 92.54,
+      "change": -0.47
     },
     "EUR_INR": {
-      "value": 100.86,
-      "change": 0.25
+      "value": 100.5,
+      "change": -0.1
     }
   },
   "historical": {
@@ -168,7 +168,9 @@
         2625.0,
         2522.0,
         2500.0,
-        2546.0
+        2546.0,
+        2665.0,
+        2687.0
       ],
       "dl": [
         "Nov 18",
@@ -182,7 +184,9 @@
         "Dec 1",
         "Dec 2",
         "Dec 3",
-        "Dec 4"
+        "Dec 4",
+        "Dec 7",
+        "Dec 8"
       ],
       "mp": [
         3448.0,
@@ -302,7 +306,9 @@
         1177.0,
         1156.0,
         1152.0,
-        1171.0
+        1171.0,
+        1222.0,
+        1249.0
       ],
       "dl": [
         "Nov 18",
@@ -316,7 +322,9 @@
         "Dec 1",
         "Dec 2",
         "Dec 3",
-        "Dec 4"
+        "Dec 4",
+        "Dec 7",
+        "Dec 8"
       ],
       "mp": [
         1390.0,
@@ -572,7 +580,9 @@
         1434.0,
         1395.0,
         1378.0,
-        1439.0
+        1439.0,
+        1512.0,
+        1543.0
       ],
       "dl": [
         "Nov 18",
@@ -586,7 +596,9 @@
         "Dec 1",
         "Dec 2",
         "Dec 3",
-        "Dec 4"
+        "Dec 4",
+        "Dec 7",
+        "Dec 8"
       ],
       "mp": [
         1303.0,
@@ -706,7 +718,9 @@
         196.0,
         193.0,
         191.0,
-        195.0
+        195.0,
+        201.0,
+        202.0
       ],
       "dl": [
         "Nov 18",
@@ -720,7 +734,9 @@
         "Dec 1",
         "Dec 2",
         "Dec 3",
-        "Dec 4"
+        "Dec 4",
+        "Dec 7",
+        "Dec 8"
       ],
       "mp": [
         218.0,
@@ -840,7 +856,9 @@
         924.0,
         906.0,
         896.0,
-        914.0
+        914.0,
+        963.0,
+        948.0
       ],
       "dl": [
         "Nov 18",
@@ -854,7 +872,9 @@
         "Dec 1",
         "Dec 2",
         "Dec 3",
-        "Dec 4"
+        "Dec 4",
+        "Dec 7",
+        "Dec 8"
       ],
       "mp": [
         582.0,
@@ -974,7 +994,9 @@
         4365.0,
         4234.0,
         4199.0,
-        4261.0
+        4261.0,
+        4470.0,
+        4516.0
       ],
       "dl": [
         "Nov 18",
@@ -988,7 +1010,9 @@
         "Dec 1",
         "Dec 2",
         "Dec 3",
-        "Dec 4"
+        "Dec 4",
+        "Dec 7",
+        "Dec 8"
       ],
       "mp": [
         6022.0,
@@ -1108,7 +1132,8 @@
         2468.0,
         2424.0,
         2380.0,
-        2368.0
+        2368.0,
+        2432.0
       ],
       "dl": [
         "Nov 18",
@@ -1122,7 +1147,8 @@
         "Dec 1",
         "Dec 2",
         "Dec 3",
-        "Dec 4"
+        "Dec 4",
+        "Dec 8"
       ],
       "mp": [
         2561.0,
@@ -1242,7 +1268,9 @@
         6290.0,
         6183.0,
         6148.0,
-        6160.0
+        6160.0,
+        6401.0,
+        6444.0
       ],
       "dl": [
         "Nov 18",
@@ -1256,7 +1284,9 @@
         "Dec 1",
         "Dec 2",
         "Dec 3",
-        "Dec 4"
+        "Dec 4",
+        "Dec 7",
+        "Dec 8"
       ],
       "mp": [
         3625.0,
@@ -1376,7 +1406,9 @@
         2082.0,
         2063.0,
         2065.0,
-        2122.0
+        2122.0,
+        2252.0,
+        2259.0
       ],
       "dl": [
         "Nov 18",
@@ -1390,7 +1422,9 @@
         "Dec 1",
         "Dec 2",
         "Dec 3",
-        "Dec 4"
+        "Dec 4",
+        "Dec 7",
+        "Dec 8"
       ],
       "mp": [
         1222.0,
@@ -2126,6 +2160,15 @@
   },
   "news": [
     {
+      "time": "2026-12-07 02:11",
+      "tk": "INFY",
+      "src": "Biztoc.com",
+      "cat": "AI",
+      "hl": "Infosys founder says not hiring entry-level staff due to AI is a business-killer",
+      "detail": "Infosys founder Narayana Murthy has urged Indian tech businesses to continue hiring entry-level staff, arguing that relying on AI instead is counterproductive.\nMurthy last Friday delivered a lecture in honor of Prof. Vaidyeswaran Rajaraman, an early champion \u2026",
+      "url": "https://biztoc.com/x/1fcd2842328ce939"
+    },
+    {
       "time": "2026-12-06 18:37",
       "tk": "WIPRO",
       "src": "BusinessLine",
@@ -2142,6 +2185,15 @@
       "hl": "Mohit Joshi\u2019s three-year reset at TechM: From removing double hats to measuring AI revenue",
       "detail": "Tech Mahindra CEO Mohit Joshi\u2019s 3-year reset targets 15% EBIT by FY27, boosts $1B+ deal wins, and will start reporting AI revenue in H2 FY27.",
       "url": "https://timesofindia.indiatimes.com/business/india-business/mohit-joshis-three-year-reset-at-techm-from-removing-double-hats-to-measuring-ai-revenue/articleshow/136507498.cms"
+    },
+    {
+      "time": "2026-12-07 05:13",
+      "tk": "LTIM",
+      "src": "Google News",
+      "cat": "AI",
+      "hl": "Nifty IT surges 3% amid concerns over Nvidia's role in AI financing; LTM, Coforge lead gains - Moneycontrol.com",
+      "detail": "<ol><li>Nifty IT surges 3% amid concerns over Nvidia's role in AI financing; LTM, Coforge lead gains\u00a0\u00a0Moneycontrol.com\r\n</li><li>IT helps Indian shares eke out gains contrasting Asia slide\u00a0\u00a0Reuters\r\n</li><li>Markets rise as IT stocks jump 4.6%, easing crude o\u2026",
+      "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMi6gFBVV95cUxPQy11QjkyZms2RFJzSFp3V3dVOGlGZHNkTU9MNlRrcml2R2JyZmtwcVBrWjRnTWJXcDZqMThVTnpWbXE3T2RUX3V6Z3g4RUhxdDhrb0NRU0ZtTzBmQTMzeW8tVk9iNVAxYlE0OERONEp2ZnpkWlI4cFVwTFlKdFlONFpqdVZlcktxZWloVjAzTHRyTnV2Rkg4S0Q3aE1lVnlvZkhkd284d0h3N2pFNXdMRUx3NGk1aDBFOVlWWnJpT2U3MnhPUGpOaDlfZnhkLUdSRHp1WTFCYWRpanR6TzRKeS12dXQyc3B4WWc?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jBqlv_K5LvE5k8BWAuMBBQzOJ3vMXYGTf_1CN-SHmjJ3JSaTcEkrGrZjoKBPmDbGLE-dmvaldco17VIU4Msp12kTn1qRH8-"
     },
     {
       "time": "2026-12-07 00:14",
@@ -2425,16 +2477,6 @@
     "WIPRO": {
       "quarters": [
         {
-          "date": "2026-03-31",
-          "label": "Q4 FY26",
-          "rev": 242.36,
-          "rev_usd": 2.58,
-          "ebit_margin": 17.1,
-          "op_profit": 41366.0,
-          "fcf": 26.91,
-          "fcf_usd": 0.29
-        },
-        {
           "date": "2026-06-30",
           "label": "Q1 FY27",
           "rev": 244.79,
@@ -2456,18 +2498,18 @@
         }
       ],
       "annual": {
-        "rev": 734.7,
+        "rev": 492.3,
         "rev_usd": 10.4,
         "growth": null,
-        "ebit_margin": 16.3,
-        "op_profit": 119783,
-        "op_profit_usd": 1696,
-        "fcf": 105.2,
-        "fcf_usd": 1.11
+        "ebit_margin": 15.9,
+        "op_profit": 78417,
+        "op_profit_usd": 1657,
+        "fcf": 78.29,
+        "fcf_usd": 0.82
       },
       "fy_end_month": 3,
       "currency": "INR",
-      "usd_rate": 0.014156
+      "usd_rate": 0.021124
     },
     "TECHM": {
       "quarters": [
@@ -3008,9 +3050,9 @@
   },
   "forex_rates": {
     "USD": 1.0,
-    "EUR": 1.087903,
-    "JPY": 0.006243,
-    "CAD": 0.701853,
-    "INR": 0.010786
+    "EUR": 1.086248,
+    "JPY": 0.00623,
+    "CAD": 0.700795,
+    "INR": 0.010806
   }
 }
