@@ -1,16 +1,16 @@
 {
-  "updated": "2026-12-09T01:58:54.246819+00:00",
-  "updated_display": "09 Dec 2026, 01:58 UTC",
+  "updated": "2026-12-09T07:48:31.011836+00:00",
+  "updated_display": "09 Dec 2026, 07:48 UTC",
   "prices": {
     "TCS": {
-      "price": 2664.6,
-      "display": "\u20b92,665",
-      "change": 4.7
+      "price": 2725.2,
+      "display": "\u20b92,725",
+      "change": 2.2
     },
     "INFY": {
-      "price": 1221.9,
-      "display": "\u20b91,222",
-      "change": 4.3
+      "price": 1251.8,
+      "display": "\u20b91,252",
+      "change": 1.9
     },
     "CTSH": {
       "price": 64.3,
@@ -18,39 +18,39 @@
       "change": 0.7
     },
     "HCLT": {
-      "price": 1512.0,
-      "display": "\u20b91,512",
-      "change": 5.1
+      "price": 1593.0,
+      "display": "\u20b91,593",
+      "change": 2.4
     },
     "WIPRO": {
-      "price": 200.9,
-      "display": "\u20b9201",
-      "change": 2.8
+      "price": 203.54,
+      "display": "\u20b9204",
+      "change": 0.6
     },
     "TECHM": {
-      "price": 963.05,
-      "display": "\u20b9963",
-      "change": 5.4
+      "price": 967.2,
+      "display": "\u20b9967",
+      "change": 0.9
     },
     "LTIM": {
-      "price": 4470.5,
-      "display": "\u20b94,470",
-      "change": 4.9
+      "price": 4552.8,
+      "display": "\u20b94,553",
+      "change": 1.8
     },
     "MPHL": {
-      "price": 2480.0,
-      "display": "\u20b92,480",
-      "change": 4.7
+      "price": 2515.9,
+      "display": "\u20b92,516",
+      "change": 2.3
     },
     "PSYS": {
-      "price": 6401.0,
-      "display": "\u20b96,401",
-      "change": 3.9
+      "price": 6463.0,
+      "display": "\u20b96,463",
+      "change": 1.0
     },
     "COFG": {
-      "price": 2252.0,
-      "display": "\u20b92,252",
-      "change": 6.1
+      "price": 2267.4,
+      "display": "\u20b92,267",
+      "change": -0.0
     },
     "ACN": {
       "price": 251.95,
@@ -80,24 +80,24 @@
   },
   "indices": {
     "SENSEX": {
-      "value": 84406.94,
-      "change": -0.08
+      "value": 84566.36,
+      "change": 0.19
     },
     "NIFTY_IT": {
-      "value": 34655.9,
-      "change": 0.62
+      "value": 35191.35,
+      "change": 1.55
     },
     "SP500": {
       "value": 7257.08,
       "change": 0.48
     },
     "USD_INR": {
-      "value": 92.53,
-      "change": -0.22
+      "value": 92.45,
+      "change": -0.3
     },
     "EUR_INR": {
-      "value": 100.58,
-      "change": -0.15
+      "value": 100.43,
+      "change": -0.29
     }
   },
   "historical": {
@@ -168,7 +168,9 @@
         2522.0,
         2500.0,
         2546.0,
-        2665.0
+        2665.0,
+        2667.0,
+        2726.0
       ],
       "dl": [
         "Nov 19",
@@ -182,7 +184,9 @@
         "Dec 2",
         "Dec 3",
         "Dec 4",
-        "Dec 7"
+        "Dec 7",
+        "Dec 8",
+        "Dec 9"
       ],
       "mp": [
         3448.0,
@@ -302,7 +306,9 @@
         1156.0,
         1152.0,
         1171.0,
-        1222.0
+        1222.0,
+        1229.0,
+        1252.0
       ],
       "dl": [
         "Nov 19",
@@ -316,7 +322,9 @@
         "Dec 2",
         "Dec 3",
         "Dec 4",
-        "Dec 7"
+        "Dec 7",
+        "Dec 8",
+        "Dec 9"
       ],
       "mp": [
         1390.0,
@@ -572,7 +580,9 @@
         1395.0,
         1378.0,
         1439.0,
-        1512.0
+        1512.0,
+        1555.0,
+        1593.0
       ],
       "dl": [
         "Nov 19",
@@ -586,7 +596,9 @@
         "Dec 2",
         "Dec 3",
         "Dec 4",
-        "Dec 7"
+        "Dec 7",
+        "Dec 8",
+        "Dec 9"
       ],
       "mp": [
         1303.0,
@@ -706,7 +718,9 @@
         193.0,
         191.0,
         195.0,
-        201.0
+        201.0,
+        202.0,
+        204.0
       ],
       "dl": [
         "Nov 19",
@@ -720,7 +734,9 @@
         "Dec 2",
         "Dec 3",
         "Dec 4",
-        "Dec 7"
+        "Dec 7",
+        "Dec 8",
+        "Dec 9"
       ],
       "mp": [
         218.0,
@@ -840,7 +856,9 @@
         906.0,
         896.0,
         914.0,
-        963.0
+        963.0,
+        958.0,
+        967.0
       ],
       "dl": [
         "Nov 19",
@@ -854,7 +872,9 @@
         "Dec 2",
         "Dec 3",
         "Dec 4",
-        "Dec 7"
+        "Dec 7",
+        "Dec 8",
+        "Dec 9"
       ],
       "mp": [
         582.0,
@@ -974,7 +994,8 @@
         4234.0,
         4199.0,
         4261.0,
-        4470.0
+        4470.0,
+        4553.0
       ],
       "dl": [
         "Nov 19",
@@ -988,7 +1009,8 @@
         "Dec 2",
         "Dec 3",
         "Dec 4",
-        "Dec 7"
+        "Dec 7",
+        "Dec 9"
       ],
       "mp": [
         6022.0,
@@ -1108,7 +1130,9 @@
         2424.0,
         2380.0,
         2368.0,
-        2480.0
+        2480.0,
+        2459.0,
+        2516.0
       ],
       "dl": [
         "Nov 19",
@@ -1122,7 +1146,9 @@
         "Dec 2",
         "Dec 3",
         "Dec 4",
-        "Dec 7"
+        "Dec 7",
+        "Dec 8",
+        "Dec 9"
       ],
       "mp": [
         2561.0,
@@ -1242,7 +1268,8 @@
         6183.0,
         6148.0,
         6160.0,
-        6401.0
+        6401.0,
+        6463.0
       ],
       "dl": [
         "Nov 19",
@@ -1256,7 +1283,8 @@
         "Dec 2",
         "Dec 3",
         "Dec 4",
-        "Dec 7"
+        "Dec 7",
+        "Dec 9"
       ],
       "mp": [
         3625.0,
@@ -1376,7 +1404,9 @@
         2063.0,
         2065.0,
         2122.0,
-        2252.0
+        2252.0,
+        2268.0,
+        2267.0
       ],
       "dl": [
         "Nov 19",
@@ -1390,7 +1420,9 @@
         "Dec 2",
         "Dec 3",
         "Dec 4",
-        "Dec 7"
+        "Dec 7",
+        "Dec 8",
+        "Dec 9"
       ],
       "mp": [
         1222.0,
@@ -2126,6 +2158,51 @@
   },
   "news": [
     {
+      "time": "2026-12-08 07:27",
+      "tk": "INFY",
+      "src": "BusinessLine",
+      "cat": "MACRO",
+      "hl": "Stocks drift higher; Nifty above 26,000 as Fed decision awaited",
+      "detail": "Titan leads Nifty gainers with a 3.39% rise, while HCLTech and Infosys advance over 2%. Investors track crude oil prices, rupee movement and the US Federal Reserve\u2019s policy decision.",
+      "url": "https://www.thehindubusinessline.com/markets/stocks-drift-higher-nifty-above-26000-as-fed-decision-awaited/article71790452.ece"
+    },
+    {
+      "time": "2026-12-08 07:05",
+      "tk": "TCS",
+      "src": "BusinessLine",
+      "cat": "AI",
+      "hl": "TCS shares rise over 1% as company expands AI capabilities through Mistral tie-up",
+      "detail": "Tata Consultancy Services (TCS) said it has become the first systems integrator to build custom solutions with Mistral\u2019s Crash Dynamics model, a capability demonstrator for applying \u201cPhysics AI\u201d in automotive engineering.",
+      "url": "https://www.thehindubusinessline.com/markets/stock-markets/tcs-shares-rise-over-1-as-company-expands-ai-capabilities-through-mistral-tie-up/article71790372.ece"
+    },
+    {
+      "time": "2026-12-08 05:52",
+      "tk": "TECHM",
+      "src": "Economictimes.com",
+      "cat": "RESULTS",
+      "hl": "Tech Mahindra shares fall 4% after firm\u2019s AI day. Here\u2019s what Motilal Oswal, Emkay, others are saying",
+      "detail": "Tech Mahindra shares fell after the company's AI Day presentation, where it outlined its AI-led transformation initiatives, Project Helix and Project Fortius. The company highlighted 12 consecutive quarters of margin expansion and an EBIT margin of 14.8% in Q\u2026",
+      "url": "https://m.economictimes.com/markets/stocks/news/tech-mahindra-shares-fall-4-after-firms-ai-day-heres-what-motilal-oswal-emkay-others-are-saying/articleshow/136549404.cms"
+    },
+    {
+      "time": "2026-12-08 03:21",
+      "tk": "ACN",
+      "src": "Livemint",
+      "cat": "PEOPLE",
+      "hl": "Who is Manish Sharma? Mumbai-born executive returns as Accenture Americas CEO after John Walsh's exit",
+      "detail": "Mumbai-born Manish Sharma has returned to lead Accenture\u2019s Americas business while continuing as its chief strategy and reinvention services officer. Here is a look at his career, education and leadership roles at the company.",
+      "url": "https://www.livemint.com/companies/people/who-is-manish-sharma-mumbai-born-executive-returns-as-accenture-americas-ceo-after-john-walshs-exit-11796699442707.html"
+    },
+    {
+      "time": "2026-12-08 04:22",
+      "tk": "COFG",
+      "src": "Economictimes.com",
+      "cat": "DEAL",
+      "hl": "Coforge among 9 stocks showing White Marubozu pattern",
+      "detail": "A White Marubozu is a bullish candlestick pattern in which the opening price is the lowest and the closing price is the highest for the session. It is represented by a long green or white candle with no upper shadow and little or no lower shadow, indicating s\u2026",
+      "url": "https://m.economictimes.com/markets/stocks/news/coforge-among-9-stocks-showing-white-marubozu-pattern/trend-watch/slideshow/136547837.cms"
+    },
+    {
       "time": "2026-12-08 01:06",
       "tk": "Sector",
       "src": "Economictimes.com",
@@ -2133,42 +2210,6 @@
       "hl": "Indian IT stocks rally over 4% as Nvidia concerns trigger global fund rotation",
       "detail": "Shares of India's software exporters rose significantly as investors moved funds from AI hardware to software services. The Nifty IT index increased by 4.62% amidst a sell-off in Taiwanese stocks. Nvidia's decision to review shipments has raised concerns abou\u2026",
       "url": "https://m.economictimes.com/markets/stocks/news/indian-it-stocks-rally-4-6-as-nvidia-concerns-trigger-global-fund-rotation/articleshow/136545119.cms"
-    },
-    {
-      "time": "2026-12-07 16:05",
-      "tk": "TECHM",
-      "src": "Livemint",
-      "cat": "AI",
-      "hl": "Tech Mahindra rewrites jobs, rewards as AI transforms work",
-      "detail": "Tech Mahindra expects to create new roles based on employees' AI skills, offer bonuses tied to AI outcomes, and eliminate non-billable customer support jobs",
-      "url": "https://www.livemint.com/companies/news/tech-mahindra-rewrites-jobs-rewards-as-ai-transforms-work-11796652979511.html"
-    },
-    {
-      "time": "2026-12-07 15:38",
-      "tk": "WIPRO",
-      "src": "The Times of India",
-      "cat": "ANALYST",
-      "hl": "Top 5 stocks to buy today: Stock market recommendations for December 8, 2026; check list",
-      "detail": "Stock market recommendations: JSW Steel, Naukri, Hindustan Petroleum Corp, Indian Bank, and Wipro are the top stocks to buy today on December 8, 2026 as picked by Somil Mehta, Head of Retail Research, Mirae Asset ShareKhan.",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/top-stock-recommendations-for-december-08-2026-jsw-steel-naukri-hindustan-petroleum-corp-indian-bank-wipro-stocks-to-buy-today/articleshow/136534778.cms"
-    },
-    {
-      "time": "2026-12-08 01:58",
-      "tk": "ACN",
-      "src": "The Times of India",
-      "cat": "RESULTS",
-      "hl": "In 1995, he began his professional journey at Accenture; 31 years later, after working across several business and operational functions, Manish Sharma becomes the Accenture Americas CEO",
-      "detail": "Manish Sharma has stepped into the role of CEO for Accenture Americas with immediate effect. His predecessor's termination followed a thorough investigation revealing policy violations. Previously, Sharma directed the Americas business during fiscal years 202\u2026",
-      "url": "https://timesofindia.indiatimes.com/life-style/people/who-is-manish-sharma-meet-the-indian-origin-american-executive-taking-over-as-accenture-americas-ceo-after-john-walshs-exit/articleshow/136545513.cms"
-    },
-    {
-      "time": "2026-12-08 00:55",
-      "tk": "ACN",
-      "src": "Biztoc.com",
-      "cat": "ANALYST",
-      "hl": "Accenture Song and Arm execs dissect uneven AI adoption: shoppers trust chatbots more than best friends, but agents made less than 1% of holiday buys",
-      "detail": "Shoppers already trust the chatbot. They just haven\u2019t handed it the credit card.\nFewer than 1% of U.S. purchases over Black Friday and Cyber Monday were made by AI agents, Ndidi Oteh, global CEO of Accenture Song, said onstage at Fortune Brainstorm AI in San \u2026",
-      "url": "https://biztoc.com/x/5a77bf646bce735b"
     },
     {
       "time": "2026-12-07 05:13",
@@ -2196,6 +2237,15 @@
       "hl": "NTT eyes partners to chase 3-gigawatt data center growth target",
       "detail": "NTT Data Group is seeking equity and debt investors for its overseas data center projects to better compete with other AI infrastructure providers and meet surging demand.\nThe Asian country\u2019s largest data center operator, owned by government-backed NTT, is re\u2026",
       "url": "https://biztoc.com/x/c75ba3c2ae323ca1"
+    },
+    {
+      "time": "2026-12-08 02:00",
+      "tk": "Sector",
+      "src": "Livemint",
+      "cat": "DEAL",
+      "hl": "India's IT industry needs to reboot for the age of AI\u2014here's how",
+      "detail": "The IT sector\u2019s traditional business model is threatened by growing AI use, but Indian firms should view this as an opportunity to reinvent themselves and their offerings for a new era",
+      "url": "https://www.livemint.com/opinion/online-views/indias-it-industry-needs-to-reboot-for-the-age-of-ai-heres-how-11796668080402.html"
     },
     {
       "time": "2026-12-07 12:17",
@@ -3052,9 +3102,9 @@
   },
   "forex_rates": {
     "USD": 1.0,
-    "EUR": 1.087075,
-    "JPY": 0.006216,
-    "CAD": 0.701971,
-    "INR": 0.010808
+    "EUR": 1.086838,
+    "JPY": 0.006203,
+    "CAD": 0.701961,
+    "INR": 0.010817
   }
 }
