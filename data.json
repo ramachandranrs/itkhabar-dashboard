@@ -1,16 +1,16 @@
 {
-  "updated": "2026-12-10T06:21:07.973819+00:00",
-  "updated_display": "10 Dec 2026, 06:21 UTC",
+  "updated": "2026-12-10T11:24:36.265985+00:00",
+  "updated_display": "10 Dec 2026, 11:24 UTC",
   "prices": {
     "TCS": {
-      "price": 2688.7,
-      "display": "\u20b92,689",
-      "change": -0.2
+      "price": 2670.1,
+      "display": "\u20b92,670",
+      "change": -0.9
     },
     "INFY": {
-      "price": 1231.0,
-      "display": "\u20b91,231",
-      "change": -1.7
+      "price": 1228.0,
+      "display": "\u20b91,228",
+      "change": -2.0
     },
     "CTSH": {
       "price": 63.59,
@@ -18,39 +18,39 @@
       "change": -1.1
     },
     "HCLT": {
-      "price": 1568.9,
-      "display": "\u20b91,569",
-      "change": -2.2
+      "price": 1556.5,
+      "display": "\u20b91,556",
+      "change": -3.0
     },
     "WIPRO": {
-      "price": 200.25,
+      "price": 200.03,
       "display": "\u20b9200",
-      "change": -2.0
+      "change": -2.1
     },
     "TECHM": {
-      "price": 955.0,
-      "display": "\u20b9955",
-      "change": -0.8
+      "price": 947.8,
+      "display": "\u20b9948",
+      "change": -1.5
     },
     "LTIM": {
-      "price": 4489.1,
-      "display": "\u20b94,489",
-      "change": -1.3
+      "price": 4480.0,
+      "display": "\u20b94,480",
+      "change": -2.0
     },
     "MPHL": {
-      "price": 2446.8,
-      "display": "\u20b92,447",
-      "change": -3.1
+      "price": 2459.0,
+      "display": "\u20b92,459",
+      "change": -2.6
     },
     "PSYS": {
-      "price": 6302.5,
-      "display": "\u20b96,302",
-      "change": -1.9
+      "price": 6292.5,
+      "display": "\u20b96,292",
+      "change": -2.1
     },
     "COFG": {
-      "price": 2231.1,
-      "display": "\u20b92,231",
-      "change": -2.1
+      "price": 2235.0,
+      "display": "\u20b92,235",
+      "change": -1.9
     },
     "ACN": {
       "price": 243.7,
@@ -58,14 +58,14 @@
       "change": -3.3
     },
     "CAP": {
-      "price": 129.35,
-      "display": "\u20ac129",
-      "change": 2.6
+      "price": 126.75,
+      "display": "\u20ac127",
+      "change": -2.6
     },
     "ATOS": {
-      "price": 24.16,
-      "display": "\u20ac24.16",
-      "change": 0.6
+      "price": 23.26,
+      "display": "\u20ac23.26",
+      "change": -2.0
     },
     "DXC": {
       "price": 15.22,
@@ -80,24 +80,24 @@
   },
   "indices": {
     "SENSEX": {
-      "value": 84387.46,
-      "change": -0.15
+      "value": 83968.29,
+      "change": -0.64
     },
     "NIFTY_IT": {
-      "value": 34625.95,
-      "change": -1.47
+      "value": 34495.1,
+      "change": -1.85
     },
     "SP500": {
       "value": 7258.07,
       "change": 0.01
     },
     "USD_INR": {
-      "value": 92.66,
-      "change": 0.13
+      "value": 92.68,
+      "change": 0.15
     },
     "EUR_INR": {
-      "value": 100.83,
-      "change": 0.37
+      "value": 100.74,
+      "change": 0.27
     }
   },
   "historical": {
@@ -168,7 +168,7 @@
         2665.0,
         2667.0,
         2693.0,
-        2689.0
+        2670.0
       ],
       "dl": [
         "Nov 20",
@@ -302,7 +302,7 @@
         1222.0,
         1229.0,
         1253.0,
-        1231.0
+        1228.0
       ],
       "dl": [
         "Nov 20",
@@ -568,7 +568,7 @@
         1512.0,
         1555.0,
         1605.0,
-        1569.0
+        1556.0
       ],
       "dl": [
         "Nov 20",
@@ -836,7 +836,7 @@
         963.0,
         958.0,
         962.0,
-        955.0
+        948.0
       ],
       "dl": [
         "Nov 20",
@@ -969,7 +969,8 @@
         4261.0,
         4470.0,
         4547.0,
-        4489.0
+        4570.0,
+        4480.0
       ],
       "dl": [
         "Nov 20",
@@ -984,6 +985,7 @@
         "Dec 4",
         "Dec 7",
         "Dec 8",
+        "Dec 9",
         "Dec 10"
       ],
       "mp": [
@@ -1102,7 +1104,7 @@
         2480.0,
         2459.0,
         2524.0,
-        2446.0
+        2459.0
       ],
       "dl": [
         "Nov 20",
@@ -1236,7 +1238,7 @@
         6401.0,
         6425.0,
         6425.0,
-        6306.0
+        6292.0
       ],
       "dl": [
         "Nov 20",
@@ -1370,7 +1372,7 @@
         2252.0,
         2268.0,
         2278.0,
-        2231.0
+        2235.0
       ],
       "dl": [
         "Nov 20",
@@ -1635,7 +1637,9 @@
         123.0,
         128.0,
         126.0,
-        129.0
+        129.0,
+        130.0,
+        127.0
       ],
       "dl": [
         "Nov 20",
@@ -1650,7 +1654,9 @@
         "Dec 3",
         "Dec 4",
         "Dec 7",
-        "Dec 8"
+        "Dec 8",
+        "Dec 9",
+        "Dec 10"
       ],
       "mp": [
         176.0,
@@ -1767,7 +1773,9 @@
         23.0,
         24.0,
         24.0,
-        24.0
+        24.0,
+        24.0,
+        23.0
       ],
       "dl": [
         "Nov 20",
@@ -1782,7 +1790,9 @@
         "Dec 3",
         "Dec 4",
         "Dec 7",
-        "Dec 8"
+        "Dec 8",
+        "Dec 9",
+        "Dec 10"
       ],
       "mp": [
         524.0,
@@ -2100,40 +2110,13 @@
   },
   "news": [
     {
-      "time": "2026-12-09 02:31",
-      "tk": "INFY",
+      "time": "2026-12-09 09:15",
+      "tk": "TECHM",
       "src": "Business Standard",
       "cat": "MACRO",
-      "hl": "Stocks to watch: SpiceJet, Swiggy, Ixigo, SML Mahindra, Infosys, Tata Steel",
-      "detail": "Stocks to watch today: Instamart will exit around 10 smaller cities. The move comes days after the company reportedly laid off around 340 employees.",
-      "url": "https://www.business-standard.com/markets/news/stocks-to-watch-spicejet-swiggy-ixigo-sml-mahindra-infosys-tata-steel-126120900090_1.html"
-    },
-    {
-      "time": "2026-12-09 06:02",
-      "tk": "CAP",
-      "src": "Google News",
-      "cat": "MACRO",
-      "hl": "Student loans staff to strike over plans to outsource jobs to tech giant Capgemini - BBC",
-      "detail": "Student loans staff to strike over plans to outsource jobs to tech giant Capgemini\u00a0\u00a0BBC",
-      "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMiW0FVX3lxTE05TEpWcnM3aE9xb3czX0ZESDg1NEVjSHluSnBvRkVpaG5XN2FMRDJKS0Jyb1FPRU5Ddm9meWhNeG9wdU5tQ01LQkY4LXNQTGJzSGRkaDU3UnhkLU0?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jARsNI5pTytx0VNsakwhFh_efINCgKvl5x7Q0uc2ZEUWnxKs873q8ljoFUButT1RS1alfTZ9A4hm0XFzQv9tNt_Q2UphQOv"
-    },
-    {
-      "time": "2026-12-09 03:10",
-      "tk": "ACN",
-      "src": "Biztoc.com",
-      "cat": "PEOPLE",
-      "hl": "Accenture Didn\u2019t Flinch in Firing Its Americas CEO. He Forfeits Nearly $14 Million",
-      "detail": "After Nvidia looked past Jensen Huang\u2019s misbehavior, the consulting giant\u2019s swift ouster of a top executive is reminding companies where the line remains.",
-      "url": "https://biztoc.com/x/bf6e82b0faa35b4c"
-    },
-    {
-      "time": "2026-12-08 21:55",
-      "tk": "ACN",
-      "src": "Biztoc.com",
-      "cat": "MACRO",
-      "hl": "Accenture Has Fallen More Than 30% From Its February 2025 High, and $1,000 From Five Years Ago Is Worth Less Than $800",
-      "detail": "Accenture Has Fallen More Than 30% From Its February 2025 High, and $1,000 From Five Years Ago Is Worth Less Than $800\nHere is what $1,000 invested in Accenture (NYSE:ACN | ACN Price Prediction) would be worth today, and in one, five, and ten years. The consu\u2026",
-      "url": "https://biztoc.com/x/9bc1363dd1cc4f94"
+      "hl": "Nifty IT index rallies 7% in 4 days; Tech Mahindra, Coforge hit new highs",
+      "detail": "In the past two months, the Nifty IT index outperformed the market by soaring 23.6% against a 14.9% rally in the Nifty 50.",
+      "url": "https://www.business-standard.com/markets/news/nifty-it-index-rallies-7-in-4-days-tech-mahindra-coforge-hit-new-highs-126120900574_1.html"
     },
     {
       "time": "2026-12-08 04:22",
@@ -2154,6 +2137,15 @@
       "url": "https://m.economictimes.com/markets/stocks/news/indian-it-stocks-rally-4-6-as-nvidia-concerns-trigger-global-fund-rotation/articleshow/136545119.cms"
     },
     {
+      "time": "2026-12-09 06:56",
+      "tk": "TCS",
+      "src": "BusinessLine",
+      "cat": "DEAL",
+      "hl": "TCS bags deal to modernise BIS portal",
+      "detail": "TCS to build an AI-powered, unified, secure and scalable platform for BIS, consolidating critical regulatory and administrative functions that currently operate across multiple platforms",
+      "url": "https://www.thehindubusinessline.com/info-tech/tcs-bags-deal-to-modernise-bis-portal/article71794423.ece"
+    },
+    {
       "time": "2026-12-08 19:31",
       "tk": "Sector",
       "src": "Addicted2success.com",
@@ -2172,22 +2164,31 @@
       "url": "https://www.tribuneindia.com/news/business/ai-driven-pricing-pressure-to-weigh-on-it-sector-revenue-growth-by-3-3-5-over-next-three-years-report/"
     },
     {
-      "time": "2026-12-08 02:00",
-      "tk": "Sector",
-      "src": "Livemint",
-      "cat": "DEAL",
-      "hl": "India's IT industry needs to reboot for the age of AI\u2014here's how",
-      "detail": "The IT sector\u2019s traditional business model is threatened by growing AI use, but Indian firms should view this as an opportunity to reinvent themselves and their offerings for a new era",
-      "url": "https://www.livemint.com/opinion/online-views/indias-it-industry-needs-to-reboot-for-the-age-of-ai-heres-how-11796668080402.html"
+      "time": "2026-12-09 02:31",
+      "tk": "INFY",
+      "src": "Business Standard",
+      "cat": "MACRO",
+      "hl": "Stocks to watch: SpiceJet, Swiggy, Ixigo, SML Mahindra, Infosys, Tata Steel",
+      "detail": "Stocks to watch today: Instamart will exit around 10 smaller cities. The move comes days after the company reportedly laid off around 340 employees.",
+      "url": "https://www.business-standard.com/markets/news/stocks-to-watch-spicejet-swiggy-ixigo-sml-mahindra-infosys-tata-steel-126120900090_1.html"
     },
     {
-      "time": "2026-12-08 05:52",
-      "tk": "TECHM",
-      "src": "Economictimes.com",
-      "cat": "RESULTS",
-      "hl": "Tech Mahindra shares fall 4% after firm\u2019s AI day. Here\u2019s what Motilal Oswal, Emkay, others are saying",
-      "detail": "Tech Mahindra shares fell after the company's AI Day presentation, where it outlined its AI-led transformation initiatives, Project Helix and Project Fortius. The company highlighted 12 consecutive quarters of margin expansion and an EBIT margin of 14.8% in Q\u2026",
-      "url": "https://m.economictimes.com/markets/stocks/news/tech-mahindra-shares-fall-4-after-firms-ai-day-heres-what-motilal-oswal-emkay-others-are-saying/articleshow/136549404.cms"
+      "time": "2026-12-09 06:02",
+      "tk": "CAP",
+      "src": "Google News",
+      "cat": "MACRO",
+      "hl": "Student loans staff to strike over plans to outsource jobs to tech giant Capgemini - BBC",
+      "detail": "Student loans staff to strike over plans to outsource jobs to tech giant Capgemini\u00a0\u00a0BBC",
+      "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMiW0FVX3lxTE05TEpWcnM3aE9xb3czX0ZESDg1NEVjSHluSnBvRkVpaG5XN2FMRDJKS0Jyb1FPRU5Ddm9meWhNeG9wdU5tQ01LQkY4LXNQTGJzSGRkaDU3UnhkLU0?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jARsNI5pTytx0VNsakwhFh_efINCgKvl5x7Q0uc2ZEUWnxKs873q8ljoFUButT1RS1alfTZ9A4hm0XFzQv9tNt_Q2UphQOv"
+    },
+    {
+      "time": "2026-12-08 13:53",
+      "tk": "ACN",
+      "src": "Google News",
+      "cat": "MACRO",
+      "hl": "Accenture Brings Back Manish Sharma to Run the Americas - Business Chief",
+      "detail": "Accenture Brings Back Manish Sharma to Run the Americas\u00a0\u00a0Business Chief",
+      "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMilAFBVV95cUxPZDJGSHJ6XzRmUXhIQ2hGTV8zaUc1dHJZYnRFSDhPRGgyZklpdTZiemZaWnZxTDBORmM5U0ZubU1mWFNmcXhuOXRYMl9JWVFiVFRBQ25LLUxpX09KOW5CSzZXbWJ1SUlmeW1TSU9UbkplNy1aS1o3RE9TY0FILUlfQ3JsVmxKeVpicUpzV2c4Si04bW10?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jBn10KvUdY_BKyKPlNtXB15GOdl2wAHScegbZ7oytTcuZFMc5rlCbQjJjBC1xes6IfI7hkzPm5Pu_Ds7xvkIHZYZVYk1ImJ"
     }
   ],
   "quarterly": {
@@ -2462,16 +2463,6 @@
     "WIPRO": {
       "quarters": [
         {
-          "date": "2026-03-31",
-          "label": "Q4 FY26",
-          "rev": 242.36,
-          "rev_usd": 2.58,
-          "ebit_margin": 17.1,
-          "op_profit": 41366.0,
-          "fcf": 26.91,
-          "fcf_usd": 0.29
-        },
-        {
           "date": "2026-06-30",
           "label": "Q1 FY27",
           "rev": 244.79,
@@ -2493,18 +2484,18 @@
         }
       ],
       "annual": {
-        "rev": 734.7,
+        "rev": 492.3,
         "rev_usd": 10.4,
         "growth": null,
-        "ebit_margin": 16.3,
-        "op_profit": 119783,
-        "op_profit_usd": 1696,
-        "fcf": 105.2,
-        "fcf_usd": 1.11
+        "ebit_margin": 15.9,
+        "op_profit": 78417,
+        "op_profit_usd": 1657,
+        "fcf": 78.29,
+        "fcf_usd": 0.82
       },
       "fy_end_month": 3,
       "currency": "INR",
-      "usd_rate": 0.014156
+      "usd_rate": 0.021124
     },
     "TECHM": {
       "quarters": [
@@ -3045,9 +3036,9 @@
   },
   "forex_rates": {
     "USD": 1.0,
-    "EUR": 1.088376,
-    "JPY": 0.006213,
-    "CAD": 0.699506,
-    "INR": 0.010792
+    "EUR": 1.087311,
+    "JPY": 0.006204,
+    "CAD": 0.698861,
+    "INR": 0.01079
   }
 }
