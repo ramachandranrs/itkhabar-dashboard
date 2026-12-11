@@ -1,16 +1,16 @@
 {
-  "updated": "2026-12-11T04:16:47.068316+00:00",
-  "updated_display": "11 Dec 2026, 04:16 UTC",
+  "updated": "2026-12-11T08:08:44.439738+00:00",
+  "updated_display": "11 Dec 2026, 08:08 UTC",
   "prices": {
     "TCS": {
-      "price": 2658.1,
-      "display": "\u20b92,658",
-      "change": -0.4
+      "price": 2653.8,
+      "display": "\u20b92,654",
+      "change": -0.6
     },
     "INFY": {
-      "price": 1211.5,
-      "display": "\u20b91,212",
-      "change": -1.3
+      "price": 1210.3,
+      "display": "\u20b91,210",
+      "change": -1.4
     },
     "CTSH": {
       "price": 62.67,
@@ -18,39 +18,39 @@
       "change": -1.4
     },
     "HCLT": {
-      "price": 1540.9,
-      "display": "\u20b91,541",
-      "change": -1.0
+      "price": 1541.8,
+      "display": "\u20b91,542",
+      "change": -0.9
     },
     "WIPRO": {
-      "price": 196.74,
-      "display": "\u20b9197",
-      "change": -1.6
+      "price": 198.22,
+      "display": "\u20b9198",
+      "change": -0.9
     },
     "TECHM": {
-      "price": 945.95,
-      "display": "\u20b9946",
-      "change": -1.7
+      "price": 955.4,
+      "display": "\u20b9955",
+      "change": -0.7
     },
     "LTIM": {
-      "price": 4427.2,
-      "display": "\u20b94,427",
-      "change": -3.1
+      "price": 4441.5,
+      "display": "\u20b94,442",
+      "change": -2.8
     },
     "MPHL": {
-      "price": 2426.0,
-      "display": "\u20b92,426",
-      "change": -3.9
+      "price": 2419.9,
+      "display": "\u20b92,420",
+      "change": -4.1
     },
     "PSYS": {
-      "price": 6228.0,
-      "display": "\u20b96,228",
-      "change": -3.1
+      "price": 6302.0,
+      "display": "\u20b96,302",
+      "change": -1.9
     },
     "COFG": {
-      "price": 2237.0,
-      "display": "\u20b92,237",
-      "change": 0.1
+      "price": 2254.9,
+      "display": "\u20b92,255",
+      "change": 0.9
     },
     "ACN": {
       "price": 240.05,
@@ -80,24 +80,24 @@
   },
   "indices": {
     "SENSEX": {
-      "value": 83823.91,
-      "change": -0.02
+      "value": 84444.46,
+      "change": 0.72
     },
     "NIFTY_IT": {
-      "value": 34191.8,
-      "change": -0.88
+      "value": 34261.1,
+      "change": -0.68
     },
     "SP500": {
       "value": 7046.57,
       "change": -2.91
     },
     "USD_INR": {
-      "value": 92.66,
-      "change": 0.18
+      "value": 92.42,
+      "change": -0.09
     },
     "EUR_INR": {
-      "value": 99.77,
-      "change": -0.88
+      "value": 99.92,
+      "change": -0.73
     }
   },
   "historical": {
@@ -168,7 +168,7 @@
         2667.0,
         2693.0,
         2670.0,
-        2658.0
+        2654.0
       ],
       "dl": [
         "Nov 23",
@@ -302,7 +302,7 @@
         1229.0,
         1253.0,
         1228.0,
-        1212.0
+        1210.0
       ],
       "dl": [
         "Nov 23",
@@ -568,7 +568,7 @@
         1555.0,
         1605.0,
         1556.0,
-        1541.0
+        1542.0
       ],
       "dl": [
         "Nov 23",
@@ -702,7 +702,7 @@
         202.0,
         204.0,
         200.0,
-        197.0
+        198.0
       ],
       "dl": [
         "Nov 23",
@@ -835,7 +835,7 @@
         963.0,
         958.0,
         962.0,
-        946.0
+        955.0
       ],
       "dl": [
         "Nov 23",
@@ -967,7 +967,7 @@
         4470.0,
         4547.0,
         4570.0,
-        4427.0
+        4442.0
       ],
       "dl": [
         "Nov 23",
@@ -1099,7 +1099,7 @@
         2480.0,
         2459.0,
         2524.0,
-        2426.0
+        2420.0
       ],
       "dl": [
         "Nov 23",
@@ -1231,7 +1231,7 @@
         6401.0,
         6425.0,
         6425.0,
-        6230.0
+        6300.0
       ],
       "dl": [
         "Nov 23",
@@ -1364,7 +1364,7 @@
         2268.0,
         2278.0,
         2235.0,
-        2241.0
+        2255.0
       ],
       "dl": [
         "Nov 23",
@@ -2094,6 +2094,15 @@
   },
   "news": [
     {
+      "time": "2026-12-10 07:45",
+      "tk": "TCS",
+      "src": "Business Standard",
+      "cat": "DEAL",
+      "hl": "TCS signs multi-year IT transformation deal with Belgium's Agfa-Gevaert",
+      "detail": "TCS will help Belgium's Agfa-Gevaert Group modernise its cloud environments and enterprise applications and provide AI-led service desk and digital workplace services across more than 85 sites",
+      "url": "https://www.business-standard.com/companies/news/tcs-agfa-gevaert-multi-year-global-it-transformation-ai-deal-126121000484_1.html"
+    },
+    {
       "time": "2026-12-10 02:00",
       "tk": "WIPRO",
       "src": "Livemint",
@@ -2112,22 +2121,13 @@
       "url": "https://biztoc.com/x/7a8cdc30eae50a72"
     },
     {
-      "time": "2026-12-09 18:54",
-      "tk": "ACN",
-      "src": "WWD",
-      "cat": "DEAL",
-      "hl": "Nine in 10 Luxury Shoppers Who Left a Brand Are Open to Returning, Study\u00a0Finds",
-      "detail": "The joint report by Accenture and French luxury association Comit\u00e9 Colbert details how luxury brands can win back some of the 65 million aspirational customers it has lost.",
-      "url": "https://wwd.com/fashion-news/fashion-features/accenture-comite-colbert-study-luxury-shopping-behavior-1239488036/"
-    },
-    {
-      "time": "2026-12-10 04:08",
+      "time": "2026-12-10 04:17",
       "tk": "MPHL",
-      "src": "Business Standard",
-      "cat": "MACRO",
-      "hl": "Mphasis shares fall 4% after \u20b95,545 crore worth of shares change hands",
-      "detail": "The transaction comes amid a proposed stake sale by promoter Blackstone, which is looking to offload up to 9.5 per cent of the IT services company.",
-      "url": "https://www.business-standard.com/markets/news/mphasis-shares-fall-4-after-5-545-crore-worth-of-shares-change-hands-126121000175_1.html"
+      "src": "Economictimes.com",
+      "cat": "DEAL",
+      "hl": "Mphasis shares fall 3% as Blackstone plans 9.5% stake sale worth Rs 4,158 crore",
+      "detail": "Mphasis shares declined on Thursday after Blackstone planned to sell up to 17.4 million shares worth around Rs 4,158.5 crore through a block deal. The proposed sale represents approximately 9.5% of the IT company's equity. The floor price has been fixed at Rs\u2026",
+      "url": "https://m.economictimes.com/markets/stocks/news/mphasis-shares-fall-3-as-blackstone-plans-9-5-stake-sale-worth-rs-4158-crore/articleshow/136610525.cms"
     },
     {
       "time": "2026-12-10 02:32",
@@ -2139,15 +2139,6 @@
       "url": "https://www.business-standard.com/markets/news/stock-to-watch-coal-india-dcb-bank-paytm-power-grid-mphasis-126121000030_1.html"
     },
     {
-      "time": "2026-12-10 01:41",
-      "tk": "MPHL",
-      "src": "The Times of India",
-      "cat": "ANALYST",
-      "hl": "Blackstone to divest 9% in Mphasis for Rs 4.2k crore",
-      "detail": "MUMBAI: Blackstone, the world\u2019s largest alternative asset manager, which is also the promoter of IT services firm Mphasis, is selling about 9% in the",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/blackstone-to-divest-9-in-mphasis-for-rs-4-2k-crore/articleshow/136608536.cms"
-    },
-    {
       "time": "2026-12-09 14:29",
       "tk": "COFG",
       "src": "The Times of India",
@@ -2155,15 +2146,6 @@
       "hl": "Coforge expects strong Q3 growth even as headcount shrinks",
       "detail": "Coforge forecasts robust Q3 revenue growth despite possible net headcount decline, driven by enterprise AI demand, large deals, and 16% EBIT margin guidance.",
       "url": "https://timesofindia.indiatimes.com/business/india-business/coforge-expects-strong-q3-growth-even-as-headcount-shrinks/articleshow/136596358.cms"
-    },
-    {
-      "time": "2026-12-09 09:15",
-      "tk": "TECHM",
-      "src": "Business Standard",
-      "cat": "MACRO",
-      "hl": "Nifty IT index rallies 7% in 4 days; Tech Mahindra, Coforge hit new highs",
-      "detail": "In the past two months, the Nifty IT index outperformed the market by soaring 23.6% against a 14.9% rally in the Nifty 50.",
-      "url": "https://www.business-standard.com/markets/news/nifty-it-index-rallies-7-in-4-days-tech-mahindra-coforge-hit-new-highs-126120900574_1.html"
     },
     {
       "time": "2026-12-09 15:01",
@@ -3020,9 +3002,9 @@
   },
   "forex_rates": {
     "USD": 1.0,
-    "EUR": 1.077006,
-    "JPY": 0.006186,
-    "CAD": 0.693914,
-    "INR": 0.010792
+    "EUR": 1.081432,
+    "JPY": 0.006205,
+    "CAD": 0.695914,
+    "INR": 0.01082
   }
 }
