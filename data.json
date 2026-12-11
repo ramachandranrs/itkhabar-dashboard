@@ -1,103 +1,103 @@
 {
-  "updated": "2026-12-10T11:24:36.265985+00:00",
-  "updated_display": "10 Dec 2026, 11:24 UTC",
+  "updated": "2026-12-11T04:16:47.068316+00:00",
+  "updated_display": "11 Dec 2026, 04:16 UTC",
   "prices": {
     "TCS": {
-      "price": 2670.1,
-      "display": "\u20b92,670",
-      "change": -0.9
+      "price": 2658.1,
+      "display": "\u20b92,658",
+      "change": -0.4
     },
     "INFY": {
-      "price": 1228.0,
-      "display": "\u20b91,228",
-      "change": -2.0
+      "price": 1211.5,
+      "display": "\u20b91,212",
+      "change": -1.3
     },
     "CTSH": {
-      "price": 63.59,
-      "display": "$63.59",
-      "change": -1.1
+      "price": 62.67,
+      "display": "$62.67",
+      "change": -1.4
     },
     "HCLT": {
-      "price": 1556.5,
-      "display": "\u20b91,556",
-      "change": -3.0
+      "price": 1540.9,
+      "display": "\u20b91,541",
+      "change": -1.0
     },
     "WIPRO": {
-      "price": 200.03,
-      "display": "\u20b9200",
-      "change": -2.1
+      "price": 196.74,
+      "display": "\u20b9197",
+      "change": -1.6
     },
     "TECHM": {
-      "price": 947.8,
-      "display": "\u20b9948",
-      "change": -1.5
+      "price": 945.95,
+      "display": "\u20b9946",
+      "change": -1.7
     },
     "LTIM": {
-      "price": 4480.0,
-      "display": "\u20b94,480",
-      "change": -2.0
+      "price": 4427.2,
+      "display": "\u20b94,427",
+      "change": -3.1
     },
     "MPHL": {
-      "price": 2459.0,
-      "display": "\u20b92,459",
-      "change": -2.6
+      "price": 2426.0,
+      "display": "\u20b92,426",
+      "change": -3.9
     },
     "PSYS": {
-      "price": 6292.5,
-      "display": "\u20b96,292",
-      "change": -2.1
+      "price": 6228.0,
+      "display": "\u20b96,228",
+      "change": -3.1
     },
     "COFG": {
-      "price": 2235.0,
-      "display": "\u20b92,235",
-      "change": -1.9
+      "price": 2237.0,
+      "display": "\u20b92,237",
+      "change": 0.1
     },
     "ACN": {
-      "price": 243.7,
-      "display": "$244",
-      "change": -3.3
+      "price": 240.05,
+      "display": "$240",
+      "change": -1.5
     },
     "CAP": {
-      "price": 126.75,
-      "display": "\u20ac127",
-      "change": -2.6
+      "price": 130.1,
+      "display": "\u20ac130",
+      "change": 0.6
     },
     "ATOS": {
-      "price": 23.26,
-      "display": "\u20ac23.26",
-      "change": -2.0
+      "price": 23.74,
+      "display": "\u20ac23.74",
+      "change": -1.7
     },
     "DXC": {
-      "price": 15.22,
-      "display": "$15.22",
-      "change": -0.3
+      "price": 14.69,
+      "display": "$14.69",
+      "change": -3.5
     },
     "GIB": {
-      "price": 87.11,
-      "display": "$87.11",
-      "change": -0.2
+      "price": 85.47,
+      "display": "$85.47",
+      "change": -1.9
     }
   },
   "indices": {
     "SENSEX": {
-      "value": 83968.29,
-      "change": -0.64
+      "value": 83823.91,
+      "change": -0.02
     },
     "NIFTY_IT": {
-      "value": 34495.1,
-      "change": -1.85
+      "value": 34191.8,
+      "change": -0.88
     },
     "SP500": {
-      "value": 7258.07,
-      "change": 0.01
+      "value": 7046.57,
+      "change": -2.91
     },
     "USD_INR": {
-      "value": 92.68,
-      "change": 0.15
+      "value": 92.66,
+      "change": 0.18
     },
     "EUR_INR": {
-      "value": 100.74,
-      "change": 0.27
+      "value": 99.77,
+      "change": -0.88
     }
   },
   "historical": {
@@ -140,7 +140,7 @@
         2503.0,
         2498.0,
         2408.0,
-        2343.0
+        2376.0
       ],
       "wl": [
         "Sep 18",
@@ -155,7 +155,6 @@
         "Nov 20"
       ],
       "dp": [
-        2376.0,
         2460.0,
         2517.0,
         2640.0,
@@ -168,10 +167,10 @@
         2665.0,
         2667.0,
         2693.0,
-        2670.0
+        2670.0,
+        2658.0
       ],
       "dl": [
-        "Nov 20",
         "Nov 23",
         "Nov 25",
         "Nov 26",
@@ -184,7 +183,8 @@
         "Dec 7",
         "Dec 8",
         "Dec 9",
-        "Dec 10"
+        "Dec 10",
+        "Dec 11"
       ],
       "mp": [
         3448.0,
@@ -208,7 +208,7 @@
         2503.0,
         2498.0,
         2408.0,
-        2343.0
+        2376.0
       ],
       "ml": [
         "Q4'23",
@@ -274,7 +274,7 @@
         1158.0,
         1181.0,
         1142.0,
-        1092.0
+        1098.0
       ],
       "wl": [
         "Sep 18",
@@ -289,7 +289,6 @@
         "Nov 20"
       ],
       "dp": [
-        1098.0,
         1103.0,
         1130.0,
         1183.0,
@@ -302,10 +301,10 @@
         1222.0,
         1229.0,
         1253.0,
-        1228.0
+        1228.0,
+        1212.0
       ],
       "dl": [
-        "Nov 20",
         "Nov 23",
         "Nov 25",
         "Nov 26",
@@ -318,7 +317,8 @@
         "Dec 7",
         "Dec 8",
         "Dec 9",
-        "Dec 10"
+        "Dec 10",
+        "Dec 11"
       ],
       "mp": [
         1390.0,
@@ -342,7 +342,7 @@
         1158.0,
         1181.0,
         1142.0,
-        1092.0
+        1098.0
       ],
       "ml": [
         "Q4'23",
@@ -408,7 +408,7 @@
         65.0,
         64.0,
         63.0,
-        56.0
+        58.0
       ],
       "wl": [
         "Sep 18",
@@ -423,7 +423,6 @@
         "Nov 20"
       ],
       "dp": [
-        58.0,
         59.0,
         61.0,
         63.0,
@@ -435,10 +434,10 @@
         66.0,
         64.0,
         64.0,
-        64.0
+        64.0,
+        63.0
       ],
       "dl": [
-        "Nov 20",
         "Nov 23",
         "Nov 24",
         "Nov 25",
@@ -450,7 +449,8 @@
         "Dec 4",
         "Dec 7",
         "Dec 8",
-        "Dec 9"
+        "Dec 9",
+        "Dec 10"
       ],
       "mp": [
         71.0,
@@ -474,7 +474,7 @@
         65.0,
         64.0,
         63.0,
-        56.0
+        58.0
       ],
       "ml": [
         "Q4'23",
@@ -540,7 +540,7 @@
         1428.0,
         1440.0,
         1378.0,
-        1333.0
+        1344.0
       ],
       "wl": [
         "Sep 18",
@@ -555,7 +555,6 @@
         "Nov 20"
       ],
       "dp": [
-        1344.0,
         1364.0,
         1380.0,
         1469.0,
@@ -568,10 +567,10 @@
         1512.0,
         1555.0,
         1605.0,
-        1556.0
+        1556.0,
+        1541.0
       ],
       "dl": [
-        "Nov 20",
         "Nov 23",
         "Nov 25",
         "Nov 26",
@@ -584,7 +583,8 @@
         "Dec 7",
         "Dec 8",
         "Dec 9",
-        "Dec 10"
+        "Dec 10",
+        "Dec 11"
       ],
       "mp": [
         1303.0,
@@ -608,7 +608,7 @@
         1428.0,
         1440.0,
         1378.0,
-        1333.0
+        1344.0
       ],
       "ml": [
         "Q4'23",
@@ -674,7 +674,7 @@
         198.0,
         198.0,
         195.0,
-        184.0
+        186.0
       ],
       "wl": [
         "Sep 18",
@@ -689,7 +689,6 @@
         "Nov 20"
       ],
       "dp": [
-        186.0,
         187.0,
         189.0,
         197.0,
@@ -702,10 +701,10 @@
         201.0,
         202.0,
         204.0,
-        200.0
+        200.0,
+        197.0
       ],
       "dl": [
-        "Nov 20",
         "Nov 23",
         "Nov 25",
         "Nov 26",
@@ -718,7 +717,8 @@
         "Dec 7",
         "Dec 8",
         "Dec 9",
-        "Dec 10"
+        "Dec 10",
+        "Dec 11"
       ],
       "mp": [
         218.0,
@@ -742,7 +742,7 @@
         198.0,
         198.0,
         195.0,
-        184.0
+        186.0
       ],
       "ml": [
         "Q4'23",
@@ -808,7 +808,7 @@
         895.0,
         916.0,
         882.0,
-        862.0
+        873.0
       ],
       "wl": [
         "Sep 18",
@@ -823,7 +823,6 @@
         "Nov 20"
       ],
       "dp": [
-        873.0,
         889.0,
         901.0,
         927.0,
@@ -836,10 +835,9 @@
         963.0,
         958.0,
         962.0,
-        948.0
+        946.0
       ],
       "dl": [
-        "Nov 20",
         "Nov 23",
         "Nov 25",
         "Nov 26",
@@ -852,7 +850,7 @@
         "Dec 7",
         "Dec 8",
         "Dec 9",
-        "Dec 10"
+        "Dec 11"
       ],
       "mp": [
         582.0,
@@ -876,7 +874,7 @@
         895.0,
         916.0,
         882.0,
-        862.0
+        873.0
       ],
       "ml": [
         "Q4'23",
@@ -942,7 +940,7 @@
         4234.0,
         4338.0,
         4256.0,
-        4080.0
+        4166.0
       ],
       "wl": [
         "Sep 18",
@@ -957,7 +955,6 @@
         "Nov 20"
       ],
       "dp": [
-        4166.0,
         4215.0,
         4270.0,
         4407.0,
@@ -970,10 +967,9 @@
         4470.0,
         4547.0,
         4570.0,
-        4480.0
+        4427.0
       ],
       "dl": [
-        "Nov 20",
         "Nov 23",
         "Nov 25",
         "Nov 26",
@@ -986,7 +982,7 @@
         "Dec 7",
         "Dec 8",
         "Dec 9",
-        "Dec 10"
+        "Dec 11"
       ],
       "mp": [
         6022.0,
@@ -1010,7 +1006,7 @@
         4234.0,
         4338.0,
         4256.0,
-        4080.0
+        4166.0
       ],
       "ml": [
         "Q4'23",
@@ -1076,7 +1072,7 @@
         2526.0,
         2520.0,
         2455.0,
-        2356.0
+        2420.0
       ],
       "wl": [
         "Sep 18",
@@ -1091,7 +1087,6 @@
         "Nov 20"
       ],
       "dp": [
-        2420.0,
         2468.0,
         2533.0,
         2510.0,
@@ -1104,10 +1099,9 @@
         2480.0,
         2459.0,
         2524.0,
-        2459.0
+        2426.0
       ],
       "dl": [
-        "Nov 20",
         "Nov 23",
         "Nov 25",
         "Nov 26",
@@ -1120,7 +1114,7 @@
         "Dec 7",
         "Dec 8",
         "Dec 9",
-        "Dec 10"
+        "Dec 11"
       ],
       "mp": [
         2561.0,
@@ -1144,7 +1138,7 @@
         2526.0,
         2520.0,
         2455.0,
-        2356.0
+        2420.0
       ],
       "ml": [
         "Q4'23",
@@ -1210,7 +1204,7 @@
         6048.0,
         6054.0,
         6003.0,
-        5880.0
+        6124.0
       ],
       "wl": [
         "Sep 18",
@@ -1225,7 +1219,6 @@
         "Nov 20"
       ],
       "dp": [
-        6124.0,
         6282.0,
         6120.0,
         6200.0,
@@ -1238,10 +1231,9 @@
         6401.0,
         6425.0,
         6425.0,
-        6292.0
+        6230.0
       ],
       "dl": [
-        "Nov 20",
         "Nov 23",
         "Nov 25",
         "Nov 26",
@@ -1254,7 +1246,7 @@
         "Dec 7",
         "Dec 8",
         "Dec 9",
-        "Dec 10"
+        "Dec 11"
       ],
       "mp": [
         3625.0,
@@ -1278,7 +1270,7 @@
         6048.0,
         6054.0,
         6003.0,
-        5880.0
+        6124.0
       ],
       "ml": [
         "Q4'23",
@@ -1344,7 +1336,7 @@
         2045.0,
         2076.0,
         2028.0,
-        2041.0
+        2087.0
       ],
       "wl": [
         "Sep 18",
@@ -1359,7 +1351,6 @@
         "Nov 20"
       ],
       "dp": [
-        2087.0,
         2142.0,
         2060.0,
         2000.0,
@@ -1372,10 +1363,10 @@
         2252.0,
         2268.0,
         2278.0,
-        2235.0
+        2235.0,
+        2241.0
       ],
       "dl": [
-        "Nov 20",
         "Nov 23",
         "Nov 25",
         "Nov 26",
@@ -1388,7 +1379,8 @@
         "Dec 7",
         "Dec 8",
         "Dec 9",
-        "Dec 10"
+        "Dec 10",
+        "Dec 11"
       ],
       "mp": [
         1222.0,
@@ -1412,7 +1404,7 @@
         2045.0,
         2076.0,
         2028.0,
-        2041.0
+        2087.0
       ],
       "ml": [
         "Q4'23",
@@ -1478,7 +1470,7 @@
         258.0,
         260.0,
         250.0,
-        219.0
+        221.0
       ],
       "wl": [
         "Sep 18",
@@ -1493,7 +1485,6 @@
         "Nov 20"
       ],
       "dp": [
-        221.0,
         222.0,
         232.0,
         240.0,
@@ -1505,10 +1496,10 @@
         257.0,
         248.0,
         252.0,
-        244.0
+        244.0,
+        240.0
       ],
       "dl": [
-        "Nov 20",
         "Nov 23",
         "Nov 24",
         "Nov 25",
@@ -1520,7 +1511,8 @@
         "Dec 4",
         "Dec 7",
         "Dec 8",
-        "Dec 9"
+        "Dec 9",
+        "Dec 10"
       ],
       "mp": [
         331.0,
@@ -1544,7 +1536,7 @@
         258.0,
         260.0,
         250.0,
-        219.0
+        221.0
       ],
       "ml": [
         "Q4'23",
@@ -1610,7 +1602,7 @@
         128.0,
         127.0,
         127.0,
-        116.0
+        118.0
       ],
       "wl": [
         "Sep 18",
@@ -1625,7 +1617,6 @@
         "Nov 20"
       ],
       "dp": [
-        118.0,
         117.0,
         120.0,
         120.0,
@@ -1638,11 +1629,9 @@
         128.0,
         126.0,
         129.0,
-        130.0,
-        127.0
+        130.0
       ],
       "dl": [
-        "Nov 20",
         "Nov 23",
         "Nov 24",
         "Nov 25",
@@ -1655,8 +1644,7 @@
         "Dec 4",
         "Dec 7",
         "Dec 8",
-        "Dec 9",
-        "Dec 10"
+        "Dec 9"
       ],
       "mp": [
         176.0,
@@ -1680,7 +1668,7 @@
         128.0,
         127.0,
         127.0,
-        116.0
+        118.0
       ],
       "ml": [
         "Q4'23",
@@ -1746,7 +1734,7 @@
         27.0,
         25.0,
         24.0,
-        22.0
+        20.0
       ],
       "wl": [
         "Sep 18",
@@ -1762,7 +1750,6 @@
       ],
       "dp": [
         20.0,
-        20.0,
         21.0,
         20.0,
         21.0,
@@ -1774,11 +1761,9 @@
         24.0,
         24.0,
         24.0,
-        24.0,
-        23.0
+        24.0
       ],
       "dl": [
-        "Nov 20",
         "Nov 23",
         "Nov 24",
         "Nov 25",
@@ -1791,8 +1776,7 @@
         "Dec 4",
         "Dec 7",
         "Dec 8",
-        "Dec 9",
-        "Dec 10"
+        "Dec 9"
       ],
       "mp": [
         524.0,
@@ -1816,7 +1800,7 @@
         27.0,
         25.0,
         24.0,
-        22.0
+        20.0
       ],
       "ml": [
         "Q4'23",
@@ -1882,7 +1866,7 @@
         15.0,
         15.0,
         15.0,
-        13.0
+        14.0
       ],
       "wl": [
         "Sep 18",
@@ -1899,7 +1883,6 @@
       "dp": [
         14.0,
         14.0,
-        14.0,
         15.0,
         15.0,
         15.0,
@@ -1909,10 +1892,10 @@
         16.0,
         15.0,
         15.0,
+        15.0,
         15.0
       ],
       "dl": [
-        "Nov 20",
         "Nov 23",
         "Nov 24",
         "Nov 25",
@@ -1924,7 +1907,8 @@
         "Dec 4",
         "Dec 7",
         "Dec 8",
-        "Dec 9"
+        "Dec 9",
+        "Dec 10"
       ],
       "mp": [
         23.0,
@@ -1948,7 +1932,7 @@
         15.0,
         15.0,
         15.0,
-        13.0
+        14.0
       ],
       "ml": [
         "Q4'23",
@@ -2014,7 +1998,7 @@
         80.0,
         83.0,
         82.0,
-        78.0
+        79.0
       ],
       "wl": [
         "Sep 18",
@@ -2029,7 +2013,6 @@
         "Nov 20"
       ],
       "dp": [
-        79.0,
         81.0,
         82.0,
         83.0,
@@ -2041,10 +2024,10 @@
         86.0,
         86.0,
         87.0,
-        87.0
+        87.0,
+        85.0
       ],
       "dl": [
-        "Nov 20",
         "Nov 23",
         "Nov 24",
         "Nov 25",
@@ -2056,7 +2039,8 @@
         "Dec 4",
         "Dec 7",
         "Dec 8",
-        "Dec 9"
+        "Dec 9",
+        "Dec 10"
       ],
       "mp": [
         106.0,
@@ -2080,7 +2064,7 @@
         80.0,
         83.0,
         82.0,
-        78.0
+        79.0
       ],
       "ml": [
         "Q4'23",
@@ -2110,6 +2094,69 @@
   },
   "news": [
     {
+      "time": "2026-12-10 02:00",
+      "tk": "WIPRO",
+      "src": "Livemint",
+      "cat": "RESULTS",
+      "hl": "Wipro turns to outside talent as growth remains elusive",
+      "detail": "Eight of Wipro\u2019s 10 global leadership appointments over the past eight months have been external hires, four of them from Accenture. The hiring marks a departure from CEO Pallia\u2019s earlier reliance on homegrown talent as he looks to reverse a 3-year revenue fa\u2026",
+      "url": "https://www.livemint.com/companies/news/wipro-leadership-team-changes-ceo-srini-pallia-11796808686385.html"
+    },
+    {
+      "time": "2026-12-09 19:01",
+      "tk": "ACN",
+      "src": "Biztoc.com",
+      "cat": "MACRO",
+      "hl": "Accenture Fired Top Executive Over Secret Relationship. The Most Important Decision Came Before the Romance Started",
+      "detail": "The company\u2019s handling of the case offers a template for small businesses that have no policy on workplace relationships.",
+      "url": "https://biztoc.com/x/7a8cdc30eae50a72"
+    },
+    {
+      "time": "2026-12-09 18:54",
+      "tk": "ACN",
+      "src": "WWD",
+      "cat": "DEAL",
+      "hl": "Nine in 10 Luxury Shoppers Who Left a Brand Are Open to Returning, Study\u00a0Finds",
+      "detail": "The joint report by Accenture and French luxury association Comit\u00e9 Colbert details how luxury brands can win back some of the 65 million aspirational customers it has lost.",
+      "url": "https://wwd.com/fashion-news/fashion-features/accenture-comite-colbert-study-luxury-shopping-behavior-1239488036/"
+    },
+    {
+      "time": "2026-12-10 04:08",
+      "tk": "MPHL",
+      "src": "Business Standard",
+      "cat": "MACRO",
+      "hl": "Mphasis shares fall 4% after \u20b95,545 crore worth of shares change hands",
+      "detail": "The transaction comes amid a proposed stake sale by promoter Blackstone, which is looking to offload up to 9.5 per cent of the IT services company.",
+      "url": "https://www.business-standard.com/markets/news/mphasis-shares-fall-4-after-5-545-crore-worth-of-shares-change-hands-126121000175_1.html"
+    },
+    {
+      "time": "2026-12-10 02:32",
+      "tk": "MPHL",
+      "src": "Business Standard",
+      "cat": "DEAL",
+      "hl": "Stock to watch: Coal India, DCB Bank, SAIL, Power Grid, Mphasis",
+      "detail": "Blackstone is looking to sell up to 17.4 million shares, or a 9.5 per cent stake, in the Mphasis through a block deal worth around \u20b94,159 crore.",
+      "url": "https://www.business-standard.com/markets/news/stock-to-watch-coal-india-dcb-bank-paytm-power-grid-mphasis-126121000030_1.html"
+    },
+    {
+      "time": "2026-12-10 01:41",
+      "tk": "MPHL",
+      "src": "The Times of India",
+      "cat": "ANALYST",
+      "hl": "Blackstone to divest 9% in Mphasis for Rs 4.2k crore",
+      "detail": "MUMBAI: Blackstone, the world\u2019s largest alternative asset manager, which is also the promoter of IT services firm Mphasis, is selling about 9% in the",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/blackstone-to-divest-9-in-mphasis-for-rs-4-2k-crore/articleshow/136608536.cms"
+    },
+    {
+      "time": "2026-12-09 14:29",
+      "tk": "COFG",
+      "src": "The Times of India",
+      "cat": "RESULTS",
+      "hl": "Coforge expects strong Q3 growth even as headcount shrinks",
+      "detail": "Coforge forecasts robust Q3 revenue growth despite possible net headcount decline, driven by enterprise AI demand, large deals, and 16% EBIT margin guidance.",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/coforge-expects-strong-q3-growth-even-as-headcount-shrinks/articleshow/136596358.cms"
+    },
+    {
       "time": "2026-12-09 09:15",
       "tk": "TECHM",
       "src": "Business Standard",
@@ -2119,76 +2166,13 @@
       "url": "https://www.business-standard.com/markets/news/nifty-it-index-rallies-7-in-4-days-tech-mahindra-coforge-hit-new-highs-126120900574_1.html"
     },
     {
-      "time": "2026-12-08 04:22",
-      "tk": "COFG",
-      "src": "Economictimes.com",
-      "cat": "DEAL",
-      "hl": "Coforge among 9 stocks showing White Marubozu pattern",
-      "detail": "A White Marubozu is a bullish candlestick pattern in which the opening price is the lowest and the closing price is the highest for the session. It is represented by a long green or white candle with no upper shadow and little or no lower shadow, indicating s\u2026",
-      "url": "https://m.economictimes.com/markets/stocks/news/coforge-among-9-stocks-showing-white-marubozu-pattern/trend-watch/slideshow/136547837.cms"
-    },
-    {
-      "time": "2026-12-08 01:06",
-      "tk": "Sector",
-      "src": "Economictimes.com",
-      "cat": "ANALYST",
-      "hl": "Indian IT stocks rally over 4% as Nvidia concerns trigger global fund rotation",
-      "detail": "Shares of India's software exporters rose significantly as investors moved funds from AI hardware to software services. The Nifty IT index increased by 4.62% amidst a sell-off in Taiwanese stocks. Nvidia's decision to review shipments has raised concerns abou\u2026",
-      "url": "https://m.economictimes.com/markets/stocks/news/indian-it-stocks-rally-4-6-as-nvidia-concerns-trigger-global-fund-rotation/articleshow/136545119.cms"
-    },
-    {
-      "time": "2026-12-09 06:56",
-      "tk": "TCS",
-      "src": "BusinessLine",
-      "cat": "DEAL",
-      "hl": "TCS bags deal to modernise BIS portal",
-      "detail": "TCS to build an AI-powered, unified, secure and scalable platform for BIS, consolidating critical regulatory and administrative functions that currently operate across multiple platforms",
-      "url": "https://www.thehindubusinessline.com/info-tech/tcs-bags-deal-to-modernise-bis-portal/article71794423.ece"
-    },
-    {
-      "time": "2026-12-08 19:31",
-      "tk": "Sector",
-      "src": "Addicted2success.com",
-      "cat": "DEAL",
-      "hl": "Questions to Ask Before Signing a Managed IT Contract",
-      "detail": "Before you sign a managed IT contract, you should go through the terms in detail. There are many aspects to understand to better protect yourself. From duration to exclusions, the terms define responsibilities and costs. Let\u2019s dive into some of the most impor\u2026",
-      "url": "https://addicted2success.com/tech/questions-to-ask-before-signing-a-managed-it-contract/"
-    },
-    {
-      "time": "2026-12-08 08:02",
-      "tk": "Sector",
-      "src": "The Tribune India",
-      "cat": "RESULTS",
-      "hl": "AI-driven pricing pressure to weigh on IT sector revenue growth by 3-3.5% over next three years: Report - The Tribune",
-      "detail": "Artificial intelligence (AI)-driven pricing pressure is expected to weigh on the growth of the information technology (IT) services sector over the next three years, with productivity gains from the technology likely to have a net deflationary impact of 3-3.5\u2026",
-      "url": "https://www.tribuneindia.com/news/business/ai-driven-pricing-pressure-to-weigh-on-it-sector-revenue-growth-by-3-3-5-over-next-three-years-report/"
-    },
-    {
-      "time": "2026-12-09 02:31",
-      "tk": "INFY",
-      "src": "Business Standard",
-      "cat": "MACRO",
-      "hl": "Stocks to watch: SpiceJet, Swiggy, Ixigo, SML Mahindra, Infosys, Tata Steel",
-      "detail": "Stocks to watch today: Instamart will exit around 10 smaller cities. The move comes days after the company reportedly laid off around 340 employees.",
-      "url": "https://www.business-standard.com/markets/news/stocks-to-watch-spicejet-swiggy-ixigo-sml-mahindra-infosys-tata-steel-126120900090_1.html"
-    },
-    {
-      "time": "2026-12-09 06:02",
-      "tk": "CAP",
-      "src": "Google News",
-      "cat": "MACRO",
-      "hl": "Student loans staff to strike over plans to outsource jobs to tech giant Capgemini - BBC",
-      "detail": "Student loans staff to strike over plans to outsource jobs to tech giant Capgemini\u00a0\u00a0BBC",
-      "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMiW0FVX3lxTE05TEpWcnM3aE9xb3czX0ZESDg1NEVjSHluSnBvRkVpaG5XN2FMRDJKS0Jyb1FPRU5Ddm9meWhNeG9wdU5tQ01LQkY4LXNQTGJzSGRkaDU3UnhkLU0?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jARsNI5pTytx0VNsakwhFh_efINCgKvl5x7Q0uc2ZEUWnxKs873q8ljoFUButT1RS1alfTZ9A4hm0XFzQv9tNt_Q2UphQOv"
-    },
-    {
-      "time": "2026-12-08 13:53",
+      "time": "2026-12-09 15:01",
       "tk": "ACN",
-      "src": "Google News",
-      "cat": "MACRO",
-      "hl": "Accenture Brings Back Manish Sharma to Run the Americas - Business Chief",
-      "detail": "Accenture Brings Back Manish Sharma to Run the Americas\u00a0\u00a0Business Chief",
-      "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMilAFBVV95cUxPZDJGSHJ6XzRmUXhIQ2hGTV8zaUc1dHJZYnRFSDhPRGgyZklpdTZiemZaWnZxTDBORmM5U0ZubU1mWFNmcXhuOXRYMl9JWVFiVFRBQ25LLUxpX09KOW5CSzZXbWJ1SUlmeW1TSU9UbkplNy1aS1o3RE9TY0FILUlfQ3JsVmxKeVpicUpzV2c4Si04bW10?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jBn10KvUdY_BKyKPlNtXB15GOdl2wAHScegbZ7oytTcuZFMc5rlCbQjJjBC1xes6IfI7hkzPm5Pu_Ds7xvkIHZYZVYk1ImJ"
+      "src": "Livemint",
+      "cat": "DEAL",
+      "hl": "Why Accenture\u2019s ex-Americas CEO John Walsh is losing $13 million in stock awards after being fired",
+      "detail": "Accenture's former Americas CEO John Walsh will forfeit over $13 million in stock awards after being fired for an undisclosed relationship with an employee.",
+      "url": "https://www.livemint.com/companies/news/fired-by-accenture-john-walsh-faces-another-blow-13-million-in-stock-awards-stripped-after-dismissal-11796821691412.html"
     }
   ],
   "quarterly": {
@@ -3036,9 +3020,9 @@
   },
   "forex_rates": {
     "USD": 1.0,
-    "EUR": 1.087311,
-    "JPY": 0.006204,
-    "CAD": 0.698861,
-    "INR": 0.01079
+    "EUR": 1.077006,
+    "JPY": 0.006186,
+    "CAD": 0.693914,
+    "INR": 0.010792
   }
 }
