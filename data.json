@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-12T04:01:59.798609+00:00",
-  "updated_display": "12 Dec 2026, 04:01 UTC",
+  "updated": "2026-12-12T08:19:39.598178+00:00",
+  "updated_display": "12 Dec 2026, 08:19 UTC",
   "prices": {
     "TCS": {
       "price": 2670.1,
@@ -2096,22 +2096,22 @@
   },
   "news": [
     {
-      "time": "2026-12-10 22:03",
-      "tk": "ACN",
-      "src": "Newser",
-      "cat": "PEOPLE",
-      "hl": "Accenture Fires CEO for the Americas Over Office Relationship",
-      "detail": "Accenture has drawn a line on office relationships that starkly conflicts with Nvidia's stance. The consulting giant fired John Walsh, its CEO for the Americas, for cause this week after an inappropriate relationship with a junior colleague came to light. Sou\u2026",
-      "url": "https://www.newser.com/story/401394/accenture-fires-ceo-for-the-americas-over-office-relationship.html"
+      "time": "2026-12-11 06:39",
+      "tk": "INFY",
+      "src": "BusinessLine",
+      "cat": "MACRO",
+      "hl": "H-1B wage shock hits IT stocks, Infosys in focus",
+      "detail": "Oracle Financial Services Software lead losses at 1.71%, followed by Infosys at 1.49%, Mphasis at 1.48% and HCLTech at 1.37%",
+      "url": "https://www.thehindubusinessline.com/markets/stock-markets/h-1b-wage-shock-hits-it-stocks-infosys-in-focus/article71802976.ece"
     },
     {
-      "time": "2026-12-10 20:03",
-      "tk": "CTSH",
-      "src": "Finovate.com",
-      "cat": "DEAL",
-      "hl": "Australian Paytech Tyro Teams Up with Cognizant",
-      "detail": "Australian fintech Tyro announced a three-year partnership with AI Builder and technology services provider Cognizant. The engagement is designed to turn real-time data into meaningful action by consolidating Tyro\u2019s merchant data on a single platform. Tyro wi\u2026",
-      "url": "https://finovate.com/australian-paytech-tyro-teams-up-with-cognizant/"
+      "time": "2026-12-11 06:57",
+      "tk": "COFG",
+      "src": "Economictimes.com",
+      "cat": "ANALYST",
+      "hl": "Looking to add stocks to your portfolio? Motilal Oswal bets on these 6 stocks for up to 37% upside",
+      "detail": "Investors looking for stock ideas can consider these six recommendations from Motilal Oswal Financial Services, spanning Maruti Suzuki, Max Healthcare, Coforge, Gujarat Gas, Aavas Financiers and Shoppers Stop, with potential upside of up to 37%. Bulish Bets",
+      "url": "https://m.economictimes.com/markets/stocks/news/looking-to-add-stocks-to-your-portfolio-motilal-oswal-bets-on-these-6-stocks-for-up-to-37-upside/bulish-bets/slideshow/136646729.cms"
     },
     {
       "time": "2026-12-10 08:16",
