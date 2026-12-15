@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-15T12:53:45.837054+00:00",
-  "updated_display": "15 Dec 2026, 12:53 UTC",
+  "updated": "2026-12-15T16:55:50.275320+00:00",
+  "updated_display": "15 Dec 2026, 16:55 UTC",
   "prices": {
     "TCS": {
       "price": 2630.0,
@@ -13,9 +13,9 @@
       "change": -2.1
     },
     "CTSH": {
-      "price": 60.6,
-      "display": "$60.60",
-      "change": -1.3
+      "price": 59.4,
+      "display": "$59.40",
+      "change": -2.0
     },
     "HCLT": {
       "price": 1528.8,
@@ -53,29 +53,29 @@
       "change": 0.0
     },
     "ACN": {
-      "price": 233.94,
-      "display": "$234",
-      "change": -2.1
+      "price": 227.55,
+      "display": "$228",
+      "change": -2.7
     },
     "CAP": {
-      "price": 124.15,
+      "price": 123.8,
       "display": "\u20ac124",
-      "change": -1.1
+      "change": -1.4
     },
     "ATOS": {
-      "price": 22.9,
-      "display": "\u20ac22.90",
-      "change": -0.5
+      "price": 22.94,
+      "display": "\u20ac22.94",
+      "change": -0.3
     },
     "DXC": {
-      "price": 14.32,
-      "display": "$14.32",
-      "change": -1.8
+      "price": 14.35,
+      "display": "$14.35",
+      "change": 0.2
     },
     "GIB": {
-      "price": 83.91,
-      "display": "$83.91",
-      "change": -0.6
+      "price": 83.94,
+      "display": "$83.94",
+      "change": 0.0
     }
   },
   "indices": {
@@ -88,16 +88,16 @@
       "change": -0.21
     },
     "SP500": {
-      "value": 6984.58,
-      "change": -1.15
+      "value": 6961.32,
+      "change": -0.33
     },
     "USD_INR": {
-      "value": 91.99,
-      "change": -0.42
+      "value": 91.98,
+      "change": -0.43
     },
     "EUR_INR": {
-      "value": 98.81,
-      "change": 2.19
+      "value": 98.87,
+      "change": 2.25
     }
   },
   "historical": {
@@ -449,7 +449,8 @@
         64.0,
         63.0,
         61.0,
-        61.0
+        61.0,
+        59.0
       ],
       "dl": [
         "Nov 25",
@@ -464,7 +465,8 @@
         "Dec 9",
         "Dec 10",
         "Dec 11",
-        "Dec 14"
+        "Dec 14",
+        "Dec 15"
       ],
       "mp": [
         71.0,
@@ -1565,7 +1567,8 @@
         244.0,
         240.0,
         239.0,
-        234.0
+        234.0,
+        228.0
       ],
       "dl": [
         "Nov 25",
@@ -1580,7 +1583,8 @@
         "Dec 9",
         "Dec 10",
         "Dec 11",
-        "Dec 14"
+        "Dec 14",
+        "Dec 15"
       ],
       "mp": [
         331.0,
@@ -1981,6 +1985,7 @@
         15.0,
         15.0,
         15.0,
+        14.0,
         14.0
       ],
       "dl": [
@@ -1996,7 +2001,8 @@
         "Dec 9",
         "Dec 10",
         "Dec 11",
-        "Dec 14"
+        "Dec 14",
+        "Dec 15"
       ],
       "mp": [
         23.0,
@@ -2117,6 +2123,7 @@
         87.0,
         85.0,
         84.0,
+        84.0,
         84.0
       ],
       "dl": [
@@ -2132,7 +2139,8 @@
         "Dec 9",
         "Dec 10",
         "Dec 11",
-        "Dec 14"
+        "Dec 14",
+        "Dec 15"
       ],
       "mp": [
         106.0,
@@ -2188,13 +2196,40 @@
   },
   "news": [
     {
-      "time": "2026-12-14 06:08",
-      "tk": "HCLT",
+      "time": "2026-12-14 14:06",
+      "tk": "INFY",
       "src": "BusinessLine",
-      "cat": "RESULTS",
-      "hl": "Post-quantum cryptography could emerge as new growth lever for Indian IT firms: Jefferies",
-      "detail": "Wipro, HCLTech have higher exposure to cybersecurity services among Indian peers; rising security spends however  may offer limited revenue upside",
-      "url": "https://www.thehindubusinessline.com/info-tech/post-quantum-cryptography-could-emerge-as-new-growth-lever-for-indian-it-firms-jefferies/article71812938.ece"
+      "cat": "MACRO",
+      "hl": "Day Trading Guide for December 15, 2026: Intraday supports, resistances for Nifty 50 stocks",
+      "detail": "Day Trading Guide gives you the key intraday supports and resistances to watch out for on the Nifty Futures and other widely traded stocks such as Reliance Industries, Infosys, HDFC Bank, TCS, SBI",
+      "url": "https://www.thehindubusinessline.com/portfolio/day-trading-guide/day-trading-guide-for-december-15/article71814347.ece"
+    },
+    {
+      "time": "2026-12-14 13:40",
+      "tk": "WIPRO",
+      "src": "BusinessLine",
+      "cat": "MACRO",
+      "hl": "Wipro incorporates new subsidiary in Hungary",
+      "detail": "The new entity will provide finance services spanning Procure-to-Pay, Order-to-Cash and Record-to-Report, along with supply chain business operations",
+      "url": "https://www.thehindubusinessline.com/companies/wipro-incorporates-new-subsidiary-in-hungary/article71814404.ece"
+    },
+    {
+      "time": "2026-12-14 13:08",
+      "tk": "TCS",
+      "src": "Business Standard",
+      "cat": "MACRO",
+      "hl": "TCS leases 4 lakh sq ft office space at Pune's AP4 Tech Park for \u20b9550 cr",
+      "detail": "The 15-year lease covers four floors at AP4 Tech Park in Pune's Wagholi, with a monthly rent of \u20b92.81 crore and a rental escalation of 14.85 per cent every five years",
+      "url": "https://www.business-standard.com/companies/news/tcs-leases-4-lakh-sq-ft-office-space-at-pune-s-ap4-tech-park-for-550-cr-126121401086_1.html"
+    },
+    {
+      "time": "2026-12-14 16:02",
+      "tk": "ACN",
+      "src": "Livemint",
+      "cat": "MACRO",
+      "hl": "IITs seek evidence as Accenture consults lawyers over alleged test malpractice",
+      "detail": "The company has dropped at least 50 students from the 2027 batch over alleged cheating in recruitment tests, but is yet to share supporting evidence with the IITs, which are seeking clarity on the withdrawals.",
+      "url": "https://www.livemint.com/companies/iits-seek-evidence-as-accenture-consults-lawyers-over-alleged-test-malpractice-11797257498289.html"
     },
     {
       "time": "2026-12-14 12:24",
@@ -2204,33 +2239,6 @@
       "hl": "Accenture CEO Julie Sweet on Manish Sharma taking over as CEO- Americas after termination of John Walsh; says: As we execute our growth \u2026",
       "detail": "Accenture appointed Manish Sharma as CEO-Americas after terminating John Walsh following an independent review of company policies. The review found Walsh violated policies through an undisclosed relationship with an employee, prompting his termination for ca\u2026",
       "url": "https://timesofindia.indiatimes.com/technology/tech-news/accenture-ceo-julie-sweet-on-manish-sharma-taking-over-as-ceo-americas-after-termination-of-john-walsh-says-as-we-execute-our-growth-/articleshow/136728226.cms"
-    },
-    {
-      "time": "2026-12-14 10:54",
-      "tk": "ACN",
-      "src": "Google News",
-      "cat": "AI",
-      "hl": "IIT placements: Accenture withdraws job offers to more than 80 students over \u2018suspected malpractice\u2019 - Deccan Herald",
-      "detail": "<ol><li>IIT placements: Accenture withdraws job offers to more than 80 students over \u2018suspected malpractice\u2019\u00a0\u00a0Deccan Herald\r\n</li><li>Students turn to AI to game campus placement tests and interviews; suspected cheating and malpractice prompts companies inclu\u2026",
-      "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMi3AFBVV95cUxQZUhVYWh0QzN2dDluYUFXYVN1VG16VHk2Wno1X3QyNEM3ay05akxLRURBUVMyZE4xbVZweVo2eTJTRXRWdFM1V0szNHg1T2pDUndGM2R0b3EwNENUY0dMZkw5TnJsS3Rpc3NsSDEtZDZseDduSUhVenI5U3g2cWJUZUhrNEVKWjc4UnNtZnkySlJlN3djVjlfNFpNd2FhbmRZUzVHM1FRRmNZSmZxblAzT1BuV1IyajVHd1ZpeEI1YWZYQlJ2WFA5cjhRTnpBa3dOenh1ODVqOUxkSmZY?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jDZoADkg0e-nu1rDXsM9YNKA5FNBkXOilGz8rN54j14VGfUXwuIxzR7wHY9WG8r2I6INpOwrNuGynnuIoOb2Gzw7Sn5SKYQ"
-    },
-    {
-      "time": "2026-12-14 06:00",
-      "tk": "ACN",
-      "src": "Google News",
-      "cat": "AI",
-      "hl": "Rs 23 Lakh Job Offer, Then A Shock: Why Accenture Dropped IIT Students After Selection - NDTV",
-      "detail": "<ol><li>Rs 23 Lakh Job Offer, Then A Shock: Why Accenture Dropped IIT Students After Selection\u00a0\u00a0NDTV\r\n</li><li>Students turn to AI to game campus placement tests and interviews; suspected cheating and malpractice prompts companies including Accenture to withd\u2026",
-      "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMixAFBVV95cUxPb2NpdGl2c2YzVGxLdnFscmsyX0RhOWwzUVBzcnhIVmYtOExCc0JyblRHTVU4OFk5blprZ2N4MmlzMnB1S0RDZ0tySmdIRFYwZEh3ZVpRZE1vdnFJZkdnVDM5WnBmU091b1pMS1FXMm9lLURVRS13ZGdLdUdoOF9OdzFDcy14M05BWG9BLUpfN0UxUHd4ZHhWQXR2SFdVWGNJTlphQVdRcG1ydk1VZFVydDBDQTNTWnRxQ09sTHd1N0xaTC1v0gHMAUFVX3lxTE8zSVdXTmM5Um1rbS04U01uUl9mVFcwc2MzWGRRMWpQSG9SZHRvbko2Qk96V3BudXNha3ZGaTl6SGdHMDBZV1BlamNqVmlSX0dOUWlKNzJRLURZMjAySl9SZnJrRXFvM2VVUDBmUUVxUy13eFFZeUVLRTBSaXJ5OUVjQlVSUGJvbml2d08wVE9kN2ppbTRuNHc1cnVRcUEyamNDamtLVVF6dFNPMzZfb2U2eUE3U0hEaDNmeXdnZE5DcXJUbnN6eGxrQWNucw?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AXlot9x4uNgaWlJtdlhN_9ncpWvTRqwa7Y_1tz3rIpD2EM4MGY2fge6b_mK_6Tfbi7tEd-92YMVAi5srgYZTVc3FFKwn0zcAfZRK"
-    },
-    {
-      "time": "2026-12-14 03:49",
-      "tk": "ACN",
-      "src": "Business Standard",
-      "cat": "MACRO",
-      "hl": "Accenture withdraws 80 IIT campus placement selections: What went wrong?",
-      "detail": "Accenture has withdrawn selections from IIT students over suspected malpractice during its virtual recruitment assessments",
-      "url": "https://www.business-standard.com/companies/news/accenture-withdraws-80-iit-campus-placement-selections-what-went-wrong-126121400155_1.html"
     },
     {
       "time": "2026-12-14 03:35",
@@ -2269,6 +2277,15 @@
       "url": "https://www.business-standard.com/markets/news/defensives-profit-share-approaches-2008-lows-as-cyclicals-surge-icici-sec-126121400368_1.html"
     },
     {
+      "time": "2026-12-14 06:08",
+      "tk": "HCLT",
+      "src": "BusinessLine",
+      "cat": "RESULTS",
+      "hl": "Post-quantum cryptography could emerge as new growth lever for Indian IT firms: Jefferies",
+      "detail": "Wipro, HCLTech have higher exposure to cybersecurity services among Indian peers; rising security spends however  may offer limited revenue upside",
+      "url": "https://www.thehindubusinessline.com/info-tech/post-quantum-cryptography-could-emerge-as-new-growth-lever-for-indian-it-firms-jefferies/article71812938.ece"
+    },
+    {
       "time": "2026-12-13 14:57",
       "tk": "Sector",
       "src": "BusinessLine",
@@ -2278,13 +2295,13 @@
       "url": "https://www.thehindubusinessline.com/news/bengaluru-home-sales-feel-the-chill-of-it-sector-uncertainty/article71810695.ece"
     },
     {
-      "time": "2026-12-13 21:45",
+      "time": "2026-12-14 10:54",
       "tk": "ACN",
-      "src": "Biztoc.com",
-      "cat": "RESULTS",
-      "hl": "Micron Technology Could Swing $94.9 Billion After Earnings - Oracle (NYSE:ORCL), BlackBerry (NYSE:BB), Nike\u2026",
-      "detail": "Earnings season brings potential volatility for Carnival, Nike, Accenture, Micron, BlackBerry and Oracle. Explore the five stocks on Benzinga\u2019s watchlist, ranked by options-implied moves, as traders prepare for key earnings reports and guidance updates.",
-      "url": "https://biztoc.com/x/2cd046c2f616dff9"
+      "src": "Google News",
+      "cat": "AI",
+      "hl": "IIT placements: Accenture withdraws job offers to more than 80 students over \u2018suspected malpractice\u2019 - Deccan Herald",
+      "detail": "<ol><li>IIT placements: Accenture withdraws job offers to more than 80 students over \u2018suspected malpractice\u2019\u00a0\u00a0Deccan Herald\r\n</li><li>Students turn to AI to game campus placement tests and interviews; suspected cheating and malpractice prompts companies inclu\u2026",
+      "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMi3AFBVV95cUxQZUhVYWh0QzN2dDluYUFXYVN1VG16VHk2Wno1X3QyNEM3ay05akxLRURBUVMyZE4xbVZweVo2eTJTRXRWdFM1V0szNHg1T2pDUndGM2R0b3EwNENUY0dMZkw5TnJsS3Rpc3NsSDEtZDZseDduSUhVenI5U3g2cWJUZUhrNEVKWjc4UnNtZnkySlJlN3djVjlfNFpNd2FhbmRZUzVHM1FRRmNZSmZxblAzT1BuV1IyajVHd1ZpeEI1YWZYQlJ2WFA5cjhRTnpBa3dOenh1ODVqOUxkSmZY?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jDZoADkg0e-nu1rDXsM9YNKA5FNBkXOilGz8rN54j14VGfUXwuIxzR7wHY9WG8r2I6INpOwrNuGynnuIoOb2Gzw7Sn5SKYQ"
     }
   ],
   "quarterly": {
@@ -3132,9 +3149,9 @@
   },
   "forex_rates": {
     "USD": 1.0,
-    "EUR": 1.073768,
-    "JPY": 0.006172,
-    "CAD": 0.692905,
-    "INR": 0.010871
+    "EUR": 1.076426,
+    "JPY": 0.006176,
+    "CAD": 0.693991,
+    "INR": 0.010872
   }
 }
