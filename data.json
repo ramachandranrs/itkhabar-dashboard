@@ -1,16 +1,16 @@
 {
-  "updated": "2026-12-15T08:26:17.187844+00:00",
-  "updated_display": "15 Dec 2026, 08:26 UTC",
+  "updated": "2026-12-15T12:53:45.837054+00:00",
+  "updated_display": "15 Dec 2026, 12:53 UTC",
   "prices": {
     "TCS": {
-      "price": 2654.1,
-      "display": "\u20b92,654",
-      "change": 1.5
+      "price": 2630.0,
+      "display": "\u20b92,630",
+      "change": 0.6
     },
     "INFY": {
-      "price": 1175.0,
-      "display": "\u20b91,175",
-      "change": -1.2
+      "price": 1164.1,
+      "display": "\u20b91,164",
+      "change": -2.1
     },
     "CTSH": {
       "price": 60.6,
@@ -18,39 +18,39 @@
       "change": -1.3
     },
     "HCLT": {
-      "price": 1527.4,
-      "display": "\u20b91,527",
-      "change": 0.4
-    },
-    "WIPRO": {
-      "price": 195.95,
-      "display": "\u20b9196",
-      "change": -0.1
-    },
-    "TECHM": {
-      "price": 965.25,
-      "display": "\u20b9965",
-      "change": 1.7
-    },
-    "LTIM": {
-      "price": 4457.0,
-      "display": "\u20b94,457",
+      "price": 1528.8,
+      "display": "\u20b91,529",
       "change": 0.5
     },
+    "WIPRO": {
+      "price": 194.19,
+      "display": "\u20b9194",
+      "change": -1.0
+    },
+    "TECHM": {
+      "price": 958.35,
+      "display": "\u20b9958",
+      "change": 1.0
+    },
+    "LTIM": {
+      "price": 4477.4,
+      "display": "\u20b94,477",
+      "change": 0.9
+    },
     "MPHL": {
-      "price": 2518.8,
-      "display": "\u20b92,519",
-      "change": 4.1
+      "price": 2524.8,
+      "display": "\u20b92,525",
+      "change": 4.3
     },
     "PSYS": {
-      "price": 6372.0,
-      "display": "\u20b96,372",
-      "change": 0.2
+      "price": 6406.5,
+      "display": "\u20b96,406",
+      "change": 0.5
     },
     "COFG": {
-      "price": 2282.8,
-      "display": "\u20b92,283",
-      "change": -0.2
+      "price": 2286.5,
+      "display": "\u20b92,286",
+      "change": 0.0
     },
     "ACN": {
       "price": 233.94,
@@ -58,14 +58,14 @@
       "change": -2.1
     },
     "CAP": {
-      "price": 124.6,
-      "display": "\u20ac125",
-      "change": -0.3
+      "price": 124.15,
+      "display": "\u20ac124",
+      "change": -1.1
     },
     "ATOS": {
       "price": 22.9,
       "display": "\u20ac22.90",
-      "change": 1.7
+      "change": -0.5
     },
     "DXC": {
       "price": 14.32,
@@ -80,24 +80,24 @@
   },
   "indices": {
     "SENSEX": {
-      "value": 84680.63,
-      "change": 0.09
+      "value": 84489.31,
+      "change": -0.13
     },
     "NIFTY_IT": {
-      "value": 34031.75,
-      "change": 0.28
+      "value": 33867.05,
+      "change": -0.21
     },
     "SP500": {
       "value": 6984.58,
       "change": -1.15
     },
     "USD_INR": {
-      "value": 92.01,
-      "change": -0.4
+      "value": 91.99,
+      "change": -0.42
     },
     "EUR_INR": {
-      "value": 98.85,
-      "change": 2.23
+      "value": 98.81,
+      "change": 2.19
     }
   },
   "historical": {
@@ -171,7 +171,7 @@
         2670.0,
         2647.0,
         2614.0,
-        2654.0
+        2630.0
       ],
       "dl": [
         "Nov 25",
@@ -311,7 +311,7 @@
         1228.0,
         1204.0,
         1189.0,
-        1175.0
+        1164.0
       ],
       "dl": [
         "Nov 25",
@@ -587,7 +587,7 @@
         1556.0,
         1536.0,
         1521.0,
-        1527.0
+        1529.0
       ],
       "dl": [
         "Nov 25",
@@ -727,7 +727,7 @@
         200.0,
         198.0,
         196.0,
-        196.0
+        194.0
       ],
       "dl": [
         "Nov 25",
@@ -867,7 +867,7 @@
         948.0,
         956.0,
         949.0,
-        965.0
+        958.0
       ],
       "dl": [
         "Nov 25",
@@ -1006,7 +1006,8 @@
         4570.0,
         4480.0,
         4435.0,
-        4459.0
+        4439.0,
+        4477.0
       ],
       "dl": [
         "Nov 25",
@@ -1022,6 +1023,7 @@
         "Dec 9",
         "Dec 10",
         "Dec 11",
+        "Dec 14",
         "Dec 15"
       ],
       "mp": [
@@ -1145,7 +1147,7 @@
         2459.0,
         2401.0,
         2420.0,
-        2519.0
+        2525.0
       ],
       "dl": [
         "Nov 25",
@@ -1284,7 +1286,8 @@
         6425.0,
         6292.0,
         6361.0,
-        6372.0
+        6375.0,
+        6406.0
       ],
       "dl": [
         "Nov 25",
@@ -1300,6 +1303,7 @@
         "Dec 9",
         "Dec 10",
         "Dec 11",
+        "Dec 14",
         "Dec 15"
       ],
       "mp": [
@@ -1423,7 +1427,7 @@
         2235.0,
         2269.0,
         2286.0,
-        2283.0
+        2286.0
       ],
       "dl": [
         "Nov 25",
@@ -1698,7 +1702,8 @@
         130.0,
         126.0,
         125.0,
-        125.0
+        126.0,
+        124.0
       ],
       "dl": [
         "Nov 25",
@@ -1714,6 +1719,7 @@
         "Dec 9",
         "Dec 10",
         "Dec 11",
+        "Dec 14",
         "Dec 15"
       ],
       "mp": [
@@ -1836,6 +1842,7 @@
         24.0,
         22.0,
         23.0,
+        23.0,
         23.0
       ],
       "dl": [
@@ -1852,6 +1859,7 @@
         "Dec 9",
         "Dec 10",
         "Dec 11",
+        "Dec 14",
         "Dec 15"
       ],
       "mp": [
@@ -2189,6 +2197,33 @@
       "url": "https://www.thehindubusinessline.com/info-tech/post-quantum-cryptography-could-emerge-as-new-growth-lever-for-indian-it-firms-jefferies/article71812938.ece"
     },
     {
+      "time": "2026-12-14 12:24",
+      "tk": "ACN",
+      "src": "The Times of India",
+      "cat": "DEAL",
+      "hl": "Accenture CEO Julie Sweet on Manish Sharma taking over as CEO- Americas after termination of John Walsh; says: As we execute our growth \u2026",
+      "detail": "Accenture appointed Manish Sharma as CEO-Americas after terminating John Walsh following an independent review of company policies. The review found Walsh violated policies through an undisclosed relationship with an employee, prompting his termination for ca\u2026",
+      "url": "https://timesofindia.indiatimes.com/technology/tech-news/accenture-ceo-julie-sweet-on-manish-sharma-taking-over-as-ceo-americas-after-termination-of-john-walsh-says-as-we-execute-our-growth-/articleshow/136728226.cms"
+    },
+    {
+      "time": "2026-12-14 10:54",
+      "tk": "ACN",
+      "src": "Google News",
+      "cat": "AI",
+      "hl": "IIT placements: Accenture withdraws job offers to more than 80 students over \u2018suspected malpractice\u2019 - Deccan Herald",
+      "detail": "<ol><li>IIT placements: Accenture withdraws job offers to more than 80 students over \u2018suspected malpractice\u2019\u00a0\u00a0Deccan Herald\r\n</li><li>Students turn to AI to game campus placement tests and interviews; suspected cheating and malpractice prompts companies inclu\u2026",
+      "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMi3AFBVV95cUxQZUhVYWh0QzN2dDluYUFXYVN1VG16VHk2Wno1X3QyNEM3ay05akxLRURBUVMyZE4xbVZweVo2eTJTRXRWdFM1V0szNHg1T2pDUndGM2R0b3EwNENUY0dMZkw5TnJsS3Rpc3NsSDEtZDZseDduSUhVenI5U3g2cWJUZUhrNEVKWjc4UnNtZnkySlJlN3djVjlfNFpNd2FhbmRZUzVHM1FRRmNZSmZxblAzT1BuV1IyajVHd1ZpeEI1YWZYQlJ2WFA5cjhRTnpBa3dOenh1ODVqOUxkSmZY?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jDZoADkg0e-nu1rDXsM9YNKA5FNBkXOilGz8rN54j14VGfUXwuIxzR7wHY9WG8r2I6INpOwrNuGynnuIoOb2Gzw7Sn5SKYQ"
+    },
+    {
+      "time": "2026-12-14 06:00",
+      "tk": "ACN",
+      "src": "Google News",
+      "cat": "AI",
+      "hl": "Rs 23 Lakh Job Offer, Then A Shock: Why Accenture Dropped IIT Students After Selection - NDTV",
+      "detail": "<ol><li>Rs 23 Lakh Job Offer, Then A Shock: Why Accenture Dropped IIT Students After Selection\u00a0\u00a0NDTV\r\n</li><li>Students turn to AI to game campus placement tests and interviews; suspected cheating and malpractice prompts companies including Accenture to withd\u2026",
+      "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMixAFBVV95cUxPb2NpdGl2c2YzVGxLdnFscmsyX0RhOWwzUVBzcnhIVmYtOExCc0JyblRHTVU4OFk5blprZ2N4MmlzMnB1S0RDZ0tySmdIRFYwZEh3ZVpRZE1vdnFJZkdnVDM5WnBmU091b1pMS1FXMm9lLURVRS13ZGdLdUdoOF9OdzFDcy14M05BWG9BLUpfN0UxUHd4ZHhWQXR2SFdVWGNJTlphQVdRcG1ydk1VZFVydDBDQTNTWnRxQ09sTHd1N0xaTC1v0gHMAUFVX3lxTE8zSVdXTmM5Um1rbS04U01uUl9mVFcwc2MzWGRRMWpQSG9SZHRvbko2Qk96V3BudXNha3ZGaTl6SGdHMDBZV1BlamNqVmlSX0dOUWlKNzJRLURZMjAySl9SZnJrRXFvM2VVUDBmUUVxUy13eFFZeUVLRTBSaXJ5OUVjQlVSUGJvbml2d08wVE9kN2ppbTRuNHc1cnVRcUEyamNDamtLVVF6dFNPMzZfb2U2eUE3U0hEaDNmeXdnZE5DcXJUbnN6eGxrQWNucw?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AXlot9x4uNgaWlJtdlhN_9ncpWvTRqwa7Y_1tz3rIpD2EM4MGY2fge6b_mK_6Tfbi7tEd-92YMVAi5srgYZTVc3FFKwn0zcAfZRK"
+    },
+    {
       "time": "2026-12-14 03:49",
       "tk": "ACN",
       "src": "Business Standard",
@@ -2196,24 +2231,6 @@
       "hl": "Accenture withdraws 80 IIT campus placement selections: What went wrong?",
       "detail": "Accenture has withdrawn selections from IIT students over suspected malpractice during its virtual recruitment assessments",
       "url": "https://www.business-standard.com/companies/news/accenture-withdraws-80-iit-campus-placement-selections-what-went-wrong-126121400155_1.html"
-    },
-    {
-      "time": "2026-12-14 01:57",
-      "tk": "ACN",
-      "src": "The Times of India",
-      "cat": "MACRO",
-      "hl": "Accenture drops selected IIT students from Rs 22-23 lakh jobs without giving a reason; suspected assessment malpractice reportedly under scrutiny as institutes seek answers after students receive emails saying hiring will not proceed",
-      "detail": "The decision has raised concerns because the students had already been informed by their respective institutes that they had been selected. While formal offer letters had not yet been issued, the selection announcements had effectively removed these candidate\u2026",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/accenture-drops-selected-iit-students-from-rs-22-23-lakh-jobs-without-giving-a-reason-suspected-assessment-malpractice-reportedly-under-scrutiny-as-institutes-seek-answers-after-students-receive-emails-saying-hiring-will-not-proceed/articleshow/136705741.cms"
-    },
-    {
-      "time": "2026-12-13 21:45",
-      "tk": "ACN",
-      "src": "Biztoc.com",
-      "cat": "RESULTS",
-      "hl": "Micron Technology Could Swing $94.9 Billion After Earnings - Oracle (NYSE:ORCL), BlackBerry (NYSE:BB), Nike\u2026",
-      "detail": "Earnings season brings potential volatility for Carnival, Nike, Accenture, Micron, BlackBerry and Oracle. Explore the five stocks on Benzinga\u2019s watchlist, ranked by options-implied moves, as traders prepare for key earnings reports and guidance updates.",
-      "url": "https://biztoc.com/x/2cd046c2f616dff9"
     },
     {
       "time": "2026-12-14 03:35",
@@ -2259,6 +2276,15 @@
       "hl": "Bengaluru home sales feel the chill of IT sector uncertainty",
       "detail": "Over 80,000 homes priced at \u20b92 crore and above sit vacant as buyers in Whitefield, Sarjapur Road and ORR pause big-ticket purchases",
       "url": "https://www.thehindubusinessline.com/news/bengaluru-home-sales-feel-the-chill-of-it-sector-uncertainty/article71810695.ece"
+    },
+    {
+      "time": "2026-12-13 21:45",
+      "tk": "ACN",
+      "src": "Biztoc.com",
+      "cat": "RESULTS",
+      "hl": "Micron Technology Could Swing $94.9 Billion After Earnings - Oracle (NYSE:ORCL), BlackBerry (NYSE:BB), Nike\u2026",
+      "detail": "Earnings season brings potential volatility for Carnival, Nike, Accenture, Micron, BlackBerry and Oracle. Explore the five stocks on Benzinga\u2019s watchlist, ranked by options-implied moves, as traders prepare for key earnings reports and guidance updates.",
+      "url": "https://biztoc.com/x/2cd046c2f616dff9"
     }
   ],
   "quarterly": {
@@ -2533,16 +2559,6 @@
     "WIPRO": {
       "quarters": [
         {
-          "date": "2026-03-31",
-          "label": "Q4 FY26",
-          "rev": 242.36,
-          "rev_usd": 2.58,
-          "ebit_margin": 17.1,
-          "op_profit": 41366.0,
-          "fcf": 26.91,
-          "fcf_usd": 0.29
-        },
-        {
           "date": "2026-06-30",
           "label": "Q1 FY27",
           "rev": 244.79,
@@ -2564,18 +2580,18 @@
         }
       ],
       "annual": {
-        "rev": 734.7,
+        "rev": 492.3,
         "rev_usd": 10.4,
         "growth": null,
-        "ebit_margin": 16.3,
-        "op_profit": 119783,
-        "op_profit_usd": 1696,
-        "fcf": 105.2,
-        "fcf_usd": 1.11
+        "ebit_margin": 15.9,
+        "op_profit": 78417,
+        "op_profit_usd": 1657,
+        "fcf": 78.29,
+        "fcf_usd": 0.82
       },
       "fy_end_month": 3,
       "currency": "INR",
-      "usd_rate": 0.014156
+      "usd_rate": 0.021124
     },
     "TECHM": {
       "quarters": [
@@ -3116,9 +3132,9 @@
   },
   "forex_rates": {
     "USD": 1.0,
-    "EUR": 1.074691,
-    "JPY": 0.006182,
-    "CAD": 0.693707,
-    "INR": 0.010868
+    "EUR": 1.073768,
+    "JPY": 0.006172,
+    "CAD": 0.692905,
+    "INR": 0.010871
   }
 }
