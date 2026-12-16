@@ -1,16 +1,16 @@
 {
-  "updated": "2026-12-16T07:44:29.796488+00:00",
-  "updated_display": "16 Dec 2026, 07:44 UTC",
+  "updated": "2026-12-16T10:15:11.441805+00:00",
+  "updated_display": "16 Dec 2026, 10:15 UTC",
   "prices": {
     "TCS": {
-      "price": 2577.5,
-      "display": "\u20b92,578",
-      "change": -2.0
+      "price": 2562.1,
+      "display": "\u20b92,562",
+      "change": -2.6
     },
     "INFY": {
-      "price": 1122.3,
-      "display": "\u20b91,122",
-      "change": -3.6
+      "price": 1127.8,
+      "display": "\u20b91,128",
+      "change": -3.1
     },
     "CTSH": {
       "price": 60.6,
@@ -18,39 +18,39 @@
       "change": -1.3
     },
     "HCLT": {
-      "price": 1469.9,
-      "display": "\u20b91,470",
-      "change": -3.9
+      "price": 1462.0,
+      "display": "\u20b91,462",
+      "change": -4.4
     },
     "WIPRO": {
-      "price": 189.64,
-      "display": "\u20b9190",
-      "change": -2.3
+      "price": 188.67,
+      "display": "\u20b9189",
+      "change": -2.8
     },
     "TECHM": {
-      "price": 946.1,
-      "display": "\u20b9946",
-      "change": -1.3
+      "price": 945.0,
+      "display": "\u20b9945",
+      "change": -1.4
     },
     "LTIM": {
-      "price": 4320.4,
-      "display": "\u20b94,320",
-      "change": -3.5
+      "price": 4324.8,
+      "display": "\u20b94,325",
+      "change": -3.4
     },
     "MPHL": {
       "price": 2462.0,
       "display": "\u20b92,462",
-      "change": 1.7
+      "change": -2.5
     },
     "PSYS": {
-      "price": 6273.0,
-      "display": "\u20b96,273",
-      "change": -2.1
+      "price": 6292.5,
+      "display": "\u20b96,292",
+      "change": -1.8
     },
     "COFG": {
-      "price": 2244.0,
-      "display": "\u20b92,244",
-      "change": -1.9
+      "price": 2258.0,
+      "display": "\u20b92,258",
+      "change": -1.2
     },
     "ACN": {
       "price": 233.94,
@@ -58,14 +58,14 @@
       "change": -2.1
     },
     "CAP": {
-      "price": 125.55,
-      "display": "\u20ac126",
-      "change": 0.5
+      "price": 120.5,
+      "display": "\u20ac120",
+      "change": -2.7
     },
     "ATOS": {
-      "price": 23.02,
-      "display": "\u20ac23.02",
-      "change": 2.2
+      "price": 22.6,
+      "display": "\u20ac22.60",
+      "change": -1.5
     },
     "DXC": {
       "price": 14.32,
@@ -80,11 +80,11 @@
   },
   "indices": {
     "SENSEX": {
-      "value": 83678.51,
-      "change": -1.09
+      "value": 83528.36,
+      "change": -1.27
     },
     "NIFTY_IT": {
-      "value": 32949.1,
+      "value": 32949.8,
       "change": -2.91
     },
     "SP500": {
@@ -92,12 +92,12 @@
       "change": NaN
     },
     "USD_INR": {
-      "value": 91.97,
-      "change": -0.23
+      "value": 92.08,
+      "change": -0.11
     },
     "EUR_INR": {
-      "value": 98.78,
-      "change": -0.18
+      "value": 98.76,
+      "change": -0.2
     }
   },
   "historical": {
@@ -171,7 +171,7 @@
         2647.0,
         2614.0,
         2630.0,
-        2578.0
+        2562.0
       ],
       "dl": [
         "Nov 26",
@@ -311,7 +311,7 @@
         1204.0,
         1189.0,
         1164.0,
-        1122.0
+        1128.0
       ],
       "dl": [
         "Nov 26",
@@ -585,7 +585,7 @@
         1536.0,
         1521.0,
         1529.0,
-        1470.0
+        1462.0
       ],
       "dl": [
         "Nov 26",
@@ -725,7 +725,7 @@
         198.0,
         196.0,
         194.0,
-        190.0
+        189.0
       ],
       "dl": [
         "Nov 26",
@@ -865,7 +865,7 @@
         956.0,
         949.0,
         958.0,
-        946.0
+        945.0
       ],
       "dl": [
         "Nov 26",
@@ -1005,7 +1005,7 @@
         4435.0,
         4439.0,
         4477.0,
-        4320.0
+        4325.0
       ],
       "dl": [
         "Nov 26",
@@ -1144,6 +1144,7 @@
         2459.0,
         2401.0,
         2420.0,
+        2525.0,
         2462.0
       ],
       "dl": [
@@ -1160,6 +1161,7 @@
         "Dec 10",
         "Dec 11",
         "Dec 14",
+        "Dec 15",
         "Dec 16"
       ],
       "mp": [
@@ -1283,7 +1285,7 @@
         6361.0,
         6375.0,
         6406.0,
-        6272.0
+        6292.0
       ],
       "dl": [
         "Nov 26",
@@ -1423,7 +1425,7 @@
         2269.0,
         2286.0,
         2286.0,
-        2244.0
+        2258.0
       ],
       "dl": [
         "Nov 26",
@@ -1695,7 +1697,9 @@
         130.0,
         126.0,
         125.0,
-        126.0
+        126.0,
+        124.0,
+        120.0
       ],
       "dl": [
         "Nov 26",
@@ -1710,7 +1714,9 @@
         "Dec 9",
         "Dec 10",
         "Dec 11",
-        "Dec 14"
+        "Dec 14",
+        "Dec 15",
+        "Dec 16"
       ],
       "mp": [
         176.0,
@@ -1831,6 +1837,8 @@
         24.0,
         22.0,
         23.0,
+        23.0,
+        23.0,
         23.0
       ],
       "dl": [
@@ -1846,7 +1854,9 @@
         "Dec 9",
         "Dec 10",
         "Dec 11",
-        "Dec 14"
+        "Dec 14",
+        "Dec 15",
+        "Dec 16"
       ],
       "mp": [
         524.0,
@@ -2170,31 +2180,31 @@
   },
   "news": [
     {
-      "time": "2026-12-15 06:41",
-      "tk": "TECHM",
-      "src": "BusinessLine",
-      "cat": "MACRO",
-      "hl": "Tech Mahindra hits 52-week high as stock extends rally",
-      "detail": "Tech Mahindra shares rise 2.4% to a 52-week high of \u20b9978.90, outperforming the Nifty 50, as the company announces ESOP transfers and a Thailand subsidiary.",
-      "url": "https://www.thehindubusinessline.com/markets/stock-markets/tech-mahindra-hits-52-week-high-as-stock-extends-rally/article71816878.ece"
-    },
-    {
-      "time": "2026-12-15 06:21",
-      "tk": "WIPRO",
-      "src": "Customer Think",
-      "cat": "MACRO",
-      "hl": "Wipro Expands Designit as a Global Marketing and Experience Business",
-      "detail": "Unifies Wipro\u2019s marketing and digital experience capabilities under one globally recognized brand, creating a comprehensive, full-stack offering for CMOs, brand and product leaders",
-      "url": "https://customerthink.com/wipro-expands-designit-as-a-global-marketing-and-experience-business/"
-    },
-    {
-      "time": "2026-12-15 06:19",
+      "time": "2026-12-15 10:04",
       "tk": "TCS",
-      "src": "Economictimes.com",
-      "cat": "RESULTS",
-      "hl": "HDFC Bank, TCS, among 10 most attractive stocks to bet on, Motilal Oswal study shows. See full list",
-      "detail": "Motilal Oswal\u2019s ten-stock screen found October 2026 price-to-earnings ratios below each company\u2019s ten-year average. India\u2019s top 100 wealth creators added Rs 122 lakh crore from 2021 to 2026, with growth slowing; wealth compounded at 23% annually, against the \u2026",
-      "url": "https://m.economictimes.com/markets/stocks/news/hdfc-bank-tcs-among-10-most-attractive-stocks-to-bet-on-motilal-oswal-study-shows-see-full-list/add-to-cart/slideshow/136748749.cms"
+      "src": "The Times of India",
+      "cat": "DEAL",
+      "hl": "TCS named Asia\u2019s most valuable IT services brand",
+      "detail": "TCS retained Asia\u2019s IT services brand title for a second year, valued at US$21.2 billion. It expanded AI capabilities through partnerships with OpenAI, Mistral, Anthropic and Google, alongside infrastructure solutions. The company opened an Nvidia-powered lab\u2026",
+      "url": "https://timesofindia.indiatimes.com/technology/tech-news/tcs-named-asias-most-valuable-it-services-brand/articleshow/136754037.cms"
+    },
+    {
+      "time": "2026-12-15 08:02",
+      "tk": "TECHM",
+      "src": "Business Standard",
+      "cat": "MACRO",
+      "hl": "Nifty 50 stocks: Tech Mahindra, Eicher, Apollo Hospitals hit record highs",
+      "detail": "Nifty 50 Stocks: In the past month, the stock price of Tech Mahindra outperformed the market by soaring 10% against a 3% rise in the Nifty 50.",
+      "url": "https://www.business-standard.com/markets/news/nifty-50-stocks-tech-mahindra-eicher-apollo-hospitals-hit-record-highs-on-tuesday-126121500551_1.html"
+    },
+    {
+      "time": "2026-12-15 08:17",
+      "tk": "Sector",
+      "src": "Livemint",
+      "cat": "MACRO",
+      "hl": "Virtusa taps Kotak to lead India IPO at potential $7 billion valuation",
+      "detail": "The Massachusetts-based IT services firm, which has about 47,000 employees worldwide, is preparing for a 2027 listing as it weighs the jurisdiction for its holding company.",
+      "url": "https://www.livemint.com/companies/news/virtusa-picks-kotak-to-lead-india-ipo-7-billion-valuation-11797316876932.html"
     },
     {
       "time": "2026-12-15 03:56",
@@ -2242,22 +2252,22 @@
       "url": "https://biztoc.com/x/5027a8ce0109cdff"
     },
     {
-      "time": "2026-12-14 06:41",
-      "tk": "Sector",
-      "src": "Business Standard",
-      "cat": "RESULTS",
-      "hl": "Defensives' profit share approaches 2008 lows as cyclicals surge: ICICI Sec",
-      "detail": "Among defensive sectors, IT Services' market capitalisation share has fallen below its share of profits, while FMCG is gradually closing the gap, according to ICICI Securities' analysis.",
-      "url": "https://www.business-standard.com/markets/news/defensives-profit-share-approaches-2008-lows-as-cyclicals-surge-icici-sec-126121400368_1.html"
+      "time": "2026-12-15 06:21",
+      "tk": "WIPRO",
+      "src": "Customer Think",
+      "cat": "MACRO",
+      "hl": "Wipro Expands Designit as a Global Marketing and Experience Business",
+      "detail": "Unifies Wipro\u2019s marketing and digital experience capabilities under one globally recognized brand, creating a comprehensive, full-stack offering for CMOs, brand and product leaders",
+      "url": "https://customerthink.com/wipro-expands-designit-as-a-global-marketing-and-experience-business/"
     },
     {
-      "time": "2026-12-14 06:08",
-      "tk": "HCLT",
-      "src": "BusinessLine",
+      "time": "2026-12-15 06:19",
+      "tk": "TCS",
+      "src": "Economictimes.com",
       "cat": "RESULTS",
-      "hl": "Post-quantum cryptography could emerge as new growth lever for Indian IT firms: Jefferies",
-      "detail": "Wipro, HCLTech have higher exposure to cybersecurity services among Indian peers; rising security spends however  may offer limited revenue upside",
-      "url": "https://www.thehindubusinessline.com/info-tech/post-quantum-cryptography-could-emerge-as-new-growth-lever-for-indian-it-firms-jefferies/article71812938.ece"
+      "hl": "HDFC Bank, TCS, among 10 most attractive stocks to bet on, Motilal Oswal study shows. See full list",
+      "detail": "Motilal Oswal\u2019s ten-stock screen found October 2026 price-to-earnings ratios below each company\u2019s ten-year average. India\u2019s top 100 wealth creators added Rs 122 lakh crore from 2021 to 2026, with growth slowing; wealth compounded at 23% annually, against the \u2026",
+      "url": "https://m.economictimes.com/markets/stocks/news/hdfc-bank-tcs-among-10-most-attractive-stocks-to-bet-on-motilal-oswal-study-shows-see-full-list/add-to-cart/slideshow/136748749.cms"
     },
     {
       "time": "2026-12-15 03:55",
@@ -2550,16 +2560,6 @@
     "WIPRO": {
       "quarters": [
         {
-          "date": "2026-03-31",
-          "label": "Q4 FY26",
-          "rev": 242.36,
-          "rev_usd": 2.58,
-          "ebit_margin": 17.1,
-          "op_profit": 41366.0,
-          "fcf": 26.91,
-          "fcf_usd": 0.29
-        },
-        {
           "date": "2026-06-30",
           "label": "Q1 FY27",
           "rev": 244.79,
@@ -2581,18 +2581,18 @@
         }
       ],
       "annual": {
-        "rev": 734.7,
+        "rev": 492.3,
         "rev_usd": 10.4,
         "growth": null,
-        "ebit_margin": 16.3,
-        "op_profit": 119783,
-        "op_profit_usd": 1696,
-        "fcf": 105.2,
-        "fcf_usd": 1.11
+        "ebit_margin": 15.9,
+        "op_profit": 78417,
+        "op_profit_usd": 1657,
+        "fcf": 78.29,
+        "fcf_usd": 0.82
       },
       "fy_end_month": 3,
       "currency": "INR",
-      "usd_rate": 0.014156
+      "usd_rate": 0.021124
     },
     "TECHM": {
       "quarters": [
@@ -3133,9 +3133,9 @@
   },
   "forex_rates": {
     "USD": 1.0,
-    "EUR": 1.074345,
-    "JPY": 0.006172,
-    "CAD": 0.692161,
-    "INR": 0.010873
+    "EUR": 1.072501,
+    "JPY": 0.00617,
+    "CAD": 0.691683,
+    "INR": 0.01086
   }
 }
