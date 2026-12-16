@@ -1,103 +1,103 @@
 {
-  "updated": "2026-12-16T10:15:11.441805+00:00",
-  "updated_display": "16 Dec 2026, 10:15 UTC",
+  "updated": "2026-12-16T20:12:44.487934+00:00",
+  "updated_display": "16 Dec 2026, 20:12 UTC",
   "prices": {
     "TCS": {
-      "price": 2562.1,
-      "display": "\u20b92,562",
-      "change": -2.6
+      "price": 2630.0,
+      "display": "\u20b92,630",
+      "change": 0.6
     },
     "INFY": {
-      "price": 1127.8,
-      "display": "\u20b91,128",
-      "change": -3.1
-    },
-    "CTSH": {
-      "price": 60.6,
-      "display": "$60.60",
-      "change": -1.3
-    },
-    "HCLT": {
-      "price": 1462.0,
-      "display": "\u20b91,462",
-      "change": -4.4
-    },
-    "WIPRO": {
-      "price": 188.67,
-      "display": "\u20b9189",
-      "change": -2.8
-    },
-    "TECHM": {
-      "price": 945.0,
-      "display": "\u20b9945",
-      "change": -1.4
-    },
-    "LTIM": {
-      "price": 4324.8,
-      "display": "\u20b94,325",
-      "change": -3.4
-    },
-    "MPHL": {
-      "price": 2462.0,
-      "display": "\u20b92,462",
-      "change": -2.5
-    },
-    "PSYS": {
-      "price": 6292.5,
-      "display": "\u20b96,292",
-      "change": -1.8
-    },
-    "COFG": {
-      "price": 2258.0,
-      "display": "\u20b92,258",
-      "change": -1.2
-    },
-    "ACN": {
-      "price": 233.94,
-      "display": "$234",
+      "price": 1164.1,
+      "display": "\u20b91,164",
       "change": -2.1
     },
+    "CTSH": {
+      "price": 57.65,
+      "display": "$57.65",
+      "change": -2.6
+    },
+    "HCLT": {
+      "price": 1528.8,
+      "display": "\u20b91,529",
+      "change": 0.5
+    },
+    "WIPRO": {
+      "price": 194.19,
+      "display": "\u20b9194",
+      "change": -1.0
+    },
+    "TECHM": {
+      "price": 958.35,
+      "display": "\u20b9958",
+      "change": 1.0
+    },
+    "LTIM": {
+      "price": 4477.4,
+      "display": "\u20b94,477",
+      "change": 0.9
+    },
+    "MPHL": {
+      "price": 2524.8,
+      "display": "\u20b92,525",
+      "change": 4.3
+    },
+    "PSYS": {
+      "price": 6406.5,
+      "display": "\u20b96,406",
+      "change": 0.5
+    },
+    "COFG": {
+      "price": 2286.5,
+      "display": "\u20b92,286",
+      "change": 0.0
+    },
+    "ACN": {
+      "price": 217.49,
+      "display": "$217",
+      "change": -4.5
+    },
     "CAP": {
-      "price": 120.5,
+      "price": 120.1,
       "display": "\u20ac120",
-      "change": -2.7
+      "change": -3.0
     },
     "ATOS": {
-      "price": 22.6,
-      "display": "\u20ac22.60",
-      "change": -1.5
+      "price": 21.94,
+      "display": "\u20ac21.94",
+      "change": -4.4
     },
     "DXC": {
-      "price": 14.32,
-      "display": "$14.32",
-      "change": -1.8
+      "price": 13.62,
+      "display": "$13.62",
+      "change": -1.4
     },
     "GIB": {
-      "price": 83.91,
-      "display": "$83.91",
-      "change": -0.6
+      "price": 81.93,
+      "display": "$81.93",
+      "change": -2.2
     }
   },
   "indices": {
     "SENSEX": {
-      "value": 83528.36,
-      "change": -1.27
+      "value": 84459.91,
+      "change": -0.17
     },
     "NIFTY_IT": {
-      "value": 32949.8,
-      "change": -2.91
+      "value": 33867.05,
+      "change": -0.21
     },
     "SP500": {
-      "value": NaN,
-      "change": NaN
+      "value": 6981.51,
+      "change": 1.28
     },
     "USD_INR": {
-      "value": 92.08,
-      "change": -0.11
+      "value": 92.09,
+      "change": -0.1
     },
     "EUR_INR": {
-      "value": 98.76,
-      "change": -0.2
+      "value": 98.22,
+      "change": -0.74
     }
   },
   "historical": {
@@ -170,8 +170,7 @@
         2670.0,
         2647.0,
         2614.0,
-        2630.0,
-        2562.0
+        2630.0
       ],
       "dl": [
         "Nov 26",
@@ -187,8 +186,7 @@
         "Dec 10",
         "Dec 11",
         "Dec 14",
-        "Dec 15",
-        "Dec 16"
+        "Dec 15"
       ],
       "mp": [
         3448.0,
@@ -310,8 +308,7 @@
         1228.0,
         1204.0,
         1189.0,
-        1164.0,
-        1128.0
+        1164.0
       ],
       "dl": [
         "Nov 26",
@@ -327,8 +324,7 @@
         "Dec 10",
         "Dec 11",
         "Dec 14",
-        "Dec 15",
-        "Dec 16"
+        "Dec 15"
       ],
       "mp": [
         1390.0,
@@ -448,7 +444,9 @@
         64.0,
         63.0,
         61.0,
-        61.0
+        61.0,
+        59.0,
+        58.0
       ],
       "dl": [
         "Nov 27",
@@ -462,7 +460,9 @@
         "Dec 9",
         "Dec 10",
         "Dec 11",
-        "Dec 14"
+        "Dec 14",
+        "Dec 15",
+        "Dec 16"
       ],
       "mp": [
         71.0,
@@ -584,8 +584,7 @@
         1556.0,
         1536.0,
         1521.0,
-        1529.0,
-        1462.0
+        1529.0
       ],
       "dl": [
         "Nov 26",
@@ -601,8 +600,7 @@
         "Dec 10",
         "Dec 11",
         "Dec 14",
-        "Dec 15",
-        "Dec 16"
+        "Dec 15"
       ],
       "mp": [
         1303.0,
@@ -724,8 +722,7 @@
         200.0,
         198.0,
         196.0,
-        194.0,
-        189.0
+        194.0
       ],
       "dl": [
         "Nov 26",
@@ -741,8 +738,7 @@
         "Dec 10",
         "Dec 11",
         "Dec 14",
-        "Dec 15",
-        "Dec 16"
+        "Dec 15"
       ],
       "mp": [
         218.0,
@@ -864,8 +860,7 @@
         948.0,
         956.0,
         949.0,
-        958.0,
-        945.0
+        958.0
       ],
       "dl": [
         "Nov 26",
@@ -881,8 +876,7 @@
         "Dec 10",
         "Dec 11",
         "Dec 14",
-        "Dec 15",
-        "Dec 16"
+        "Dec 15"
       ],
       "mp": [
         582.0,
@@ -1004,8 +998,7 @@
         4480.0,
         4435.0,
         4439.0,
-        4477.0,
-        4325.0
+        4477.0
       ],
       "dl": [
         "Nov 26",
@@ -1021,8 +1014,7 @@
         "Dec 10",
         "Dec 11",
         "Dec 14",
-        "Dec 15",
-        "Dec 16"
+        "Dec 15"
       ],
       "mp": [
         6022.0,
@@ -1144,8 +1136,7 @@
         2459.0,
         2401.0,
         2420.0,
-        2525.0,
-        2462.0
+        2525.0
       ],
       "dl": [
         "Nov 26",
@@ -1161,8 +1152,7 @@
         "Dec 10",
         "Dec 11",
         "Dec 14",
-        "Dec 15",
-        "Dec 16"
+        "Dec 15"
       ],
       "mp": [
         2561.0,
@@ -1284,8 +1274,7 @@
         6292.0,
         6361.0,
         6375.0,
-        6406.0,
-        6292.0
+        6406.0
       ],
       "dl": [
         "Nov 26",
@@ -1301,8 +1290,7 @@
         "Dec 10",
         "Dec 11",
         "Dec 14",
-        "Dec 15",
-        "Dec 16"
+        "Dec 15"
       ],
       "mp": [
         3625.0,
@@ -1424,8 +1412,7 @@
         2235.0,
         2269.0,
         2286.0,
-        2286.0,
-        2258.0
+        2286.0
       ],
       "dl": [
         "Nov 26",
@@ -1441,8 +1428,7 @@
         "Dec 10",
         "Dec 11",
         "Dec 14",
-        "Dec 15",
-        "Dec 16"
+        "Dec 15"
       ],
       "mp": [
         1222.0,
@@ -1562,7 +1548,9 @@
         244.0,
         240.0,
         239.0,
-        234.0
+        234.0,
+        228.0,
+        217.0
       ],
       "dl": [
         "Nov 27",
@@ -1576,7 +1564,9 @@
         "Dec 9",
         "Dec 10",
         "Dec 11",
-        "Dec 14"
+        "Dec 14",
+        "Dec 15",
+        "Dec 16"
       ],
       "mp": [
         331.0,
@@ -1839,7 +1829,7 @@
         23.0,
         23.0,
         23.0,
-        23.0
+        22.0
       ],
       "dl": [
         "Nov 26",
@@ -1976,6 +1966,8 @@
         15.0,
         15.0,
         15.0,
+        14.0,
+        14.0,
         14.0
       ],
       "dl": [
@@ -1990,7 +1982,9 @@
         "Dec 9",
         "Dec 10",
         "Dec 11",
-        "Dec 14"
+        "Dec 14",
+        "Dec 15",
+        "Dec 16"
       ],
       "mp": [
         23.0,
@@ -2110,7 +2104,9 @@
         87.0,
         85.0,
         84.0,
-        84.0
+        84.0,
+        84.0,
+        82.0
       ],
       "dl": [
         "Nov 27",
@@ -2124,7 +2120,9 @@
         "Dec 9",
         "Dec 10",
         "Dec 11",
-        "Dec 14"
+        "Dec 14",
+        "Dec 15",
+        "Dec 16"
       ],
       "mp": [
         106.0,
@@ -2180,49 +2178,58 @@
   },
   "news": [
     {
-      "time": "2026-12-15 10:04",
-      "tk": "TCS",
-      "src": "The Times of India",
-      "cat": "DEAL",
-      "hl": "TCS named Asia\u2019s most valuable IT services brand",
-      "detail": "TCS retained Asia\u2019s IT services brand title for a second year, valued at US$21.2 billion. It expanded AI capabilities through partnerships with OpenAI, Mistral, Anthropic and Google, alongside infrastructure solutions. The company opened an Nvidia-powered lab\u2026",
-      "url": "https://timesofindia.indiatimes.com/technology/tech-news/tcs-named-asias-most-valuable-it-services-brand/articleshow/136754037.cms"
-    },
-    {
-      "time": "2026-12-15 08:02",
+      "time": "2026-12-15 18:15",
       "tk": "TECHM",
-      "src": "Business Standard",
-      "cat": "MACRO",
-      "hl": "Nifty 50 stocks: Tech Mahindra, Eicher, Apollo Hospitals hit record highs",
-      "detail": "Nifty 50 Stocks: In the past month, the stock price of Tech Mahindra outperformed the market by soaring 10% against a 3% rise in the Nifty 50.",
-      "url": "https://www.business-standard.com/markets/news/nifty-50-stocks-tech-mahindra-eicher-apollo-hospitals-hit-record-highs-on-tuesday-126121500551_1.html"
+      "src": "The Times of India",
+      "cat": "RESULTS",
+      "hl": "Tech Mahindra cuts variable pay measure from 85% to 50% in Q3",
+      "detail": "Tech Mahindra cut its Q3 FY27 organisation performance multiplier to 50% from 85%, lowering quarterly variable pay payouts for employees, per an internal email.",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/tech-mahindra-cuts-variable-pay-measure-from-85-to-50-in-q3/articleshow/136769030.cms"
     },
     {
-      "time": "2026-12-15 08:17",
+      "time": "2026-12-15 18:15",
+      "tk": "INFY",
+      "src": "The Times of India",
+      "cat": "MACRO",
+      "hl": "Infosys tightens hybrid work norms, raises daily office hours to six",
+      "detail": "Infosys tightens hybrid work policy from Jan 1, raising minimum office hours to 6 per day, requiring 10 office days monthly at designated base centres.",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/infosys-tightens-hybrid-work-norms-raises-daily-office-hours-to-six/articleshow/136769013.cms"
+    },
+    {
+      "time": "2026-12-15 18:14",
       "tk": "Sector",
+      "src": "The Times of India",
+      "cat": "PEOPLE",
+      "hl": "Fresher hiring shifts towards GCCs as IT cos\u2019 hiring stays flat",
+      "detail": "GCCs to hire 1.5\u20131.7 lakh freshers in 2026-27 as IT services hiring stays flat at 1.2\u20131.3 lakh; skill demands rise amid a tight job market.",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/fresher-hiring-shifts-towards-gccs-as-it-cos-hiring-stays-flat/articleshow/136768996.cms"
+    },
+    {
+      "time": "2026-12-15 17:48",
+      "tk": "CTSH",
       "src": "Livemint",
-      "cat": "MACRO",
-      "hl": "Virtusa taps Kotak to lead India IPO at potential $7 billion valuation",
-      "detail": "The Massachusetts-based IT services firm, which has about 47,000 employees worldwide, is preparing for a 2027 listing as it weighs the jurisdiction for its holding company.",
-      "url": "https://www.livemint.com/companies/news/virtusa-picks-kotak-to-lead-india-ipo-7-billion-valuation-11797316876932.html"
+      "cat": "DEAL",
+      "hl": "Cognizant's large Rabobank deal comes with a twist",
+      "detail": "Cognizant\u2019s estimated $750 million deal with Dutch lender Rabobank goes beyond traditional IT outsourcing. By acquiring a software platform and bringing its client on board as an investor, the firm is building a new business that could serve other mortgage pl\u2026",
+      "url": "https://www.livemint.com/companies/cognizant-rabobank-deal-mortgage-dutch-it-services-11797345860784.html"
     },
     {
-      "time": "2026-12-15 03:56",
+      "time": "2026-12-15 18:30",
       "tk": "ACN",
-      "src": "Trak.in",
+      "src": "ZDNet",
       "cat": "MACRO",
-      "hl": "IITs Seek Malpractice Proof From Accenture After Revoked Campus Offers",
-      "detail": "Individual IITs want Accenture to prove malpractice claims after revoked job selections, while affected students rejoin placements fearing a wider recruiter fallout.\nThe post IITs Seek Malpractice Proof From Accenture After Revoked Campus Offers appeared firs\u2026",
-      "url": "https://trak.in/stories/iits-seek-malpractice-proof-from-accenture-revoked-offers/"
+      "hl": "Report: 95% of businesses use AI, but only 10% have the security to back it up",
+      "detail": "AI-enabled cyberattacks are on the rise, and companies aren\u2019t keeping up, says a new report from Accenture.",
+      "url": "https://www.zdnet.com/tech/business-ai-adoption-ahead-of-cyber-security-readiness/"
     },
     {
-      "time": "2026-12-14 21:28",
-      "tk": "Sector",
-      "src": "Digital Journal",
-      "cat": "MACRO",
-      "hl": "The hybrid cloud revolution: Why 2027 could usher in a golden age for managed service providers",
-      "detail": "As businesses reassess the costs, risks and limitations of public cloud computing, hybrid infrastructure is emerging as an increasingly attractive alternative. Industry experts predict that this shift could transform the managed services market, creating new \u2026",
-      "url": "https://www.digitaljournal.com/article/the-hybrid-cloud-revolution-why-2027-could-usher-in-a-golden-age-for-managed-service-providers/"
+      "time": "2026-12-15 16:56",
+      "tk": "ACN",
+      "src": "Biztoc.com",
+      "cat": "DEAL",
+      "hl": "Accenture Acquires Indigo Consulting to Expand Identity Cybersecurity Capabilities in Canada",
+      "detail": "Acquisition adds specialized talent and customer identity capabilities",
+      "url": "https://biztoc.com/x/99dfa5bf94cbd3d6"
     },
     {
       "time": "2026-12-15 03:56",
@@ -2252,6 +2259,24 @@
       "url": "https://biztoc.com/x/5027a8ce0109cdff"
     },
     {
+      "time": "2026-12-15 10:04",
+      "tk": "TCS",
+      "src": "The Times of India",
+      "cat": "DEAL",
+      "hl": "TCS named Asia\u2019s most valuable IT services brand",
+      "detail": "TCS retained Asia\u2019s IT services brand title for a second year, valued at US$21.2 billion. It expanded AI capabilities through partnerships with OpenAI, Mistral, Anthropic and Google, alongside infrastructure solutions. The company opened an Nvidia-powered lab\u2026",
+      "url": "https://timesofindia.indiatimes.com/technology/tech-news/tcs-named-asias-most-valuable-it-services-brand/articleshow/136754037.cms"
+    },
+    {
+      "time": "2026-12-15 08:17",
+      "tk": "Sector",
+      "src": "Livemint",
+      "cat": "MACRO",
+      "hl": "Virtusa taps Kotak to lead India IPO at potential $7 billion valuation",
+      "detail": "The Massachusetts-based IT services firm, which has about 47,000 employees worldwide, is preparing for a 2027 listing as it weighs the jurisdiction for its holding company.",
+      "url": "https://www.livemint.com/companies/news/virtusa-picks-kotak-to-lead-india-ipo-7-billion-valuation-11797316876932.html"
+    },
+    {
       "time": "2026-12-15 06:21",
       "tk": "WIPRO",
       "src": "Customer Think",
@@ -2270,22 +2295,13 @@
       "url": "https://m.economictimes.com/markets/stocks/news/hdfc-bank-tcs-among-10-most-attractive-stocks-to-bet-on-motilal-oswal-study-shows-see-full-list/add-to-cart/slideshow/136748749.cms"
     },
     {
-      "time": "2026-12-15 03:55",
-      "tk": "TCS",
-      "src": "Economictimes.com",
-      "cat": "MACRO",
-      "hl": "Rs 9.2 lakh crore wealth destroyed in 5 years: The dark side of India's stock market boom",
-      "detail": "Despite India's stock market boom, listed companies collectively lost Rs 9.2 lakh crore in market value between March 2021 and March 2026. TCS led the decline, followed by Adani Green Energy and Adani Total Gas. Consumer, retail and IT firms drove much of the\u2026",
-      "url": "https://m.economictimes.com/markets/stocks/news/rs-9-2-lakh-crore-wealth-destroyed-in-5-years-the-dark-side-of-indias-stock-market-boom/articleshow/136745773.cms"
-    },
-    {
-      "time": "2026-12-14 17:54",
+      "time": "2026-12-15 11:23",
       "tk": "ACN",
-      "src": "The Times of India",
-      "cat": "MACRO",
-      "hl": "Cheating in campus placement tests goes beyond Accenture, some recruiters return to pen and paper",
-      "detail": "Cheating in IIT/NIT online placement tests is rising, with Accenture and others flagging malpractice; some recruiters now return to pen-and-paper exams.",
-      "url": "https://timesofindia.indiatimes.com/city/mumbai/cheating-in-campus-placement-tests-goes-beyond-accenture-some-recruiters-return-to-pen-and-paper/articleshow/136737535.cms"
+      "src": "Google News",
+      "cat": "AI",
+      "hl": "IITs seek proof of malpractice from Accenture over revoked offers - Rediff.com",
+      "detail": "<ol><li>IITs seek proof of malpractice from Accenture over revoked offers\u00a0\u00a0Rediff.com\r\n</li><li>Students turn to AI to game campus placement tests and interviews; suspected cheating and malpractice prompts companies including Accenture to withdraw offers and \u2026",
+      "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMi4AFBVV95cUxQRVEtNGxlN0FEa1oyVHR4MXZia0RGUE1vLW9VY2E5S1BqVFZNM3dfQjlfNWJFUmhOTk92djc1VHN2UlhTZ21UQ3BnREVJcFQyWHVoN2tLX1lMWjdIT0x3eTNkVjFRdzBTa0trOFVRQjRVS09HQmM2MW1icDdMWmVxNHFLcGpBUTVtYlIzd3JCbVJGcVE0NWFQQWdOZU9oMkY3TGxxVEFZTU5jUktpV05ob2dDaDJaQWxDYjRkbU1KV3BnX1NYTlJ4QXVXQkR5LXYxd3hjRWdBVmdyZTlpMWtRMA?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AXlot9xh6gwv4cLBKL6CItsIdlQf_brl70b8QOnOzc8S7L-uqrT0-5rZ115Gzb2xu46-jXh-B42uM0Sim036L2b74hJ8c0lf_lcR"
     }
   ],
   "quarterly": {
@@ -2560,6 +2576,16 @@
     "WIPRO": {
       "quarters": [
         {
+          "date": "2026-03-31",
+          "label": "Q4 FY26",
+          "rev": 242.36,
+          "rev_usd": 2.58,
+          "ebit_margin": 17.1,
+          "op_profit": 41366.0,
+          "fcf": 26.91,
+          "fcf_usd": 0.29
+        },
+        {
           "date": "2026-06-30",
           "label": "Q1 FY27",
           "rev": 244.79,
@@ -2581,18 +2607,18 @@
         }
       ],
       "annual": {
-        "rev": 492.3,
+        "rev": 734.7,
         "rev_usd": 10.4,
         "growth": null,
-        "ebit_margin": 15.9,
-        "op_profit": 78417,
-        "op_profit_usd": 1657,
-        "fcf": 78.29,
-        "fcf_usd": 0.82
+        "ebit_margin": 16.3,
+        "op_profit": 119783,
+        "op_profit_usd": 1696,
+        "fcf": 105.2,
+        "fcf_usd": 1.11
       },
       "fy_end_month": 3,
       "currency": "INR",
-      "usd_rate": 0.021124
+      "usd_rate": 0.014156
     },
     "TECHM": {
       "quarters": [
@@ -3133,9 +3159,9 @@
   },
   "forex_rates": {
     "USD": 1.0,
-    "EUR": 1.072501,
-    "JPY": 0.00617,
-    "CAD": 0.691683,
-    "INR": 0.01086
+    "EUR": 1.06678,
+    "JPY": 0.006164,
+    "CAD": 0.690775,
+    "INR": 0.010859
   }
 }
