@@ -1,16 +1,16 @@
 {
-  "updated": "2026-12-16T04:58:49.292861+00:00",
-  "updated_display": "16 Dec 2026, 04:58 UTC",
+  "updated": "2026-12-16T07:44:29.796488+00:00",
+  "updated_display": "16 Dec 2026, 07:44 UTC",
   "prices": {
     "TCS": {
-      "price": 2604.6,
-      "display": "\u20b92,605",
-      "change": -1.0
+      "price": 2577.5,
+      "display": "\u20b92,578",
+      "change": -2.0
     },
     "INFY": {
-      "price": 1132.0,
-      "display": "\u20b91,132",
-      "change": -2.8
+      "price": 1122.3,
+      "display": "\u20b91,122",
+      "change": -3.6
     },
     "CTSH": {
       "price": 60.6,
@@ -18,39 +18,39 @@
       "change": -1.3
     },
     "HCLT": {
-      "price": 1485.1,
-      "display": "\u20b91,485",
-      "change": -2.9
+      "price": 1469.9,
+      "display": "\u20b91,470",
+      "change": -3.9
     },
     "WIPRO": {
-      "price": 192.13,
-      "display": "\u20b9192",
-      "change": -1.1
+      "price": 189.64,
+      "display": "\u20b9190",
+      "change": -2.3
     },
     "TECHM": {
-      "price": 948.85,
-      "display": "\u20b9949",
-      "change": -1.0
+      "price": 946.1,
+      "display": "\u20b9946",
+      "change": -1.3
     },
     "LTIM": {
-      "price": 4358.0,
-      "display": "\u20b94,358",
-      "change": -2.7
+      "price": 4320.4,
+      "display": "\u20b94,320",
+      "change": -3.5
     },
     "MPHL": {
-      "price": 2477.3,
-      "display": "\u20b92,477",
-      "change": 2.4
+      "price": 2462.0,
+      "display": "\u20b92,462",
+      "change": 1.7
     },
     "PSYS": {
-      "price": 6300.0,
-      "display": "\u20b96,300",
-      "change": -1.7
+      "price": 6273.0,
+      "display": "\u20b96,273",
+      "change": -2.1
     },
     "COFG": {
-      "price": 2259.5,
-      "display": "\u20b92,260",
-      "change": -1.2
+      "price": 2244.0,
+      "display": "\u20b92,244",
+      "change": -1.9
     },
     "ACN": {
       "price": 233.94,
@@ -80,24 +80,24 @@
   },
   "indices": {
     "SENSEX": {
-      "value": 83862.67,
-      "change": -0.87
+      "value": 83678.51,
+      "change": -1.09
     },
     "NIFTY_IT": {
-      "value": 33216.45,
-      "change": -2.12
+      "value": 32949.1,
+      "change": -2.91
     },
     "SP500": {
-      "value": 6893.46,
-      "change": -1.3
+      "value": NaN,
+      "change": NaN
     },
     "USD_INR": {
-      "value": 92.03,
-      "change": -0.16
+      "value": 91.97,
+      "change": -0.23
     },
     "EUR_INR": {
-      "value": 98.88,
-      "change": -0.08
+      "value": 98.78,
+      "change": -0.18
     }
   },
   "historical": {
@@ -171,7 +171,7 @@
         2647.0,
         2614.0,
         2630.0,
-        2604.0
+        2578.0
       ],
       "dl": [
         "Nov 26",
@@ -311,7 +311,7 @@
         1204.0,
         1189.0,
         1164.0,
-        1132.0
+        1122.0
       ],
       "dl": [
         "Nov 26",
@@ -585,7 +585,7 @@
         1536.0,
         1521.0,
         1529.0,
-        1485.0
+        1470.0
       ],
       "dl": [
         "Nov 26",
@@ -725,7 +725,7 @@
         198.0,
         196.0,
         194.0,
-        192.0
+        190.0
       ],
       "dl": [
         "Nov 26",
@@ -865,7 +865,7 @@
         956.0,
         949.0,
         958.0,
-        948.0
+        946.0
       ],
       "dl": [
         "Nov 26",
@@ -1005,7 +1005,7 @@
         4435.0,
         4439.0,
         4477.0,
-        4357.0
+        4320.0
       ],
       "dl": [
         "Nov 26",
@@ -1144,7 +1144,7 @@
         2459.0,
         2401.0,
         2420.0,
-        2477.0
+        2462.0
       ],
       "dl": [
         "Nov 26",
@@ -1283,7 +1283,7 @@
         6361.0,
         6375.0,
         6406.0,
-        6298.0
+        6272.0
       ],
       "dl": [
         "Nov 26",
@@ -1423,7 +1423,7 @@
         2269.0,
         2286.0,
         2286.0,
-        2259.0
+        2244.0
       ],
       "dl": [
         "Nov 26",
@@ -2170,22 +2170,31 @@
   },
   "news": [
     {
-      "time": "2026-12-15 03:56",
-      "tk": "TCS",
-      "src": "Business Standard",
-      "cat": "ANALYST",
-      "hl": "MFs offload \u20b97,543 cr of HDFC, buy Mahanadi Coalfields, Reliance Industries",
-      "detail": "Domestic funds also sold ICICI Bank, Bharti Airtel and SBI, while Reliance Industries and TCS were among their biggest purchases amid a sharp market rally",
-      "url": "https://www.business-standard.com/markets/mutual-fund/mutual-funds-sell-hdfc-bank-buy-mahanadi-coalfields-reliance-industries-november-126121500199_1.html"
+      "time": "2026-12-15 06:41",
+      "tk": "TECHM",
+      "src": "BusinessLine",
+      "cat": "MACRO",
+      "hl": "Tech Mahindra hits 52-week high as stock extends rally",
+      "detail": "Tech Mahindra shares rise 2.4% to a 52-week high of \u20b9978.90, outperforming the Nifty 50, as the company announces ESOP transfers and a Thailand subsidiary.",
+      "url": "https://www.thehindubusinessline.com/markets/stock-markets/tech-mahindra-hits-52-week-high-as-stock-extends-rally/article71816878.ece"
     },
     {
-      "time": "2026-12-15 03:55",
+      "time": "2026-12-15 06:21",
+      "tk": "WIPRO",
+      "src": "Customer Think",
+      "cat": "MACRO",
+      "hl": "Wipro Expands Designit as a Global Marketing and Experience Business",
+      "detail": "Unifies Wipro\u2019s marketing and digital experience capabilities under one globally recognized brand, creating a comprehensive, full-stack offering for CMOs, brand and product leaders",
+      "url": "https://customerthink.com/wipro-expands-designit-as-a-global-marketing-and-experience-business/"
+    },
+    {
+      "time": "2026-12-15 06:19",
       "tk": "TCS",
       "src": "Economictimes.com",
-      "cat": "MACRO",
-      "hl": "Rs 9.2 lakh crore wealth destroyed in 5 years: The dark side of India's stock market boom",
-      "detail": "Despite India's stock market boom, listed companies collectively lost Rs 9.2 lakh crore in market value between March 2021 and March 2026. TCS led the decline, followed by Adani Green Energy and Adani Total Gas. Consumer, retail and IT firms drove much of the\u2026",
-      "url": "https://m.economictimes.com/markets/stocks/news/rs-9-2-lakh-crore-wealth-destroyed-in-5-years-the-dark-side-of-indias-stock-market-boom/articleshow/136745773.cms"
+      "cat": "RESULTS",
+      "hl": "HDFC Bank, TCS, among 10 most attractive stocks to bet on, Motilal Oswal study shows. See full list",
+      "detail": "Motilal Oswal\u2019s ten-stock screen found October 2026 price-to-earnings ratios below each company\u2019s ten-year average. India\u2019s top 100 wealth creators added Rs 122 lakh crore from 2021 to 2026, with growth slowing; wealth compounded at 23% annually, against the \u2026",
+      "url": "https://m.economictimes.com/markets/stocks/news/hdfc-bank-tcs-among-10-most-attractive-stocks-to-bet-on-motilal-oswal-study-shows-see-full-list/add-to-cart/slideshow/136748749.cms"
     },
     {
       "time": "2026-12-15 03:56",
@@ -2206,13 +2215,13 @@
       "url": "https://www.digitaljournal.com/article/the-hybrid-cloud-revolution-why-2027-could-usher-in-a-golden-age-for-managed-service-providers/"
     },
     {
-      "time": "2026-12-14 20:09",
-      "tk": "CTSH",
-      "src": "Biztoc.com",
+      "time": "2026-12-15 03:56",
+      "tk": "TCS",
+      "src": "Business Standard",
       "cat": "ANALYST",
-      "hl": "How Cognizant Is Practically Harnessing AI To Drive Business Value",
-      "detail": "Sushant Warikoo, Chief Business Officer AI at Cognizant, reveals how he is not just integrating AI into a $20 billion company, but ...",
-      "url": "https://biztoc.com/x/d11505ace1af103c"
+      "hl": "MFs offload \u20b97,543 cr of HDFC, buy Mahanadi Coalfields, Reliance Industries",
+      "detail": "Domestic funds also sold ICICI Bank, Bharti Airtel and SBI, while Reliance Industries and TCS were among their biggest purchases amid a sharp market rally",
+      "url": "https://www.business-standard.com/markets/mutual-fund/mutual-funds-sell-hdfc-bank-buy-mahanadi-coalfields-reliance-industries-november-126121500199_1.html"
     },
     {
       "time": "2026-12-14 03:35",
@@ -2249,6 +2258,15 @@
       "hl": "Post-quantum cryptography could emerge as new growth lever for Indian IT firms: Jefferies",
       "detail": "Wipro, HCLTech have higher exposure to cybersecurity services among Indian peers; rising security spends however  may offer limited revenue upside",
       "url": "https://www.thehindubusinessline.com/info-tech/post-quantum-cryptography-could-emerge-as-new-growth-lever-for-indian-it-firms-jefferies/article71812938.ece"
+    },
+    {
+      "time": "2026-12-15 03:55",
+      "tk": "TCS",
+      "src": "Economictimes.com",
+      "cat": "MACRO",
+      "hl": "Rs 9.2 lakh crore wealth destroyed in 5 years: The dark side of India's stock market boom",
+      "detail": "Despite India's stock market boom, listed companies collectively lost Rs 9.2 lakh crore in market value between March 2021 and March 2026. TCS led the decline, followed by Adani Green Energy and Adani Total Gas. Consumer, retail and IT firms drove much of the\u2026",
+      "url": "https://m.economictimes.com/markets/stocks/news/rs-9-2-lakh-crore-wealth-destroyed-in-5-years-the-dark-side-of-indias-stock-market-boom/articleshow/136745773.cms"
     },
     {
       "time": "2026-12-14 17:54",
@@ -3115,9 +3133,9 @@
   },
   "forex_rates": {
     "USD": 1.0,
-    "EUR": 1.074576,
-    "JPY": 0.006173,
-    "CAD": 0.692425,
-    "INR": 0.010866
+    "EUR": 1.074345,
+    "JPY": 0.006172,
+    "CAD": 0.692161,
+    "INR": 0.010873
   }
 }
