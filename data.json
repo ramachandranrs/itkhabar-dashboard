@@ -1,103 +1,103 @@
 {
-  "updated": "2026-12-17T03:25:17.666283+00:00",
-  "updated_display": "17 Dec 2026, 03:25 UTC",
+  "updated": "2026-12-17T17:09:13.955191+00:00",
+  "updated_display": "17 Dec 2026, 17:09 UTC",
   "prices": {
     "TCS": {
-      "price": 2562.1,
-      "display": "\u20b92,562",
+      "price": 2495.0,
+      "display": "\u20b92,495",
       "change": -2.6
     },
     "INFY": {
-      "price": 1127.8,
-      "display": "\u20b91,128",
-      "change": -3.1
+      "price": 1095.2,
+      "display": "\u20b91,095",
+      "change": -2.9
     },
     "CTSH": {
-      "price": 57.7,
-      "display": "$57.70",
-      "change": -2.6
+      "price": 57.83,
+      "display": "$57.83",
+      "change": 0.2
     },
     "HCLT": {
-      "price": 1462.0,
-      "display": "\u20b91,462",
-      "change": -4.4
+      "price": 1433.5,
+      "display": "\u20b91,434",
+      "change": -1.9
     },
     "WIPRO": {
-      "price": 188.67,
-      "display": "\u20b9189",
-      "change": -2.8
+      "price": 187.7,
+      "display": "\u20b9188",
+      "change": -0.5
     },
     "TECHM": {
-      "price": 945.0,
-      "display": "\u20b9945",
+      "price": 931.5,
+      "display": "\u20b9932",
       "change": -1.4
     },
     "LTIM": {
-      "price": 4324.8,
-      "display": "\u20b94,325",
-      "change": -3.4
+      "price": 4195.0,
+      "display": "\u20b94,195",
+      "change": -3.0
     },
     "MPHL": {
-      "price": 2524.8,
-      "display": "\u20b92,525",
-      "change": 4.3
+      "price": 2415.0,
+      "display": "\u20b92,415",
+      "change": -1.9
     },
     "PSYS": {
-      "price": 6406.5,
-      "display": "\u20b96,406",
-      "change": 0.5
+      "price": 6195.0,
+      "display": "\u20b96,195",
+      "change": -1.5
     },
     "COFG": {
       "price": 2258.0,
       "display": "\u20b92,258",
-      "change": -1.2
+      "change": 0.0
     },
     "ACN": {
-      "price": 220.9,
-      "display": "$221",
-      "change": -3.0
+      "price": 215.42,
+      "display": "$215",
+      "change": -2.5
     },
     "CAP": {
-      "price": 123.8,
-      "display": "\u20ac124",
-      "change": -1.4
+      "price": 123.2,
+      "display": "\u20ac123",
+      "change": 2.6
     },
     "ATOS": {
-      "price": 22.94,
-      "display": "\u20ac22.94",
-      "change": -0.3
+      "price": 23.28,
+      "display": "\u20ac23.28",
+      "change": 6.1
     },
     "DXC": {
-      "price": 13.54,
-      "display": "$13.54",
-      "change": -2.0
+      "price": 13.98,
+      "display": "$13.98",
+      "change": 3.3
     },
     "GIB": {
-      "price": 82.14,
-      "display": "$82.14",
-      "change": -1.9
+      "price": 82.63,
+      "display": "$82.63",
+      "change": 0.6
     }
   },
   "indices": {
     "SENSEX": {
-      "value": 83537.32,
-      "change": -1.09
+      "value": 83527.41,
+      "change": -0.01
     },
     "NIFTY_IT": {
-      "value": 32949.8,
-      "change": -2.71
+      "value": 32258.3,
+      "change": -2.1
     },
     "SP500": {
-      "value": 6974.08,
-      "change": 1.17
+      "value": 7172.5,
+      "change": 2.85
     },
     "USD_INR": {
-      "value": 92.08,
-      "change": 0.08
+      "value": 92.28,
+      "change": 0.3
     },
     "EUR_INR": {
-      "value": 98.32,
-      "change": -0.61
+      "value": 98.85,
+      "change": -0.07
     }
   },
   "historical": {
@@ -168,7 +168,8 @@
         2647.0,
         2614.0,
         2630.0,
-        2562.0
+        2562.0,
+        2495.0
       ],
       "dl": [
         "Nov 27",
@@ -184,7 +185,8 @@
         "Dec 11",
         "Dec 14",
         "Dec 15",
-        "Dec 16"
+        "Dec 16",
+        "Dec 17"
       ],
       "mp": [
         3448.0,
@@ -302,7 +304,8 @@
         1204.0,
         1189.0,
         1164.0,
-        1128.0
+        1128.0,
+        1095.0
       ],
       "dl": [
         "Nov 27",
@@ -318,7 +321,8 @@
         "Dec 11",
         "Dec 14",
         "Dec 15",
-        "Dec 16"
+        "Dec 16",
+        "Dec 17"
       ],
       "mp": [
         1390.0,
@@ -436,6 +440,7 @@
         61.0,
         61.0,
         59.0,
+        58.0,
         58.0
       ],
       "dl": [
@@ -452,7 +457,8 @@
         "Dec 11",
         "Dec 14",
         "Dec 15",
-        "Dec 16"
+        "Dec 16",
+        "Dec 17"
       ],
       "mp": [
         71.0,
@@ -570,7 +576,8 @@
         1536.0,
         1521.0,
         1529.0,
-        1462.0
+        1462.0,
+        1434.0
       ],
       "dl": [
         "Nov 27",
@@ -586,7 +593,8 @@
         "Dec 11",
         "Dec 14",
         "Dec 15",
-        "Dec 16"
+        "Dec 16",
+        "Dec 17"
       ],
       "mp": [
         1303.0,
@@ -704,7 +712,8 @@
         198.0,
         196.0,
         194.0,
-        189.0
+        189.0,
+        188.0
       ],
       "dl": [
         "Nov 27",
@@ -720,7 +729,8 @@
         "Dec 11",
         "Dec 14",
         "Dec 15",
-        "Dec 16"
+        "Dec 16",
+        "Dec 17"
       ],
       "mp": [
         218.0,
@@ -838,7 +848,8 @@
         956.0,
         949.0,
         958.0,
-        945.0
+        945.0,
+        932.0
       ],
       "dl": [
         "Nov 27",
@@ -854,7 +865,8 @@
         "Dec 11",
         "Dec 14",
         "Dec 15",
-        "Dec 16"
+        "Dec 16",
+        "Dec 17"
       ],
       "mp": [
         582.0,
@@ -972,7 +984,8 @@
         4435.0,
         4439.0,
         4477.0,
-        4325.0
+        4325.0,
+        4195.0
       ],
       "dl": [
         "Nov 27",
@@ -988,7 +1001,8 @@
         "Dec 11",
         "Dec 14",
         "Dec 15",
-        "Dec 16"
+        "Dec 16",
+        "Dec 17"
       ],
       "mp": [
         6022.0,
@@ -1105,7 +1119,9 @@
         2459.0,
         2401.0,
         2420.0,
-        2525.0
+        2525.0,
+        2462.0,
+        2415.0
       ],
       "dl": [
         "Nov 27",
@@ -1120,7 +1136,9 @@
         "Dec 10",
         "Dec 11",
         "Dec 14",
-        "Dec 15"
+        "Dec 15",
+        "Dec 16",
+        "Dec 17"
       ],
       "mp": [
         2561.0,
@@ -1237,7 +1255,9 @@
         6292.0,
         6361.0,
         6375.0,
-        6406.0
+        6406.0,
+        6292.0,
+        6195.0
       ],
       "dl": [
         "Nov 27",
@@ -1252,7 +1272,9 @@
         "Dec 10",
         "Dec 11",
         "Dec 14",
-        "Dec 15"
+        "Dec 15",
+        "Dec 16",
+        "Dec 17"
       ],
       "mp": [
         3625.0,
@@ -1370,6 +1392,7 @@
         2269.0,
         2286.0,
         2286.0,
+        2258.0,
         2258.0
       ],
       "dl": [
@@ -1386,7 +1409,8 @@
         "Dec 11",
         "Dec 14",
         "Dec 15",
-        "Dec 16"
+        "Dec 16",
+        "Dec 17"
       ],
       "mp": [
         1222.0,
@@ -1504,7 +1528,8 @@
         239.0,
         234.0,
         228.0,
-        221.0
+        221.0,
+        215.0
       ],
       "dl": [
         "Nov 27",
@@ -1520,7 +1545,8 @@
         "Dec 11",
         "Dec 14",
         "Dec 15",
-        "Dec 16"
+        "Dec 16",
+        "Dec 17"
       ],
       "mp": [
         331.0,
@@ -1637,7 +1663,9 @@
         126.0,
         125.0,
         126.0,
-        124.0
+        124.0,
+        120.0,
+        123.0
       ],
       "dl": [
         "Nov 27",
@@ -1652,7 +1680,9 @@
         "Dec 10",
         "Dec 11",
         "Dec 14",
-        "Dec 15"
+        "Dec 15",
+        "Dec 16",
+        "Dec 17"
       ],
       "mp": [
         176.0,
@@ -1769,6 +1799,8 @@
         22.0,
         23.0,
         23.0,
+        23.0,
+        22.0,
         23.0
       ],
       "dl": [
@@ -1784,7 +1816,9 @@
         "Dec 10",
         "Dec 11",
         "Dec 14",
-        "Dec 15"
+        "Dec 15",
+        "Dec 16",
+        "Dec 17"
       ],
       "mp": [
         524.0,
@@ -1902,6 +1936,7 @@
         15.0,
         14.0,
         14.0,
+        14.0,
         14.0
       ],
       "dl": [
@@ -1918,7 +1953,8 @@
         "Dec 11",
         "Dec 14",
         "Dec 15",
-        "Dec 16"
+        "Dec 16",
+        "Dec 17"
       ],
       "mp": [
         23.0,
@@ -2036,7 +2072,8 @@
         84.0,
         84.0,
         84.0,
-        82.0
+        82.0,
+        83.0
       ],
       "dl": [
         "Nov 27",
@@ -2052,7 +2089,8 @@
         "Dec 11",
         "Dec 14",
         "Dec 15",
-        "Dec 16"
+        "Dec 16",
+        "Dec 17"
       ],
       "mp": [
         106.0,
@@ -2106,49 +2144,76 @@
   },
   "news": [
     {
-      "time": "2026-12-16 02:17",
+      "time": "2026-12-16 16:35",
+      "tk": "Sector",
+      "src": "Business Standard",
+      "cat": "PEOPLE",
+      "hl": "India-EU FTA to boost electronic payments, GCCs and IT services exports",
+      "detail": "The India-EU trade pact provides for greater cooperation on digital payment systems and wider market access across 144 services subsectors, benefiting IT firms and GCCs.",
+      "url": "https://www.business-standard.com/external-affairs-defence-security/news/india-eu-fta-to-boost-electronic-payments-gccs-and-it-services-exports-126121601503_1.html"
+    },
+    {
+      "time": "2026-12-16 15:00",
       "tk": "TCS",
-      "src": "Biztoc.com",
-      "cat": "DEAL",
-      "hl": "Software vendor Tecsys agrees to $897-million private equity buyout as TSX software listings dwindle",
-      "detail": "Tecsys Inc. TCS-T has agreed to a takeover by U.S. private equity firm Haveli Investments LP, making the 43-year-old Montreal company the latest in a string of Canadian software companies to leave the public markets.",
-      "url": "https://biztoc.com/x/6fb100717323c047"
+      "src": "Business Standard",
+      "cat": "ANALYST",
+      "hl": "PQC shift could force enterprise tech budget reshuffle: TCS CTO Harrick Vin",
+      "detail": "The transition to post-quantum cryptography could turn cybersecurity from a routine operating expense into a transformation investment, competing with AI for funding",
+      "url": "https://www.business-standard.com/companies/news/pqc-shift-could-force-enterprise-tech-budget-reshuffle-tcs-cto-harrick-vin-126121601354_1.html"
     },
     {
-      "time": "2026-12-16 02:06",
+      "time": "2026-12-16 13:01",
       "tk": "INFY",
-      "src": "Moneycontrol",
-      "cat": "MACRO",
-      "hl": "Infosys tightens hybrid work rules, raises minimum office hours from 3.5 to 6, retains 10-day mandate",
-      "detail": "Employees will also have to complete their mandatory office attendance at their designated base locations, with leaves and holidays excluded from the monthly requirement.",
-      "url": "https://www.moneycontrol.com/news/business/information-technology/infosys-tightens-hybrid-work-rules-raises-minimum-office-hours-from-3-5-to-6-retains-10-day-mandate-14104852.html"
-    },
-    {
-      "time": "2026-12-15 18:30",
-      "tk": "ACN",
-      "src": "ZDNet",
-      "cat": "MACRO",
-      "hl": "Report: 95% of businesses use AI, but only 10% have the security to back it up",
-      "detail": "AI-enabled cyberattacks are on the rise, and companies aren\u2019t keeping up, says a new report from Accenture.",
-      "url": "https://www.zdnet.com/tech/business-ai-adoption-ahead-of-cyber-security-readiness/"
-    },
-    {
-      "time": "2026-12-15 17:48",
-      "tk": "CTSH",
       "src": "Livemint",
-      "cat": "DEAL",
-      "hl": "Cognizant's large Rabobank deal comes with a twist",
-      "detail": "Cognizant\u2019s estimated $750 million deal with Dutch lender Rabobank goes beyond traditional IT outsourcing. By acquiring a software platform and bringing its client on board as an investor, the firm is building a new business that could serve other mortgage pl\u2026",
-      "url": "https://www.livemint.com/companies/cognizant-rabobank-deal-mortgage-dutch-it-services-11797345860784.html"
+      "cat": "MACRO",
+      "hl": "Infosys tightens WFH rules: 6 hours required in office for a full workday from January 2027",
+      "detail": "Infosys will raise minimum daily office hours from 3.5 to six from 1 January 2027, retaining its 10-day monthly attendance mandate. The change increases minimum monthly office hours from 35 to 60, tightening the IT major's hybrid work policy.",
+      "url": "https://www.livemint.com/companies/news/infosys-tightens-wfh-rules-6-hours-required-in-office-for-a-full-workday-from-january-2027-11797422562686.html"
     },
     {
-      "time": "2026-12-15 16:56",
+      "time": "2026-12-16 12:36",
+      "tk": "INFY",
+      "src": "BusinessLine",
+      "cat": "MACRO",
+      "hl": "Infosys raises minimum office hours to six under hybrid work policy",
+      "detail": "Infosys is tightening its hybrid work policy by increasing the minimum time employees must spend in the office to six hours a day, up from the earlier requirement of 3.5 hours",
+      "url": "https://www.thehindubusinessline.com/info-tech/infosys-raises-minimum-office-hours-to-six-under-hybrid-work-policy/article71822301.ece"
+    },
+    {
+      "time": "2026-12-16 16:01",
       "tk": "ACN",
       "src": "Biztoc.com",
+      "cat": "RESULTS",
+      "hl": "Accenture Makes a $667 Million Cybersecurity Move in Japan \u2014 Now All Eyes Are on Earnings",
+      "detail": "Accenture cybersecurity deals in Japan and Canada expand its $10 billion-plus business ahead of Thursday's quarterly earnings report.",
+      "url": "https://biztoc.com/x/652451b1330d2575"
+    },
+    {
+      "time": "2026-12-16 14:20",
+      "tk": "CTSH",
+      "src": "Finovate.com",
       "cat": "DEAL",
-      "hl": "Accenture Acquires Indigo Consulting to Expand Identity Cybersecurity Capabilities in Canada",
-      "detail": "Acquisition adds specialized talent and customer identity capabilities",
-      "url": "https://biztoc.com/x/99dfa5bf94cbd3d6"
+      "hl": "Cognizant Acquires Ohpen, Launches AI-Powered Mortgage Utility with Rabobank",
+      "detail": "Technology services provider Cognizant has acquired core banking platform provider Ohpen to provide the foundation for its new business offering called Mortgage Utility. Financial terms of the deal, which closed on December 15, 2026, were not disclosed. The n\u2026",
+      "url": "https://finovate.com/cognizant-acquires-ohpen-launches-ai-powered-mortgage-utility-with-rabobank/"
+    },
+    {
+      "time": "2026-12-16 06:17",
+      "tk": "Sector",
+      "src": "Business Standard",
+      "cat": "DEAL",
+      "hl": "Nifty IT index plunges 2.5%; all stocks in red: What's weighing on sector?",
+      "detail": "Nifty IT emerged as one of the top sectoral losers on the National Stock Exchange (NSE), shedding 2.56 per cent to 33,000.7 in intraday deals.",
+      "url": "https://www.business-standard.com/markets/news/nifty-it-index-plunges-2-5-all-stocks-in-red-what-s-weighing-on-sector-126121600362_1.html"
+    },
+    {
+      "time": "2026-12-16 04:34",
+      "tk": "Sector",
+      "src": "Economictimes.com",
+      "cat": "DEAL",
+      "hl": "\u200bJefferies trims weight in Reliance, exits 5 stocks and adds 3 in latest model portfolio rejig. See full list of changes",
+      "detail": "International brokerage firm Jefferies has overhauled its India model portfolio for 2026, turning \u2018underweight\u2019 on the IT sector following a sharp rally amid AI worries, while further increasing weight on large banks. The international brokerage also raised c\u2026",
+      "url": "https://m.economictimes.com/markets/stocks/news/jefferies-trims-weight-in-reliance-exits-5-stocks-and-adds-3-in-latest-model-portfolio-rejig-see-full-list-of-changes/the-rejig/slideshow/136777897.cms"
     },
     {
       "time": "2026-12-16 00:30",
@@ -2169,40 +2234,31 @@
       "url": "https://www.business-standard.com/markets/mutual-fund/mutual-funds-sell-hdfc-bank-buy-mahanadi-coalfields-reliance-industries-november-126121500199_1.html"
     },
     {
-      "time": "2026-12-15 10:04",
-      "tk": "TCS",
-      "src": "The Times of India",
-      "cat": "DEAL",
-      "hl": "TCS named Asia\u2019s most valuable IT services brand",
-      "detail": "TCS retained Asia\u2019s IT services brand title for a second year, valued at US$21.2 billion. It expanded AI capabilities through partnerships with OpenAI, Mistral, Anthropic and Google, alongside infrastructure solutions. The company opened an Nvidia-powered lab\u2026",
-      "url": "https://timesofindia.indiatimes.com/technology/tech-news/tcs-named-asias-most-valuable-it-services-brand/articleshow/136754037.cms"
+      "time": "2026-12-16 12:06",
+      "tk": "HCLT",
+      "src": "Ibtimes.com.au",
+      "cat": "ANALYST",
+      "hl": "Sensex Stocks To Buy For 2027: SBI, HCLTech And ICICI Bank Lead Broker Picks As Morgan Stanley Sees 95,000",
+      "detail": "Several brokerages expect India's benchmark indices to rise in 2027, favouring banks, industrials and technology services while warning that geopolitical tensions and high oil prices remain risks.",
+      "url": "https://www.ibtimes.com.au/indian-stocks-brokers-favour-2027-1880625"
     },
     {
-      "time": "2026-12-15 08:17",
-      "tk": "Sector",
-      "src": "Livemint",
-      "cat": "MACRO",
-      "hl": "Virtusa taps Kotak to lead India IPO at potential $7 billion valuation",
-      "detail": "The Massachusetts-based IT services firm, which has about 47,000 employees worldwide, is preparing for a 2027 listing as it weighs the jurisdiction for its holding company.",
-      "url": "https://www.livemint.com/companies/news/virtusa-picks-kotak-to-lead-india-ipo-7-billion-valuation-11797316876932.html"
-    },
-    {
-      "time": "2026-12-15 18:15",
-      "tk": "TECHM",
-      "src": "The Times of India",
-      "cat": "RESULTS",
-      "hl": "Tech Mahindra cuts variable pay measure from 85% to 50% in Q3",
-      "detail": "Tech Mahindra cut its Q3 FY27 organisation performance multiplier to 50% from 85%, lowering quarterly variable pay payouts for employees, per an internal email.",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/tech-mahindra-cuts-variable-pay-measure-from-85-to-50-in-q3/articleshow/136769030.cms"
-    },
-    {
-      "time": "2026-12-15 11:23",
-      "tk": "ACN",
+      "time": "2026-12-16 04:30",
+      "tk": "INFY",
       "src": "Google News",
-      "cat": "AI",
-      "hl": "IITs seek proof of malpractice from Accenture over revoked offers - Rediff.com",
-      "detail": "<ol><li>IITs seek proof of malpractice from Accenture over revoked offers\u00a0\u00a0Rediff.com\r\n</li><li>Students turn to AI to game campus placement tests and interviews; suspected cheating and malpractice prompts companies including Accenture to withdraw offers and \u2026",
-      "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMi4AFBVV95cUxQRVEtNGxlN0FEa1oyVHR4MXZia0RGUE1vLW9VY2E5S1BqVFZNM3dfQjlfNWJFUmhOTk92djc1VHN2UlhTZ21UQ3BnREVJcFQyWHVoN2tLX1lMWjdIT0x3eTNkVjFRdzBTa0trOFVRQjRVS09HQmM2MW1icDdMWmVxNHFLcGpBUTVtYlIzd3JCbVJGcVE0NWFQQWdOZU9oMkY3TGxxVEFZTU5jUktpV05ob2dDaDJaQWxDYjRkbU1KV3BnX1NYTlJ4QXVXQkR5LXYxd3hjRWdBVmdyZTlpMWtRMA?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AXlot9xh6gwv4cLBKL6CItsIdlQf_brl70b8QOnOzc8S7L-uqrT0-5rZ115Gzb2xu46-jXh-B42uM0Sim036L2b74hJ8c0lf_lcR"
+      "cat": "MACRO",
+      "hl": "India's Infosys tightens return-to-office mandate, raises minimum hours, memo shows - Reuters",
+      "detail": "<ol><li>India's Infosys tightens return-to-office mandate, raises minimum hours, memo shows\u00a0\u00a0Reuters\r\n</li><li>Infosys tightens hybrid work rules, raises minimum office hours from 3.5 to 6, retains 10-day mandate\u00a0\u00a0Moneycontrol.com\r\n</li><li>Infosys tightens w\u2026",
+      "url": "https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMi1gFBVV95cUxOQ2R0bmdGaUYzNXdyVEprcllueFdFbW5ScnE2ZkpWNEJ4OTY0ZE9iNEVsd2JiN2Y5TUhOMWVVTkJfdkp3RnhEMHV1V3ZxNXE0WVlqSXkzZnFPVXZ4VnFneXJVbngyY3FQQzM3TkxyajU1cElqYWZIMURWNnhPR2p5aF9kVDNxVko2bEpQM015WHlqbFpsWVN5YU4tTUMtd3hGVnZ0dzd2STM2SW1uM29wTklTYTZBX2lMM1N1MllRZFVDU1BOVlZVVkVZZm5EY3l6ZDVPMzF3?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AXlot9y4hV5PT63qej_18MOFc_ga99pPkvNR_YcNXS8lPkJkRhTjKEPaNDaFd-IQgrMuCw-Boqr2WYaY9tIG-o8CRvFCkTGppoRF"
+    },
+    {
+      "time": "2026-12-16 11:52",
+      "tk": "ACN",
+      "src": "Biztoc.com",
+      "cat": "RESULTS",
+      "hl": "Accenture Gears Up For Q1 Print; Here Are The Recent Forecast Changes From Wall Street's Most Accurate\u2026",
+      "detail": "Accenture reports Q1 earnings Dec. 17, with EPS forecast at $3.94 and revenue at $19.37B.",
+      "url": "https://biztoc.com/x/eb14cc07f7638aa1"
     }
   ],
   "quarterly": {
@@ -3060,9 +3116,9 @@
   },
   "forex_rates": {
     "USD": 1.0,
-    "EUR": 1.06792,
-    "JPY": 0.006168,
-    "CAD": 0.691305,
-    "INR": 0.01086
+    "EUR": 1.072041,
+    "JPY": 0.006189,
+    "CAD": 0.692214,
+    "INR": 0.010836
   }
 }
