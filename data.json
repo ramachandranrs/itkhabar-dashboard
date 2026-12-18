@@ -1,103 +1,103 @@
 {
-  "updated": "2026-12-18T16:40:16.153941+00:00",
-  "updated_display": "18 Dec 2026, 16:40 UTC",
+  "updated": "2026-12-18T20:40:49.834966+00:00",
+  "updated_display": "18 Dec 2026, 20:40 UTC",
   "prices": {
     "TCS": {
-      "price": 2540.0,
-      "display": "\u20b92,540",
-      "change": 1.8
+      "price": 2495.0,
+      "display": "\u20b92,495",
+      "change": -2.6
     },
     "INFY": {
-      "price": 1098.9,
-      "display": "\u20b91,099",
-      "change": 0.3
+      "price": 1095.2,
+      "display": "\u20b91,095",
+      "change": -2.9
     },
     "CTSH": {
-      "price": 60.45,
-      "display": "$60.45",
-      "change": 4.0
+      "price": 60.19,
+      "display": "$60.19",
+      "change": 3.5
     },
     "HCLT": {
-      "price": 1446.1,
-      "display": "\u20b91,446",
-      "change": 0.9
+      "price": 1433.5,
+      "display": "\u20b91,434",
+      "change": -1.9
     },
     "WIPRO": {
-      "price": 186.8,
-      "display": "\u20b9187",
+      "price": 187.7,
+      "display": "\u20b9188",
       "change": -0.5
     },
     "TECHM": {
-      "price": 960.8,
-      "display": "\u20b9961",
-      "change": 3.1
+      "price": 931.5,
+      "display": "\u20b9932",
+      "change": -1.4
     },
     "LTIM": {
-      "price": 4161.2,
-      "display": "\u20b94,161",
-      "change": -0.8
+      "price": 4195.0,
+      "display": "\u20b94,195",
+      "change": -3.0
     },
     "MPHL": {
-      "price": 2394.6,
-      "display": "\u20b92,395",
-      "change": -0.8
+      "price": 2415.0,
+      "display": "\u20b92,415",
+      "change": -1.9
     },
     "PSYS": {
-      "price": 6429.0,
-      "display": "\u20b96,429",
-      "change": 3.8
+      "price": 6195.0,
+      "display": "\u20b96,195",
+      "change": -1.5
     },
     "COFG": {
-      "price": 2330.0,
-      "display": "\u20b92,330",
-      "change": 3.2
+      "price": 2258.0,
+      "display": "\u20b92,258",
+      "change": 0.0
     },
     "ACN": {
-      "price": 227.71,
-      "display": "$228",
-      "change": 6.4
+      "price": 223.83,
+      "display": "$224",
+      "change": 4.6
     },
     "CAP": {
-      "price": 128.2,
+      "price": 127.9,
       "display": "\u20ac128",
-      "change": 4.1
+      "change": 3.8
     },
     "ATOS": {
-      "price": 24.22,
-      "display": "\u20ac24.22",
-      "change": 4.0
+      "price": 23.72,
+      "display": "\u20ac23.72",
+      "change": 1.9
     },
     "DXC": {
-      "price": 15.25,
-      "display": "$15.25",
-      "change": 5.6
+      "price": 15.12,
+      "display": "$15.12",
+      "change": 4.7
     },
     "GIB": {
-      "price": 84.33,
-      "display": "$84.33",
-      "change": 2.1
+      "price": 84.22,
+      "display": "$84.22",
+      "change": 2.0
     }
   },
   "indices": {
     "SENSEX": {
-      "value": 83912.12,
-      "change": 0.39
+      "value": 83586.55,
+      "change": 0.06
     },
     "NIFTY_IT": {
-      "value": 32692.7,
-      "change": 1.35
+      "value": 32258.3,
+      "change": -2.1
     },
     "SP500": {
-      "value": 7300.11,
-      "change": 1.44
+      "value": 7302.7,
+      "change": 1.47
     },
     "USD_INR": {
       "value": 92.29,
       "change": 0.22
     },
     "EUR_INR": {
-      "value": 98.55,
-      "change": 0.35
+      "value": 98.64,
+      "change": 0.44
     }
   },
   "historical": {
@@ -168,8 +168,7 @@
         2614.0,
         2630.0,
         2562.0,
-        2495.0,
-        2540.0
+        2495.0
       ],
       "dl": [
         "Nov 30",
@@ -185,8 +184,7 @@
         "Dec 14",
         "Dec 15",
         "Dec 16",
-        "Dec 17",
-        "Dec 18"
+        "Dec 17"
       ],
       "mp": [
         3448.0,
@@ -304,8 +302,7 @@
         1189.0,
         1164.0,
         1128.0,
-        1095.0,
-        1099.0
+        1095.0
       ],
       "dl": [
         "Nov 30",
@@ -321,8 +318,7 @@
         "Dec 14",
         "Dec 15",
         "Dec 16",
-        "Dec 17",
-        "Dec 18"
+        "Dec 17"
       ],
       "mp": [
         1390.0,
@@ -576,8 +572,7 @@
         1521.0,
         1529.0,
         1462.0,
-        1434.0,
-        1446.0
+        1434.0
       ],
       "dl": [
         "Nov 30",
@@ -593,8 +588,7 @@
         "Dec 14",
         "Dec 15",
         "Dec 16",
-        "Dec 17",
-        "Dec 18"
+        "Dec 17"
       ],
       "mp": [
         1303.0,
@@ -712,8 +706,7 @@
         196.0,
         194.0,
         189.0,
-        188.0,
-        187.0
+        188.0
       ],
       "dl": [
         "Nov 30",
@@ -729,8 +722,7 @@
         "Dec 14",
         "Dec 15",
         "Dec 16",
-        "Dec 17",
-        "Dec 18"
+        "Dec 17"
       ],
       "mp": [
         218.0,
@@ -848,8 +840,7 @@
         949.0,
         958.0,
         945.0,
-        932.0,
-        961.0
+        932.0
       ],
       "dl": [
         "Nov 30",
@@ -865,8 +856,7 @@
         "Dec 14",
         "Dec 15",
         "Dec 16",
-        "Dec 17",
-        "Dec 18"
+        "Dec 17"
       ],
       "mp": [
         582.0,
@@ -984,8 +974,7 @@
         4439.0,
         4477.0,
         4325.0,
-        4195.0,
-        4161.0
+        4195.0
       ],
       "dl": [
         "Nov 30",
@@ -1001,8 +990,7 @@
         "Dec 14",
         "Dec 15",
         "Dec 16",
-        "Dec 17",
-        "Dec 18"
+        "Dec 17"
       ],
       "mp": [
         6022.0,
@@ -1120,8 +1108,7 @@
         2420.0,
         2525.0,
         2462.0,
-        2415.0,
-        2395.0
+        2415.0
       ],
       "dl": [
         "Nov 30",
@@ -1137,8 +1124,7 @@
         "Dec 14",
         "Dec 15",
         "Dec 16",
-        "Dec 17",
-        "Dec 18"
+        "Dec 17"
       ],
       "mp": [
         2561.0,
@@ -1256,8 +1242,7 @@
         6375.0,
         6406.0,
         6292.0,
-        6195.0,
-        6429.0
+        6195.0
       ],
       "dl": [
         "Nov 30",
@@ -1273,8 +1258,7 @@
         "Dec 14",
         "Dec 15",
         "Dec 16",
-        "Dec 17",
-        "Dec 18"
+        "Dec 17"
       ],
       "mp": [
         3625.0,
@@ -1392,8 +1376,7 @@
         2286.0,
         2286.0,
         2258.0,
-        2258.0,
-        2330.0
+        2258.0
       ],
       "dl": [
         "Nov 30",
@@ -1409,8 +1392,7 @@
         "Dec 14",
         "Dec 15",
         "Dec 16",
-        "Dec 17",
-        "Dec 18"
+        "Dec 17"
       ],
       "mp": [
         1222.0,
@@ -1529,7 +1511,7 @@
         228.0,
         221.0,
         214.0,
-        228.0
+        224.0
       ],
       "dl": [
         "Nov 30",
@@ -2144,6 +2126,15 @@
   },
   "news": [
     {
+      "time": "2026-12-17 20:18",
+      "tk": "Sector",
+      "src": "The Information",
+      "cat": "AI",
+      "hl": "How Anthropic is Eating IT Services and Niche AI Apps",
+      "detail": "",
+      "url": "https://www.theinformation.com/articles/anthropic-eating-services-niche-ai-apps"
+    },
+    {
       "time": "2026-12-17 14:28",
       "tk": "INFY",
       "src": "BusinessLine",
@@ -2162,22 +2153,22 @@
       "url": "https://www.business-standard.com/companies/news/cognizant-to-roll-out-salary-hikes-for-eligible-employees-from-april-2027-126121701085_1.html"
     },
     {
-      "time": "2026-12-17 14:43",
-      "tk": "ACN",
-      "src": "BusinessLine",
-      "cat": "RESULTS",
-      "hl": "Accenture Q1 revenue rises 4% to $19.4 billion",
-      "detail": "Accenture reports 4% Q1 revenue growth to $19.44B, raises optimism with solid bookings, margins, and FY27 outlook amid AI-driven demand.",
-      "url": "https://www.thehindubusinessline.com/info-tech/accenture-q1-revenue-rises-4-to-194-billion/article71827685.ece"
-    },
-    {
-      "time": "2026-12-17 14:07",
+      "time": "2026-12-17 19:02",
       "tk": "ACN",
       "src": "Biztoc.com",
       "cat": "RESULTS",
-      "hl": "Accenture Shares Rise 1.9% as First-Quarter Earnings and Revenue Exceed Estimates",
-      "detail": "Accenture plc (NYSE:ACN) reported first-quarter fiscal 2027 earnings and revenue above analyst expectations on Thursday, while maintaining its underlying full-year financial outlook excluding foreign exchange effects.\nShares of the consulting and technology s\u2026",
-      "url": "https://biztoc.com/x/2efc826d62f22846"
+      "hl": "Crude Oil Rises Sharply; Accenture Shares Fall After Q1 Results",
+      "detail": "U.S. stocks rallied: Dow +2%, Nasdaq +3.8%, S&P 500 +2.9%; tech led. Accenture fell on weak FY27 guidance, while oil and gold rose.",
+      "url": "https://biztoc.com/x/369e7bb29f414bde"
+    },
+    {
+      "time": "2026-12-17 18:49",
+      "tk": "ACN",
+      "src": "Biztoc.com",
+      "cat": "RESULTS",
+      "hl": "Accenture plc Q1 2027 Earnings Call Summary",
+      "detail": "Executive Narrative\nOur analysts just identified a stock with the potential to be the next Nvidia. Tell us how you invest and we'll show you why it's our #1 pick. Tap here.\n- Growth is primarily driven by large-scale enterprise reinventions as clients priorit\u2026",
+      "url": "https://biztoc.com/x/a6616f531c616df8"
     },
     {
       "time": "2026-12-17 14:16",
@@ -2234,13 +2225,13 @@
       "url": "https://www.business-standard.com/markets/news/nifty-it-index-plunges-2-5-all-stocks-in-red-what-s-weighing-on-sector-126121600362_1.html"
     },
     {
-      "time": "2026-12-17 12:18",
-      "tk": "Sector",
-      "src": "Biztoc.com",
-      "cat": "DEAL",
-      "hl": "CGI Agrees to Buy French IT Services Firm Aubay in $1 Billion Deal",
-      "detail": "Aubay stock rose 40% after the Montreal-based IT and business consulting company offered a 42.6% premium to Aubay\u2019s closing price on Wednesday.",
-      "url": "https://biztoc.com/x/fe781cc69a6b2ef1"
+      "time": "2026-12-17 14:43",
+      "tk": "ACN",
+      "src": "BusinessLine",
+      "cat": "RESULTS",
+      "hl": "Accenture Q1 revenue rises 4% to $19.4 billion",
+      "detail": "Accenture reports 4% Q1 revenue growth to $19.44B, raises optimism with solid bookings, margins, and FY27 outlook amid AI-driven demand.",
+      "url": "https://www.thehindubusinessline.com/info-tech/accenture-q1-revenue-rises-4-to-194-billion/article71827685.ece"
     },
     {
       "time": "2026-12-16 04:34",
@@ -3034,21 +3025,31 @@
           "op_profit": 2863.0,
           "fcf": 2.85,
           "fcf_usd": 2.85
+        },
+        {
+          "date": "2026-11-30",
+          "label": "Q1 FY27",
+          "rev": 19.44,
+          "rev_usd": 19.44,
+          "ebit_margin": null,
+          "op_profit": null,
+          "fcf": null,
+          "fcf_usd": null
         }
       ],
       "annual": {
-        "rev": 74.2,
-        "rev_usd": 74.2,
+        "rev": 74.9,
+        "rev_usd": 74.9,
         "growth": null,
-        "ebit_margin": 15.8,
-        "op_profit": 11713,
-        "op_profit_usd": 11716,
-        "fcf": 11.63,
-        "fcf_usd": 11.63
+        "ebit_margin": 15.4,
+        "op_profit": 8532,
+        "op_profit_usd": 8534,
+        "fcf": 10.12,
+        "fcf_usd": 10.12
       },
       "fy_end_month": 8,
       "currency": "USD",
-      "usd_rate": 1.00027
+      "usd_rate": 1.000267
     },
     "DXC": {
       "quarters": [
@@ -3197,9 +3198,9 @@
   },
   "forex_rates": {
     "USD": 1.0,
-    "EUR": 1.068947,
-    "JPY": 0.006186,
-    "CAD": 0.693385,
+    "EUR": 1.068262,
+    "JPY": 0.006183,
+    "CAD": 0.693496,
     "INR": 0.010835
   }
 }
