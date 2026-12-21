@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-21T02:27:19.320430+00:00",
-  "updated_display": "21 Dec 2026, 02:27 UTC",
+  "updated": "2026-12-21T20:08:49.661900+00:00",
+  "updated_display": "21 Dec 2026, 20:08 UTC",
   "prices": {
     "TCS": {
       "price": 2540.0,
@@ -13,9 +13,9 @@
       "change": 0.3
     },
     "CTSH": {
-      "price": 59.71,
-      "display": "$59.71",
-      "change": 2.7
+      "price": 60.1,
+      "display": "$60.10",
+      "change": 0.6
     },
     "HCLT": {
       "price": 1446.1,
@@ -53,29 +53,29 @@
       "change": 3.2
     },
     "ACN": {
-      "price": 222.15,
-      "display": "$222",
-      "change": 3.8
+      "price": 218.85,
+      "display": "$219",
+      "change": -1.5
     },
     "CAP": {
-      "price": 127.9,
+      "price": 127.65,
       "display": "\u20ac128",
-      "change": 3.8
+      "change": -0.2
     },
     "ATOS": {
-      "price": 23.72,
-      "display": "\u20ac23.72",
-      "change": 1.9
+      "price": 25.96,
+      "display": "\u20ac25.96",
+      "change": 9.4
     },
     "DXC": {
-      "price": 14.84,
-      "display": "$14.84",
-      "change": 2.8
+      "price": 14.52,
+      "display": "$14.52",
+      "change": -2.1
     },
     "GIB": {
-      "price": 83.35,
-      "display": "$83.35",
-      "change": 0.9
+      "price": 83.46,
+      "display": "$83.46",
+      "change": 0.1
     }
   },
   "indices": {
@@ -88,16 +88,16 @@
       "change": 1.35
     },
     "SP500": {
-      "value": 7301.33,
-      "change": 1.46
+      "value": 7341.26,
+      "change": 0.55
     },
     "USD_INR": {
-      "value": 92.29,
-      "change": -0.0
+      "value": 92.36,
+      "change": 0.07
     },
     "EUR_INR": {
-      "value": 98.66,
-      "change": -0.29
+      "value": 98.84,
+      "change": -0.12
     }
   },
   "historical": {
@@ -446,6 +446,7 @@
         59.0,
         58.0,
         58.0,
+        60.0,
         60.0
       ],
       "dl": [
@@ -462,7 +463,8 @@
         "Dec 15",
         "Dec 16",
         "Dec 17",
-        "Dec 18"
+        "Dec 18",
+        "Dec 21"
       ],
       "mp": [
         71.0,
@@ -1550,7 +1552,8 @@
         228.0,
         221.0,
         214.0,
-        222.0
+        222.0,
+        219.0
       ],
       "dl": [
         "Dec 1",
@@ -1566,7 +1569,8 @@
         "Dec 15",
         "Dec 16",
         "Dec 17",
-        "Dec 18"
+        "Dec 18",
+        "Dec 21"
       ],
       "mp": [
         331.0,
@@ -1688,6 +1692,7 @@
         124.0,
         120.0,
         123.0,
+        128.0,
         128.0
       ],
       "dl": [
@@ -1704,7 +1709,8 @@
         "Dec 15",
         "Dec 16",
         "Dec 17",
-        "Dec 18"
+        "Dec 18",
+        "Dec 21"
       ],
       "mp": [
         176.0,
@@ -1826,7 +1832,8 @@
         23.0,
         22.0,
         23.0,
-        24.0
+        24.0,
+        26.0
       ],
       "dl": [
         "Dec 1",
@@ -1842,7 +1849,8 @@
         "Dec 15",
         "Dec 16",
         "Dec 17",
-        "Dec 18"
+        "Dec 18",
+        "Dec 21"
       ],
       "mp": [
         524.0,
@@ -1964,6 +1972,7 @@
         14.0,
         14.0,
         14.0,
+        15.0,
         15.0
       ],
       "dl": [
@@ -1980,7 +1989,8 @@
         "Dec 15",
         "Dec 16",
         "Dec 17",
-        "Dec 18"
+        "Dec 18",
+        "Dec 21"
       ],
       "mp": [
         23.0,
@@ -2102,6 +2112,7 @@
         84.0,
         82.0,
         83.0,
+        83.0,
         83.0
       ],
       "dl": [
@@ -2118,7 +2129,8 @@
         "Dec 15",
         "Dec 16",
         "Dec 17",
-        "Dec 18"
+        "Dec 18",
+        "Dec 21"
       ],
       "mp": [
         106.0,
@@ -2174,13 +2186,31 @@
   },
   "news": [
     {
-      "time": "2026-12-19 01:08",
+      "time": "2026-12-20 06:31",
       "tk": "INFY",
+      "src": "Livemint",
+      "cat": "DEAL",
+      "hl": "Former Infosys CEO Vishal Sikka warns AI could hurt IT, BPO sectors, reduce demand for software developers: Here's why",
+      "detail": "Former Infosys CEO Vishal Sikka has warned that AI could transform India's IT and BPO sectors, reducing the need for software developers. He also flagged the growing mismatch between university curricula and AI-driven technological advancements, calling for a\u2026",
+      "url": "https://www.livemint.com/companies/news/former-infosys-ceo-vishal-sikka-warns-ai-could-hurt-it-bpo-sectors-reduce-demand-for-software-developers-heres-why-11797747893300.html"
+    },
+    {
+      "time": "2026-12-20 04:17",
+      "tk": "TCS",
       "src": "The Times of India",
-      "cat": "ANALYST",
-      "hl": "Infosys employees will have to spend at least 6 hours a day working from office from January 1, 2027, up from the earlier 3.5-hour minimum, as India\u2019s second-largest IT services firm tightens its hybrid work rules while retaining the 10-day monthly office target, excluding holidays and leave days",
-      "detail": "The move comes amid a broader shift across the IT industry, where companies are placing greater emphasis on bringing teams together to address client requirements in a business environment being rapidly reshaped by technological change and artificial intellig\u2026",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/infosys-employees-will-have-to-spend-at-least-6-hours-a-day-working-from-office-from-january-1-2027-up-from-the-earlier-3-5-hour-minimum-as-indias-second-largest-it-services-firm-tightens-its-hybrid-work-rules-while-retaining-the-10-day-monthly-office-target-excluding-holidays-and-leave-days/articleshow/136811993.cms"
+      "cat": "PEOPLE",
+      "hl": "TCS CTO Harrick Vin calls it Indian IT industry's 'year-to-quantum moment'; sees demand skyrocketing, as anxious global industry scrambles to rewrite encryption protocols for ...",
+      "detail": "India\u2019s technology industry sees post-quantum security as an opportunity comparable to its Y2K remediation experience. TCS chief Harrick Vin says firms must continually update encryption against quantum and AI-driven vulnerabilities. Banks, insurers and pharm\u2026",
+      "url": "https://timesofindia.indiatimes.com/technology/tech-news/tcs-cto-harrick-vin-calls-it-indian-it-industrys-year-to-quantum-moment-sees-demand-skyrocketing-as-anxious-global-industry-scrambles-to-rewrite-encryption-protocols-for-/articleshow/136889292.cms"
+    },
+    {
+      "time": "2026-12-20 17:32",
+      "tk": "CAP",
+      "src": "Biztoc.com",
+      "cat": "MACRO",
+      "hl": "Is a $1 Million Net Worth by Age 30 Possible or a Fairy Tale?",
+      "detail": "You may be living next to a wealthy person and have no idea. According to a report from Capgemini, there are about 8.7 million millionaires in the United States. It's the most since the consulting firm started tracking wealth trends three decades ago.\nPerhaps\u2026",
+      "url": "https://biztoc.com/x/40db0a16247ef7a6"
     },
     {
       "time": "2026-12-19 17:01",
@@ -2192,13 +2222,13 @@
       "url": "https://biztoc.com/x/55c1c0b0cb3331c1"
     },
     {
-      "time": "2026-12-19 13:47",
-      "tk": "LTIM",
-      "src": "Pypi.org",
-      "cat": "AI",
-      "hl": "memtomem-stm 0.8.3",
-      "detail": "MCP proxy for AI agents: compresses and caches tool responses, and surfaces relevant memories from memtomem LTM",
-      "url": "https://pypi.org/project/memtomem-stm/0.8.3/"
+      "time": "2026-12-19 01:08",
+      "tk": "INFY",
+      "src": "The Times of India",
+      "cat": "ANALYST",
+      "hl": "Infosys employees will have to spend at least 6 hours a day working from office from January 1, 2027, up from the earlier 3.5-hour minimum, as India\u2019s second-largest IT services firm tightens its hybrid work rules while retaining the 10-day monthly office target, excluding holidays and leave days",
+      "detail": "The move comes amid a broader shift across the IT industry, where companies are placing greater emphasis on bringing teams together to address client requirements in a business environment being rapidly reshaped by technological change and artificial intellig\u2026",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/infosys-employees-will-have-to-spend-at-least-6-hours-a-day-working-from-office-from-january-1-2027-up-from-the-earlier-3-5-hour-minimum-as-indias-second-largest-it-services-firm-tightens-its-hybrid-work-rules-while-retaining-the-10-day-monthly-office-target-excluding-holidays-and-leave-days/articleshow/136811993.cms"
     }
   ],
   "quarterly": {
@@ -3156,9 +3186,9 @@
   },
   "forex_rates": {
     "USD": 1.0,
-    "EUR": 1.068833,
-    "JPY": 0.006184,
-    "CAD": 0.694083,
-    "INR": 0.010835
+    "EUR": 1.070091,
+    "JPY": 0.006185,
+    "CAD": 0.695425,
+    "INR": 0.010827
   }
 }
