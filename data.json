@@ -1,61 +1,61 @@
 {
-  "updated": "2026-12-18T20:40:49.834966+00:00",
-  "updated_display": "18 Dec 2026, 20:40 UTC",
+  "updated": "2026-12-21T02:27:19.320430+00:00",
+  "updated_display": "21 Dec 2026, 02:27 UTC",
   "prices": {
     "TCS": {
-      "price": 2495.0,
-      "display": "\u20b92,495",
-      "change": -2.6
+      "price": 2540.0,
+      "display": "\u20b92,540",
+      "change": 1.8
     },
     "INFY": {
-      "price": 1095.2,
-      "display": "\u20b91,095",
-      "change": -2.9
+      "price": 1098.9,
+      "display": "\u20b91,099",
+      "change": 0.3
     },
     "CTSH": {
-      "price": 60.19,
-      "display": "$60.19",
-      "change": 3.5
+      "price": 59.71,
+      "display": "$59.71",
+      "change": 2.7
     },
     "HCLT": {
-      "price": 1433.5,
-      "display": "\u20b91,434",
-      "change": -1.9
+      "price": 1446.1,
+      "display": "\u20b91,446",
+      "change": 0.9
     },
     "WIPRO": {
-      "price": 187.7,
-      "display": "\u20b9188",
+      "price": 186.8,
+      "display": "\u20b9187",
       "change": -0.5
     },
     "TECHM": {
-      "price": 931.5,
-      "display": "\u20b9932",
-      "change": -1.4
+      "price": 960.8,
+      "display": "\u20b9961",
+      "change": 3.1
     },
     "LTIM": {
-      "price": 4195.0,
-      "display": "\u20b94,195",
-      "change": -3.0
+      "price": 4161.2,
+      "display": "\u20b94,161",
+      "change": -0.8
     },
     "MPHL": {
-      "price": 2415.0,
-      "display": "\u20b92,415",
-      "change": -1.9
+      "price": 2394.6,
+      "display": "\u20b92,395",
+      "change": -0.8
     },
     "PSYS": {
-      "price": 6195.0,
-      "display": "\u20b96,195",
-      "change": -1.5
+      "price": 6429.0,
+      "display": "\u20b96,429",
+      "change": 3.8
     },
     "COFG": {
-      "price": 2258.0,
-      "display": "\u20b92,258",
-      "change": 0.0
+      "price": 2330.0,
+      "display": "\u20b92,330",
+      "change": 3.2
     },
     "ACN": {
-      "price": 223.83,
-      "display": "$224",
-      "change": 4.6
+      "price": 222.15,
+      "display": "$222",
+      "change": 3.8
     },
     "CAP": {
       "price": 127.9,
@@ -68,36 +68,36 @@
       "change": 1.9
     },
     "DXC": {
-      "price": 15.12,
-      "display": "$15.12",
-      "change": 4.7
+      "price": 14.84,
+      "display": "$14.84",
+      "change": 2.8
     },
     "GIB": {
-      "price": 84.22,
-      "display": "$84.22",
-      "change": 2.0
+      "price": 83.35,
+      "display": "$83.35",
+      "change": 0.9
     }
   },
   "indices": {
     "SENSEX": {
-      "value": 83586.55,
-      "change": 0.06
+      "value": 83654.4,
+      "change": 0.08
     },
     "NIFTY_IT": {
-      "value": 32258.3,
-      "change": -2.1
+      "value": 32692.7,
+      "change": 1.35
     },
     "SP500": {
-      "value": 7302.7,
-      "change": 1.47
+      "value": 7301.33,
+      "change": 1.46
     },
     "USD_INR": {
       "value": 92.29,
-      "change": 0.22
+      "change": -0.0
     },
     "EUR_INR": {
-      "value": 98.64,
-      "change": 0.44
+      "value": 98.66,
+      "change": -0.29
     }
   },
   "historical": {
@@ -140,7 +140,8 @@
         2498.0,
         2408.0,
         2376.0,
-        2572.0
+        2572.0,
+        2600.0
       ],
       "wl": [
         "Sep 25",
@@ -152,10 +153,10 @@
         "Nov 6",
         "Nov 13",
         "Nov 20",
-        "Nov 27"
+        "Nov 27",
+        "Dec 4"
       ],
       "dp": [
-        2600.0,
         2625.0,
         2522.0,
         2500.0,
@@ -168,10 +169,10 @@
         2614.0,
         2630.0,
         2562.0,
-        2495.0
+        2495.0,
+        2540.0
       ],
       "dl": [
-        "Nov 30",
         "Dec 1",
         "Dec 2",
         "Dec 3",
@@ -184,7 +185,8 @@
         "Dec 14",
         "Dec 15",
         "Dec 16",
-        "Dec 17"
+        "Dec 17",
+        "Dec 18"
       ],
       "mp": [
         3448.0,
@@ -208,7 +210,8 @@
         2498.0,
         2408.0,
         2376.0,
-        2572.0
+        2572.0,
+        2600.0
       ],
       "ml": [
         "Q4'23",
@@ -232,7 +235,8 @@
         "Nov 6",
         "Nov 13",
         "Nov 20",
-        "Nov 27"
+        "Nov 27",
+        "Dec 4"
       ]
     },
     "INFY": {
@@ -248,7 +252,7 @@
         1546.0,
         1197.0,
         978.0,
-        1028.0
+        1006.0
       ],
       "ql": [
         "Q4'23",
@@ -274,7 +278,8 @@
         1181.0,
         1142.0,
         1098.0,
-        1151.0
+        1151.0,
+        1184.0
       ],
       "wl": [
         "Sep 25",
@@ -286,10 +291,10 @@
         "Nov 6",
         "Nov 13",
         "Nov 20",
-        "Nov 27"
+        "Nov 27",
+        "Dec 4"
       ],
       "dp": [
-        1184.0,
         1177.0,
         1156.0,
         1152.0,
@@ -302,10 +307,10 @@
         1189.0,
         1164.0,
         1128.0,
-        1095.0
+        1095.0,
+        1099.0
       ],
       "dl": [
-        "Nov 30",
         "Dec 1",
         "Dec 2",
         "Dec 3",
@@ -318,7 +323,8 @@
         "Dec 14",
         "Dec 15",
         "Dec 16",
-        "Dec 17"
+        "Dec 17",
+        "Dec 18"
       ],
       "mp": [
         1390.0,
@@ -332,7 +338,7 @@
         1546.0,
         1197.0,
         978.0,
-        1028.0,
+        1006.0,
         978.0,
         1012.0,
         1000.0,
@@ -342,7 +348,8 @@
         1181.0,
         1142.0,
         1098.0,
-        1151.0
+        1151.0,
+        1184.0
       ],
       "ml": [
         "Q4'23",
@@ -366,7 +373,8 @@
         "Nov 6",
         "Nov 13",
         "Nov 20",
-        "Nov 27"
+        "Nov 27",
+        "Dec 4"
       ]
     },
     "CTSH": {
@@ -382,7 +390,7 @@
         81.0,
         60.0,
         38.0,
-        60.0
+        58.0
       ],
       "ql": [
         "Q4'23",
@@ -408,6 +416,7 @@
         64.0,
         63.0,
         58.0,
+        63.0,
         63.0
       ],
       "wl": [
@@ -420,10 +429,10 @@
         "Nov 6",
         "Nov 13",
         "Nov 20",
-        "Nov 27"
+        "Nov 27",
+        "Dec 4"
       ],
       "dp": [
-        63.0,
         63.0,
         64.0,
         65.0,
@@ -440,7 +449,6 @@
         60.0
       ],
       "dl": [
-        "Nov 30",
         "Dec 1",
         "Dec 2",
         "Dec 3",
@@ -468,7 +476,7 @@
         81.0,
         60.0,
         38.0,
-        60.0,
+        58.0,
         57.0,
         58.0,
         59.0,
@@ -478,6 +486,7 @@
         64.0,
         63.0,
         58.0,
+        63.0,
         63.0
       ],
       "ml": [
@@ -502,7 +511,8 @@
         "Nov 6",
         "Nov 13",
         "Nov 20",
-        "Nov 27"
+        "Nov 27",
+        "Dec 4"
       ]
     },
     "HCLT": {
@@ -518,7 +528,7 @@
         1552.0,
         1292.0,
         1052.0,
-        1238.0
+        1259.0
       ],
       "ql": [
         "Q4'23",
@@ -544,7 +554,8 @@
         1440.0,
         1378.0,
         1344.0,
-        1424.0
+        1424.0,
+        1435.0
       ],
       "wl": [
         "Sep 25",
@@ -556,10 +567,10 @@
         "Nov 6",
         "Nov 13",
         "Nov 20",
-        "Nov 27"
+        "Nov 27",
+        "Dec 4"
       ],
       "dp": [
-        1435.0,
         1434.0,
         1395.0,
         1378.0,
@@ -572,10 +583,10 @@
         1521.0,
         1529.0,
         1462.0,
-        1434.0
+        1434.0,
+        1446.0
       ],
       "dl": [
-        "Nov 30",
         "Dec 1",
         "Dec 2",
         "Dec 3",
@@ -588,7 +599,8 @@
         "Dec 14",
         "Dec 15",
         "Dec 16",
-        "Dec 17"
+        "Dec 17",
+        "Dec 18"
       ],
       "mp": [
         1303.0,
@@ -602,7 +614,7 @@
         1552.0,
         1292.0,
         1052.0,
-        1238.0,
+        1259.0,
         1247.0,
         1232.0,
         1206.0,
@@ -612,7 +624,8 @@
         1440.0,
         1378.0,
         1344.0,
-        1424.0
+        1424.0,
+        1435.0
       ],
       "ml": [
         "Q4'23",
@@ -636,7 +649,8 @@
         "Nov 6",
         "Nov 13",
         "Nov 20",
-        "Nov 27"
+        "Nov 27",
+        "Dec 4"
       ]
     },
     "WIPRO": {
@@ -652,7 +666,7 @@
         254.0,
         186.0,
         168.0,
-        167.0
+        166.0
       ],
       "ql": [
         "Q4'23",
@@ -678,7 +692,8 @@
         198.0,
         195.0,
         186.0,
-        192.0
+        192.0,
+        194.0
       ],
       "wl": [
         "Sep 25",
@@ -690,10 +705,10 @@
         "Nov 6",
         "Nov 13",
         "Nov 20",
-        "Nov 27"
+        "Nov 27",
+        "Dec 4"
       ],
       "dp": [
-        194.0,
         196.0,
         193.0,
         191.0,
@@ -706,10 +721,10 @@
         196.0,
         194.0,
         189.0,
-        188.0
+        188.0,
+        187.0
       ],
       "dl": [
-        "Nov 30",
         "Dec 1",
         "Dec 2",
         "Dec 3",
@@ -722,7 +737,8 @@
         "Dec 14",
         "Dec 15",
         "Dec 16",
-        "Dec 17"
+        "Dec 17",
+        "Dec 18"
       ],
       "mp": [
         218.0,
@@ -736,7 +752,7 @@
         254.0,
         186.0,
         168.0,
-        167.0,
+        166.0,
         164.0,
         159.0,
         163.0,
@@ -746,7 +762,8 @@
         198.0,
         195.0,
         186.0,
-        192.0
+        192.0,
+        194.0
       ],
       "ml": [
         "Q4'23",
@@ -770,7 +787,8 @@
         "Nov 6",
         "Nov 13",
         "Nov 20",
-        "Nov 27"
+        "Nov 27",
+        "Dec 4"
       ]
     },
     "TECHM": {
@@ -786,7 +804,7 @@
         769.0,
         669.0,
         679.0,
-        762.0
+        769.0
       ],
       "ql": [
         "Q4'23",
@@ -812,7 +830,8 @@
         916.0,
         882.0,
         873.0,
-        907.0
+        907.0,
+        950.0
       ],
       "wl": [
         "Sep 25",
@@ -824,10 +843,10 @@
         "Nov 6",
         "Nov 13",
         "Nov 20",
-        "Nov 27"
+        "Nov 27",
+        "Dec 4"
       ],
       "dp": [
-        950.0,
         924.0,
         906.0,
         896.0,
@@ -840,10 +859,10 @@
         949.0,
         958.0,
         945.0,
-        932.0
+        932.0,
+        961.0
       ],
       "dl": [
-        "Nov 30",
         "Dec 1",
         "Dec 2",
         "Dec 3",
@@ -856,7 +875,8 @@
         "Dec 14",
         "Dec 15",
         "Dec 16",
-        "Dec 17"
+        "Dec 17",
+        "Dec 18"
       ],
       "mp": [
         582.0,
@@ -870,7 +890,7 @@
         769.0,
         669.0,
         679.0,
-        762.0,
+        769.0,
         768.0,
         760.0,
         751.0,
@@ -880,7 +900,8 @@
         916.0,
         882.0,
         873.0,
-        907.0
+        907.0,
+        950.0
       ],
       "ml": [
         "Q4'23",
@@ -904,7 +925,8 @@
         "Nov 6",
         "Nov 13",
         "Nov 20",
-        "Nov 27"
+        "Nov 27",
+        "Dec 4"
       ]
     },
     "LTIM": {
@@ -920,7 +942,7 @@
         5948.0,
         3938.0,
         3517.0,
-        4250.0
+        4134.0
       ],
       "ql": [
         "Q4'23",
@@ -946,7 +968,8 @@
         4338.0,
         4256.0,
         4166.0,
-        4320.0
+        4320.0,
+        4379.0
       ],
       "wl": [
         "Sep 25",
@@ -958,10 +981,10 @@
         "Nov 6",
         "Nov 13",
         "Nov 20",
-        "Nov 27"
+        "Nov 27",
+        "Dec 4"
       ],
       "dp": [
-        4379.0,
         4365.0,
         4234.0,
         4199.0,
@@ -974,10 +997,10 @@
         4439.0,
         4477.0,
         4325.0,
-        4195.0
+        4195.0,
+        4161.0
       ],
       "dl": [
-        "Nov 30",
         "Dec 1",
         "Dec 2",
         "Dec 3",
@@ -990,7 +1013,8 @@
         "Dec 14",
         "Dec 15",
         "Dec 16",
-        "Dec 17"
+        "Dec 17",
+        "Dec 18"
       ],
       "mp": [
         6022.0,
@@ -1004,7 +1028,7 @@
         5948.0,
         3938.0,
         3517.0,
-        4250.0,
+        4134.0,
         4059.0,
         3984.0,
         4046.0,
@@ -1014,7 +1038,8 @@
         4338.0,
         4256.0,
         4166.0,
-        4320.0
+        4320.0,
+        4379.0
       ],
       "ml": [
         "Q4'23",
@@ -1038,7 +1063,8 @@
         "Nov 6",
         "Nov 13",
         "Nov 20",
-        "Nov 27"
+        "Nov 27",
+        "Dec 4"
       ]
     },
     "MPHL": {
@@ -1054,7 +1080,7 @@
         2718.0,
         1999.0,
         2105.0,
-        2300.0
+        2265.0
       ],
       "ql": [
         "Q4'23",
@@ -1080,7 +1106,8 @@
         2520.0,
         2455.0,
         2420.0,
-        2441.0
+        2441.0,
+        2444.0
       ],
       "wl": [
         "Sep 25",
@@ -1092,10 +1119,10 @@
         "Nov 6",
         "Nov 13",
         "Nov 20",
-        "Nov 27"
+        "Nov 27",
+        "Dec 4"
       ],
       "dp": [
-        2444.0,
         2468.0,
         2424.0,
         2380.0,
@@ -1108,10 +1135,10 @@
         2420.0,
         2525.0,
         2462.0,
-        2415.0
+        2415.0,
+        2395.0
       ],
       "dl": [
-        "Nov 30",
         "Dec 1",
         "Dec 2",
         "Dec 3",
@@ -1124,7 +1151,8 @@
         "Dec 14",
         "Dec 15",
         "Dec 16",
-        "Dec 17"
+        "Dec 17",
+        "Dec 18"
       ],
       "mp": [
         2561.0,
@@ -1138,7 +1166,7 @@
         2718.0,
         1999.0,
         2105.0,
-        2300.0,
+        2265.0,
         2234.0,
         2250.0,
         2360.0,
@@ -1148,7 +1176,8 @@
         2520.0,
         2455.0,
         2420.0,
-        2441.0
+        2441.0,
+        2444.0
       ],
       "ml": [
         "Q4'23",
@@ -1172,7 +1201,8 @@
         "Nov 6",
         "Nov 13",
         "Nov 20",
-        "Nov 27"
+        "Nov 27",
+        "Dec 4"
       ]
     },
     "PSYS": {
@@ -1188,7 +1218,7 @@
         6228.0,
         4860.0,
         4312.0,
-        5416.0
+        5366.0
       ],
       "ql": [
         "Q4'23",
@@ -1214,7 +1244,8 @@
         6054.0,
         6003.0,
         6124.0,
-        6320.0
+        6320.0,
+        6442.0
       ],
       "wl": [
         "Sep 25",
@@ -1226,10 +1257,10 @@
         "Nov 6",
         "Nov 13",
         "Nov 20",
-        "Nov 27"
+        "Nov 27",
+        "Dec 4"
       ],
       "dp": [
-        6442.0,
         6290.0,
         6183.0,
         6148.0,
@@ -1242,10 +1273,10 @@
         6375.0,
         6406.0,
         6292.0,
-        6195.0
+        6195.0,
+        6429.0
       ],
       "dl": [
-        "Nov 30",
         "Dec 1",
         "Dec 2",
         "Dec 3",
@@ -1258,7 +1289,8 @@
         "Dec 14",
         "Dec 15",
         "Dec 16",
-        "Dec 17"
+        "Dec 17",
+        "Dec 18"
       ],
       "mp": [
         3625.0,
@@ -1272,7 +1304,7 @@
         6228.0,
         4860.0,
         4312.0,
-        5416.0,
+        5366.0,
         5372.0,
         5367.0,
         5770.0,
@@ -1282,7 +1314,8 @@
         6054.0,
         6003.0,
         6124.0,
-        6320.0
+        6320.0,
+        6442.0
       ],
       "ml": [
         "Q4'23",
@@ -1306,7 +1339,8 @@
         "Nov 6",
         "Nov 13",
         "Nov 20",
-        "Nov 27"
+        "Nov 27",
+        "Dec 4"
       ]
     },
     "COFG": {
@@ -1322,7 +1356,7 @@
         1655.0,
         1112.0,
         1462.0,
-        1841.0
+        1803.0
       ],
       "ql": [
         "Q4'23",
@@ -1348,7 +1382,8 @@
         2076.0,
         2028.0,
         2087.0,
-        2071.0
+        2071.0,
+        2100.0
       ],
       "wl": [
         "Sep 25",
@@ -1360,10 +1395,10 @@
         "Nov 6",
         "Nov 13",
         "Nov 20",
-        "Nov 27"
+        "Nov 27",
+        "Dec 4"
       ],
       "dp": [
-        2100.0,
         2082.0,
         2063.0,
         2065.0,
@@ -1376,10 +1411,10 @@
         2286.0,
         2286.0,
         2258.0,
-        2258.0
+        2258.0,
+        2330.0
       ],
       "dl": [
-        "Nov 30",
         "Dec 1",
         "Dec 2",
         "Dec 3",
@@ -1392,7 +1427,8 @@
         "Dec 14",
         "Dec 15",
         "Dec 16",
-        "Dec 17"
+        "Dec 17",
+        "Dec 18"
       ],
       "mp": [
         1222.0,
@@ -1406,7 +1442,7 @@
         1655.0,
         1112.0,
         1462.0,
-        1841.0,
+        1803.0,
         1784.0,
         1826.0,
         1868.0,
@@ -1416,7 +1452,8 @@
         2076.0,
         2028.0,
         2087.0,
-        2071.0
+        2071.0,
+        2100.0
       ],
       "ml": [
         "Q4'23",
@@ -1440,7 +1477,8 @@
         "Nov 6",
         "Nov 13",
         "Nov 20",
-        "Nov 27"
+        "Nov 27",
+        "Dec 4"
       ]
     },
     "ACN": {
@@ -1456,7 +1494,7 @@
         261.0,
         193.0,
         122.0,
-        180.0
+        182.0
       ],
       "ql": [
         "Q4'23",
@@ -1482,7 +1520,8 @@
         260.0,
         250.0,
         221.0,
-        242.0
+        242.0,
+        238.0
       ],
       "wl": [
         "Sep 25",
@@ -1494,10 +1533,10 @@
         "Nov 6",
         "Nov 13",
         "Nov 20",
-        "Nov 27"
+        "Nov 27",
+        "Dec 4"
       ],
       "dp": [
-        238.0,
         228.0,
         235.0,
         250.0,
@@ -1511,10 +1550,9 @@
         228.0,
         221.0,
         214.0,
-        224.0
+        222.0
       ],
       "dl": [
-        "Nov 30",
         "Dec 1",
         "Dec 2",
         "Dec 3",
@@ -1542,7 +1580,7 @@
         261.0,
         193.0,
         122.0,
-        180.0,
+        182.0,
         175.0,
         197.0,
         207.0,
@@ -1552,7 +1590,8 @@
         260.0,
         250.0,
         221.0,
-        242.0
+        242.0,
+        238.0
       ],
       "ml": [
         "Q4'23",
@@ -1576,7 +1615,8 @@
         "Nov 6",
         "Nov 13",
         "Nov 20",
-        "Nov 27"
+        "Nov 27",
+        "Dec 4"
       ]
     },
     "CAP": {
@@ -1592,7 +1632,7 @@
         138.0,
         97.0,
         88.0,
-        104.0
+        106.0
       ],
       "ql": [
         "Q4'23",
@@ -1618,7 +1658,8 @@
         127.0,
         127.0,
         118.0,
-        122.0
+        122.0,
+        120.0
       ],
       "wl": [
         "Sep 25",
@@ -1630,10 +1671,10 @@
         "Nov 6",
         "Nov 13",
         "Nov 20",
-        "Nov 27"
+        "Nov 27",
+        "Dec 4"
       ],
       "dp": [
-        120.0,
         120.0,
         121.0,
         123.0,
@@ -1650,7 +1691,6 @@
         128.0
       ],
       "dl": [
-        "Nov 30",
         "Dec 1",
         "Dec 2",
         "Dec 3",
@@ -1678,7 +1718,7 @@
         138.0,
         97.0,
         88.0,
-        104.0,
+        106.0,
         104.0,
         109.0,
         115.0,
@@ -1688,7 +1728,8 @@
         127.0,
         127.0,
         118.0,
-        122.0
+        122.0,
+        120.0
       ],
       "ml": [
         "Q4'23",
@@ -1712,7 +1753,8 @@
         "Nov 6",
         "Nov 13",
         "Nov 20",
-        "Nov 27"
+        "Nov 27",
+        "Dec 4"
       ]
     },
     "ATOS": {
@@ -1754,6 +1796,7 @@
         25.0,
         24.0,
         20.0,
+        22.0,
         22.0
       ],
       "wl": [
@@ -1766,10 +1809,10 @@
         "Nov 6",
         "Nov 13",
         "Nov 20",
-        "Nov 27"
+        "Nov 27",
+        "Dec 4"
       ],
       "dp": [
-        22.0,
         22.0,
         22.0,
         23.0,
@@ -1786,7 +1829,6 @@
         24.0
       ],
       "dl": [
-        "Nov 30",
         "Dec 1",
         "Dec 2",
         "Dec 3",
@@ -1824,6 +1866,7 @@
         25.0,
         24.0,
         20.0,
+        22.0,
         22.0
       ],
       "ml": [
@@ -1848,7 +1891,8 @@
         "Nov 6",
         "Nov 13",
         "Nov 20",
-        "Nov 27"
+        "Nov 27",
+        "Dec 4"
       ]
     },
     "DXC": {
@@ -1890,6 +1934,7 @@
         15.0,
         15.0,
         14.0,
+        15.0,
         15.0
       ],
       "wl": [
@@ -1902,10 +1947,10 @@
         "Nov 6",
         "Nov 13",
         "Nov 20",
-        "Nov 27"
+        "Nov 27",
+        "Dec 4"
       ],
       "dp": [
-        15.0,
         15.0,
         15.0,
         15.0,
@@ -1922,7 +1967,6 @@
         15.0
       ],
       "dl": [
-        "Nov 30",
         "Dec 1",
         "Dec 2",
         "Dec 3",
@@ -1960,6 +2004,7 @@
         15.0,
         15.0,
         14.0,
+        15.0,
         15.0
       ],
       "ml": [
@@ -1984,7 +2029,8 @@
         "Nov 6",
         "Nov 13",
         "Nov 20",
-        "Nov 27"
+        "Nov 27",
+        "Dec 4"
       ]
     },
     "GIB": {
@@ -2026,7 +2072,8 @@
         83.0,
         82.0,
         79.0,
-        84.0
+        84.0,
+        82.0
       ],
       "wl": [
         "Sep 25",
@@ -2038,10 +2085,10 @@
         "Nov 6",
         "Nov 13",
         "Nov 20",
-        "Nov 27"
+        "Nov 27",
+        "Dec 4"
       ],
       "dp": [
-        82.0,
         82.0,
         83.0,
         84.0,
@@ -2055,10 +2102,9 @@
         84.0,
         82.0,
         83.0,
-        84.0
+        83.0
       ],
       "dl": [
-        "Nov 30",
         "Dec 1",
         "Dec 2",
         "Dec 3",
@@ -2096,7 +2142,8 @@
         83.0,
         82.0,
         79.0,
-        84.0
+        84.0,
+        82.0
       ],
       "ml": [
         "Q4'23",
@@ -2120,127 +2167,38 @@
         "Nov 6",
         "Nov 13",
         "Nov 20",
-        "Nov 27"
+        "Nov 27",
+        "Dec 4"
       ]
     }
   },
   "news": [
     {
-      "time": "2026-12-17 20:18",
-      "tk": "Sector",
-      "src": "The Information",
-      "cat": "AI",
-      "hl": "How Anthropic is Eating IT Services and Niche AI Apps",
-      "detail": "",
-      "url": "https://www.theinformation.com/articles/anthropic-eating-services-niche-ai-apps"
-    },
-    {
-      "time": "2026-12-17 14:28",
+      "time": "2026-12-19 01:08",
       "tk": "INFY",
-      "src": "BusinessLine",
-      "cat": "MACRO",
-      "hl": "Day Trading Guide for December 18: Intraday supports, resistances for Nifty 50 stocks",
-      "detail": "Day Trading Guide gives you the key intraday supports and resistances to watch out for on the Nifty Futures and other widely traded stocks such as Reliance Industries, Infosys, HDFC Bank, TCS, SBI.",
-      "url": "https://www.thehindubusinessline.com/portfolio/day-trading-guide/day-trading-guide-for-december-18/article71827197.ece"
-    },
-    {
-      "time": "2026-12-17 13:26",
-      "tk": "CTSH",
-      "src": "Business Standard",
-      "cat": "MACRO",
-      "hl": "Cognizant to roll out salary hikes for eligible employees from April 2027",
-      "detail": "The salary hikes will come nearly a year and a half after Cognizant's last increment cycle in November 2025, even as the IT services firm continues promotions across all levels",
-      "url": "https://www.business-standard.com/companies/news/cognizant-to-roll-out-salary-hikes-for-eligible-employees-from-april-2027-126121701085_1.html"
-    },
-    {
-      "time": "2026-12-17 19:02",
-      "tk": "ACN",
-      "src": "Biztoc.com",
-      "cat": "RESULTS",
-      "hl": "Crude Oil Rises Sharply; Accenture Shares Fall After Q1 Results",
-      "detail": "U.S. stocks rallied: Dow +2%, Nasdaq +3.8%, S&P 500 +2.9%; tech led. Accenture fell on weak FY27 guidance, while oil and gold rose.",
-      "url": "https://biztoc.com/x/369e7bb29f414bde"
-    },
-    {
-      "time": "2026-12-17 18:49",
-      "tk": "ACN",
-      "src": "Biztoc.com",
-      "cat": "RESULTS",
-      "hl": "Accenture plc Q1 2027 Earnings Call Summary",
-      "detail": "Executive Narrative\nOur analysts just identified a stock with the potential to be the next Nvidia. Tell us how you invest and we'll show you why it's our #1 pick. Tap here.\n- Growth is primarily driven by large-scale enterprise reinventions as clients priorit\u2026",
-      "url": "https://biztoc.com/x/a6616f531c616df8"
-    },
-    {
-      "time": "2026-12-17 14:16",
-      "tk": "COFG",
-      "src": "BusinessLine",
-      "cat": "RESULTS",
-      "hl": "Broker\u2019s Call: Coforge (Buy)",
-      "detail": "Coforge Buy note highlights strong 10-year growth, execution excellence, and 17% potential upside with 30x Dec 2028 EPS target to \u20b92,675.",
-      "url": "https://www.thehindubusinessline.com/markets/brokers-call-coforge-buy/article71826699.ece"
-    },
-    {
-      "time": "2026-12-17 04:20",
-      "tk": "ACN",
-      "src": "Bloomberg",
-      "cat": "RESULTS",
-      "hl": "Indian IT stocks set for biggest quarterly outperformance since 2000: Will Accenture results sustain rally?",
-      "detail": "The sharp divergence comes amid uncertainty over global technology spending, subdued earnings expectations and growing concerns about valuations and competition",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-17/india-tech-s-widest-lead-in-asia-since-2000-faces-accenture-test"
-    },
-    {
-      "time": "2026-12-17 04:08",
-      "tk": "COFG",
-      "src": "Economictimes.com",
-      "cat": "RESULTS",
-      "hl": "HDFC Securities initiates coverage on Coforge with Buy rating. Check target price, upside potential",
-      "detail": "HDFC Securities initiated coverage on Coforge shares with a Buy rating and a target price of Rs 2,675, implying an upside of nearly 19%. The brokerage sees Coforge as a high-quality growth player in the IT sector, projecting 27.4% revenue CAGR over FY23-27E.",
-      "url": "https://m.economictimes.com/markets/stocks/news/hdfc-securities-initiates-coverage-on-coforge-with-buy-rating-check-target-price-upside-potential/articleshow/136808934.cms"
-    },
-    {
-      "time": "2026-12-17 02:56",
-      "tk": "ACN",
-      "src": "Economictimes.com",
-      "cat": "RESULTS",
-      "hl": "India tech stocks\u2019 lead over Asian peers faces Accenture earnings test",
-      "detail": "Indian equities outperformed Asian peers this quarter, as attention turns to Accenture\u2019s earnings for clues on worldwide technology spending. Nifty IT climbed nearly 19%, while its regional benchmark fell 28%. Accenture is expected to post revenue growth, but\u2026",
-      "url": "https://m.economictimes.com/markets/stocks/news/india-tech-stocks-lead-over-asian-peers-faces-accenture-earnings-test/articleshow/136807592.cms"
-    },
-    {
-      "time": "2026-12-17 00:20",
-      "tk": "INFY",
-      "src": "Economictimes.com",
+      "src": "The Times of India",
       "cat": "ANALYST",
-      "hl": "Nifty IT falls 2.7% as HCL Tech, Infosys lead sell-off",
-      "detail": "Indian IT shares fell Wednesday, with the Nifty IT index dropping 2.7% as investors weighed rates, costs and technology spending. All ten index constituents declined, led by HCL Technologies, while Infosys, Wipro, TCS and Mphasis also recorded losses. Analyst\u2026",
-      "url": "https://m.economictimes.com/markets/stocks/news/nifty-it-falls-2-7-as-hcl-tech-infosys-lead-sell-off/articleshow/136805522.cms"
+      "hl": "Infosys employees will have to spend at least 6 hours a day working from office from January 1, 2027, up from the earlier 3.5-hour minimum, as India\u2019s second-largest IT services firm tightens its hybrid work rules while retaining the 10-day monthly office target, excluding holidays and leave days",
+      "detail": "The move comes amid a broader shift across the IT industry, where companies are placing greater emphasis on bringing teams together to address client requirements in a business environment being rapidly reshaped by technological change and artificial intellig\u2026",
+      "url": "https://timesofindia.indiatimes.com/business/india-business/infosys-employees-will-have-to-spend-at-least-6-hours-a-day-working-from-office-from-january-1-2027-up-from-the-earlier-3-5-hour-minimum-as-indias-second-largest-it-services-firm-tightens-its-hybrid-work-rules-while-retaining-the-10-day-monthly-office-target-excluding-holidays-and-leave-days/articleshow/136811993.cms"
     },
     {
-      "time": "2026-12-16 06:17",
-      "tk": "Sector",
-      "src": "Business Standard",
-      "cat": "DEAL",
-      "hl": "Nifty IT index plunges 2.5%; all stocks in red: What's weighing on sector?",
-      "detail": "Nifty IT emerged as one of the top sectoral losers on the National Stock Exchange (NSE), shedding 2.56 per cent to 33,000.7 in intraday deals.",
-      "url": "https://www.business-standard.com/markets/news/nifty-it-index-plunges-2-5-all-stocks-in-red-what-s-weighing-on-sector-126121600362_1.html"
-    },
-    {
-      "time": "2026-12-17 14:43",
+      "time": "2026-12-19 17:01",
       "tk": "ACN",
-      "src": "BusinessLine",
+      "src": "Biztoc.com",
       "cat": "RESULTS",
-      "hl": "Accenture Q1 revenue rises 4% to $19.4 billion",
-      "detail": "Accenture reports 4% Q1 revenue growth to $19.44B, raises optimism with solid bookings, margins, and FY27 outlook amid AI-driven demand.",
-      "url": "https://www.thehindubusinessline.com/info-tech/accenture-q1-revenue-rises-4-to-194-billion/article71827685.ece"
+      "hl": "Accenture Stock Slides After Earnings, But Cash Flow Remains a Bright Spot",
+      "detail": "Key Points\n- Interested in Accenture PLC? Here are five stocks we like better.\n- Accenture's fiscal Q1 2027 results beat expectations, but lowered EPS guidance due to currency headwinds disappointed investors and capped stock upside.\n- The company relies on s\u2026",
+      "url": "https://biztoc.com/x/55c1c0b0cb3331c1"
     },
     {
-      "time": "2026-12-16 04:34",
-      "tk": "Sector",
-      "src": "Economictimes.com",
-      "cat": "DEAL",
-      "hl": "\u200bJefferies trims weight in Reliance, exits 5 stocks and adds 3 in latest model portfolio rejig. See full list of changes",
-      "detail": "International brokerage firm Jefferies has overhauled its India model portfolio for 2026, turning \u2018underweight\u2019 on the IT sector following a sharp rally amid AI worries, while further increasing weight on large banks. The international brokerage also raised c\u2026",
-      "url": "https://m.economictimes.com/markets/stocks/news/jefferies-trims-weight-in-reliance-exits-5-stocks-and-adds-3-in-latest-model-portfolio-rejig-see-full-list-of-changes/the-rejig/slideshow/136777897.cms"
+      "time": "2026-12-19 13:47",
+      "tk": "LTIM",
+      "src": "Pypi.org",
+      "cat": "AI",
+      "hl": "memtomem-stm 0.8.3",
+      "detail": "MCP proxy for AI agents: compresses and caches tool responses, and surfaces relevant memories from memtomem LTM",
+      "url": "https://pypi.org/project/memtomem-stm/0.8.3/"
     }
   ],
   "quarterly": {
@@ -3198,9 +3156,9 @@
   },
   "forex_rates": {
     "USD": 1.0,
-    "EUR": 1.068262,
-    "JPY": 0.006183,
-    "CAD": 0.693496,
+    "EUR": 1.068833,
+    "JPY": 0.006184,
+    "CAD": 0.694083,
     "INR": 0.010835
   }
 }
