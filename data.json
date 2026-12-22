@@ -1,103 +1,103 @@
 {
-  "updated": "2026-12-22T04:03:13.304287+00:00",
-  "updated_display": "22 Dec 2026, 04:03 UTC",
+  "updated": "2026-12-22T17:54:41.822792+00:00",
+  "updated_display": "22 Dec 2026, 17:54 UTC",
   "prices": {
     "TCS": {
-      "price": 2504.2,
-      "display": "\u20b92,504",
-      "change": -0.4
+      "price": 2533.0,
+      "display": "\u20b92,533",
+      "change": 0.8
     },
     "INFY": {
-      "price": 1110.6,
-      "display": "\u20b91,111",
-      "change": -0.4
+      "price": 1118.1,
+      "display": "\u20b91,118",
+      "change": 0.3
     },
     "CTSH": {
-      "price": 60.24,
-      "display": "$60.24",
-      "change": 0.9
+      "price": 59.79,
+      "display": "$59.79",
+      "change": -0.7
     },
     "HCLT": {
-      "price": 1443.6,
-      "display": "\u20b91,444",
+      "price": 1443.1,
+      "display": "\u20b91,443",
       "change": -0.6
     },
     "WIPRO": {
-      "price": 188.45,
-      "display": "\u20b9188",
-      "change": -0.6
+      "price": 189.35,
+      "display": "\u20b9189",
+      "change": -0.1
     },
     "TECHM": {
-      "price": 947.25,
-      "display": "\u20b9947",
-      "change": -0.6
+      "price": 950.75,
+      "display": "\u20b9951",
+      "change": -0.2
     },
     "LTIM": {
-      "price": 4197.7,
-      "display": "\u20b94,198",
-      "change": 0.3
+      "price": 4193.1,
+      "display": "\u20b94,193",
+      "change": 0.1
     },
     "MPHL": {
-      "price": 2374.3,
-      "display": "\u20b92,374",
-      "change": -0.8
+      "price": 2383.1,
+      "display": "\u20b92,383",
+      "change": -1.4
     },
     "PSYS": {
-      "price": 6301.5,
-      "display": "\u20b96,302",
-      "change": -0.5
+      "price": 6325.0,
+      "display": "\u20b96,325",
+      "change": -0.1
     },
     "COFG": {
-      "price": 2291.3,
-      "display": "\u20b92,291",
-      "change": -0.8
+      "price": 2309.7,
+      "display": "\u20b92,310",
+      "change": 0.0
     },
     "ACN": {
-      "price": 218.71,
-      "display": "$219",
-      "change": -1.5
+      "price": 222.1,
+      "display": "$222",
+      "change": 1.5
     },
     "CAP": {
-      "price": 127.9,
-      "display": "\u20ac128",
-      "change": 3.8
+      "price": 127.45,
+      "display": "\u20ac127",
+      "change": -0.2
     },
     "ATOS": {
-      "price": 23.72,
-      "display": "\u20ac23.72",
-      "change": 1.9
+      "price": 26.26,
+      "display": "\u20ac26.26",
+      "change": 1.2
     },
     "DXC": {
-      "price": 14.57,
-      "display": "$14.57",
-      "change": -1.8
+      "price": 14.7,
+      "display": "$14.70",
+      "change": 0.9
     },
     "GIB": {
-      "price": 83.45,
-      "display": "$83.45",
-      "change": 0.1
+      "price": 84.15,
+      "display": "$84.15",
+      "change": 0.8
     }
   },
   "indices": {
     "SENSEX": {
-      "value": 83175.15,
-      "change": -0.12
+      "value": 82756.25,
+      "change": -0.63
     },
     "NIFTY_IT": {
-      "value": 32578.7,
-      "change": -0.5
+      "value": 32772.1,
+      "change": 0.09
     },
     "SP500": {
-      "value": 7349.16,
-      "change": 0.66
+      "value": 7291.28,
+      "change": -0.79
     },
     "USD_INR": {
-      "value": 92.46,
-      "change": 0.17
+      "value": 92.78,
+      "change": 0.52
     },
     "EUR_INR": {
-      "value": 98.83,
-      "change": 0.46
+      "value": 99.37,
+      "change": 1.01
     }
   },
   "historical": {
@@ -171,7 +171,7 @@
         2495.0,
         2540.0,
         2514.0,
-        2505.0
+        2533.0
       ],
       "dl": [
         "Dec 2",
@@ -311,7 +311,7 @@
         1095.0,
         1099.0,
         1115.0,
-        1111.0
+        1118.0
       ],
       "dl": [
         "Dec 2",
@@ -450,6 +450,7 @@
         58.0,
         58.0,
         60.0,
+        60.0,
         60.0
       ],
       "dl": [
@@ -466,7 +467,8 @@
         "Dec 16",
         "Dec 17",
         "Dec 18",
-        "Dec 21"
+        "Dec 21",
+        "Dec 22"
       ],
       "mp": [
         71.0,
@@ -589,7 +591,7 @@
         1434.0,
         1446.0,
         1452.0,
-        1444.0
+        1443.0
       ],
       "dl": [
         "Dec 2",
@@ -729,7 +731,7 @@
         188.0,
         187.0,
         190.0,
-        188.0
+        189.0
       ],
       "dl": [
         "Dec 2",
@@ -869,7 +871,7 @@
         932.0,
         961.0,
         952.0,
-        948.0
+        951.0
       ],
       "dl": [
         "Dec 2",
@@ -1009,7 +1011,7 @@
         4195.0,
         4161.0,
         4187.0,
-        4198.0
+        4193.0
       ],
       "dl": [
         "Dec 2",
@@ -1148,7 +1150,8 @@
         2462.0,
         2415.0,
         2395.0,
-        2374.0
+        2418.0,
+        2383.0
       ],
       "dl": [
         "Dec 2",
@@ -1164,6 +1167,7 @@
         "Dec 16",
         "Dec 17",
         "Dec 18",
+        "Dec 21",
         "Dec 22"
       ],
       "mp": [
@@ -1287,7 +1291,7 @@
         6195.0,
         6429.0,
         6330.0,
-        6302.0
+        6325.0
       ],
       "dl": [
         "Dec 2",
@@ -1427,7 +1431,7 @@
         2258.0,
         2330.0,
         2309.0,
-        2292.0
+        2310.0
       ],
       "dl": [
         "Dec 2",
@@ -1566,7 +1570,8 @@
         221.0,
         214.0,
         222.0,
-        219.0
+        219.0,
+        222.0
       ],
       "dl": [
         "Dec 2",
@@ -1582,7 +1587,8 @@
         "Dec 16",
         "Dec 17",
         "Dec 18",
-        "Dec 21"
+        "Dec 21",
+        "Dec 22"
       ],
       "mp": [
         331.0,
@@ -1703,7 +1709,9 @@
         124.0,
         120.0,
         123.0,
-        128.0
+        128.0,
+        128.0,
+        127.0
       ],
       "dl": [
         "Dec 2",
@@ -1718,7 +1726,9 @@
         "Dec 15",
         "Dec 16",
         "Dec 17",
-        "Dec 18"
+        "Dec 18",
+        "Dec 21",
+        "Dec 22"
       ],
       "mp": [
         176.0,
@@ -1839,7 +1849,9 @@
         23.0,
         22.0,
         23.0,
-        24.0
+        24.0,
+        26.0,
+        26.0
       ],
       "dl": [
         "Dec 2",
@@ -1854,7 +1866,9 @@
         "Dec 15",
         "Dec 16",
         "Dec 17",
-        "Dec 18"
+        "Dec 18",
+        "Dec 21",
+        "Dec 22"
       ],
       "mp": [
         524.0,
@@ -1976,6 +1990,7 @@
         14.0,
         14.0,
         15.0,
+        15.0,
         15.0
       ],
       "dl": [
@@ -1992,7 +2007,8 @@
         "Dec 16",
         "Dec 17",
         "Dec 18",
-        "Dec 21"
+        "Dec 21",
+        "Dec 22"
       ],
       "mp": [
         23.0,
@@ -2114,7 +2130,8 @@
         82.0,
         83.0,
         83.0,
-        83.0
+        83.0,
+        84.0
       ],
       "dl": [
         "Dec 2",
@@ -2130,7 +2147,8 @@
         "Dec 16",
         "Dec 17",
         "Dec 18",
-        "Dec 21"
+        "Dec 21",
+        "Dec 22"
       ],
       "mp": [
         106.0,
@@ -2186,40 +2204,58 @@
   },
   "news": [
     {
-      "time": "2026-12-21 01:38",
-      "tk": "TECHM",
-      "src": "BusinessLine",
-      "cat": "RESULTS",
-      "hl": "Stocks to watch, Dec 21: Bank of Maharashtra, Kotak Bank, IndusInd Bank, Aurobindo Phama, Dr Reddy\u2019s Lab, Tech Mahindra, Bondada, Zen Tech, Zetwerk, Refex Ind, Diamond Power, Lupin",
-      "detail": "Key developments across banking, pharma, and infra push near-term earnings and regulatory moves, from RBI-backed Kotak-IndusInd stake to USFDA updates and new project wins across multiple sectors.",
-      "url": "https://www.thehindubusinessline.com/markets/stocks-to-watch-dec-21-bank-of-maharashtra-kotak-bank-indusind-bank-aurobindo-phama-dr-reddys-lab-tech-mahindra-bondada-zen-tech-zetwerk-refex-ind-diamond-power-lupin/article71839951.ece"
-    },
-    {
-      "time": "2026-12-20 06:31",
-      "tk": "INFY",
+      "time": "2026-12-21 14:41",
+      "tk": "WIPRO",
       "src": "Livemint",
       "cat": "DEAL",
-      "hl": "Former Infosys CEO Vishal Sikka warns AI could hurt IT, BPO sectors, reduce demand for software developers: Here's why",
-      "detail": "Former Infosys CEO Vishal Sikka has warned that AI could transform India's IT and BPO sectors, reducing the need for software developers. He also flagged the growing mismatch between university curricula and AI-driven technological advancements, calling for a\u2026",
-      "url": "https://www.livemint.com/companies/news/former-infosys-ceo-vishal-sikka-warns-ai-could-hurt-it-bpo-sectors-reduce-demand-for-software-developers-heres-why-11797747893300.html"
+      "hl": "Who is Phanikumar Penukonda? Wipro elevates tech executive to VP, COO and Global Delivery Head of Engineering",
+      "detail": "Wipro has appointed Phanikumar Penukonda as Vice President, COO and Global Delivery Head of its Engineering business. He will oversee operations and global delivery, drawing on more than a decade of experience in business integration, digital strategy, M&amp;\u2026",
+      "url": "https://www.livemint.com/companies/people/who-is-phanikumar-penukonda-wipro-elevates-tech-executive-to-vp-coo-and-global-delivery-head-of-engineering-11797861692224.html"
     },
     {
-      "time": "2026-12-20 21:08",
-      "tk": "ACN",
-      "src": "Biztoc.com",
-      "cat": "PEOPLE",
-      "hl": "Telling Investors With Its Americas Leadership Shakeup?",
-      "detail": "Accenture (NYSE:ACN) removed John Walsh from the CEO, Americas role for cause after a company policy violation unrelated to performance.\n- The firm announced that long-time executive Manish Sharma is returning to lead the Americas business as CEO, Americas.\n-\u2026",
-      "url": "https://biztoc.com/x/98fda9a2860b8a26"
+      "time": "2026-12-21 06:46",
+      "tk": "Sector",
+      "src": "Ibtimes.com.au",
+      "cat": "MACRO",
+      "hl": "20 Best Managed IT Service Providers in Sydney for 2027 as Locals Turns to Experts Fight Rising Cyber Threats",
+      "detail": "Sydney businesses can choose from 20 managed IT service providers offering support, cloud, cybersecurity, data centre, Microsoft and outsourced IT services across the region.",
+      "url": "https://www.ibtimes.com.au/sydney-managed-it-service-providers-businesses-1881317"
     },
     {
-      "time": "2026-12-20 17:32",
-      "tk": "CAP",
+      "time": "2026-12-21 13:34",
+      "tk": "CTSH",
       "src": "Biztoc.com",
       "cat": "MACRO",
-      "hl": "Is a $1 Million Net Worth by Age 30 Possible or a Fairy Tale?",
-      "detail": "You may be living next to a wealthy person and have no idea. According to a report from Capgemini, there are about 8.7 million millionaires in the United States. It's the most since the consulting firm started tracking wealth trends three decades ago.\nPerhaps\u2026",
-      "url": "https://biztoc.com/x/40db0a16247ef7a6"
+      "hl": "Cognizant brings OpenAI to enterprise finance teams with the launch of Agentic Finance Transformation for Oracle",
+      "detail": "Part of Cognizant's Frontier Finance Suite, the offering helps enterprises extend Oracle finance capabilities with OpenAI models and AI-enabled workflows guided by enterprise policies and controls\nTEANECK, N.J., Dec. 21, 2026 /PRNewswire/ -- Cognizant (Nasdaq\u2026",
+      "url": "https://biztoc.com/x/b22f8f2c795f4edb"
+    },
+    {
+      "time": "2026-12-21 12:58",
+      "tk": "ACN",
+      "src": "Eclipse.org",
+      "cat": "MACRO",
+      "hl": "Eclipse S-CORE 1.0: How an Open Community Took On Safety-Critical Vehicle Software",
+      "detail": "Eclipse S-CORE 1.0: How an Open Community Took On Safety-Critical Vehicle Software\n\nNatalia Loungou\n\nMon, 2026-12-21 07:58\n\n\n Eclipse S-CORE 1.0 brings a complete open source middleware stack for safety-critical vehicle software, launched by Accenture, BMW, E\u2026",
+      "url": "https://newsroom.eclipse.org/eclipse-newsletter/2026/december/eclipse-s-core-10-how-open-community-took-safety-critical-vehicle"
+    },
+    {
+      "time": "2026-12-21 15:23",
+      "tk": "PSYS",
+      "src": "BusinessLine",
+      "cat": "DEAL",
+      "hl": "Nagarro-Persistent deal to widen client base, combine technology strengths",
+      "detail": "Nagarro\u2019s proposed merger with Persistent Systems is expected to expand the company\u2019s geographical footprint, provide greater access to product companies and combine complementary technology capabilities,",
+      "url": "https://www.thehindubusinessline.com/info-tech/nagarro-persistent-deal-to-widen-client-base-combine-technology-strengths/article71841907.ece"
+    },
+    {
+      "time": "2026-12-21 07:53",
+      "tk": "Sector",
+      "src": "Ibtimes.com.au",
+      "cat": "MACRO",
+      "hl": "20 Best IT Support Companies in Wellington for 2027 as Capital Businesses Demand More Secure Tech Help",
+      "detail": "Businesses in Wellington and the Hutt Valley can choose from 20 IT support providers, ranging from national technology companies to local specialists offering managed services, repairs and cybersecurity.",
+      "url": "https://www.ibtimes.com.au/wellington-it-support-companies-businesses-1881320"
     }
   ],
   "quarterly": {
@@ -3177,9 +3213,9 @@
   },
   "forex_rates": {
     "USD": 1.0,
-    "EUR": 1.069176,
-    "JPY": 0.006186,
-    "CAD": 0.695885,
-    "INR": 0.010817
+    "EUR": 1.07032,
+    "JPY": 0.006185,
+    "CAD": 0.697107,
+    "INR": 0.010778
   }
 }
