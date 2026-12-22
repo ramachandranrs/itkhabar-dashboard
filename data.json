@@ -1,61 +1,61 @@
 {
-  "updated": "2026-12-22T17:54:41.822792+00:00",
-  "updated_display": "22 Dec 2026, 17:54 UTC",
+  "updated": "2026-12-22T21:36:54.681323+00:00",
+  "updated_display": "22 Dec 2026, 21:36 UTC",
   "prices": {
     "TCS": {
-      "price": 2533.0,
-      "display": "\u20b92,533",
-      "change": 0.8
+      "price": 2513.7,
+      "display": "\u20b92,514",
+      "change": -1.0
     },
     "INFY": {
-      "price": 1118.1,
-      "display": "\u20b91,118",
-      "change": 0.3
+      "price": 1115.0,
+      "display": "\u20b91,115",
+      "change": 1.5
     },
     "CTSH": {
-      "price": 59.79,
-      "display": "$59.79",
-      "change": -0.7
+      "price": 60.05,
+      "display": "$60.05",
+      "change": -0.3
     },
     "HCLT": {
-      "price": 1443.1,
-      "display": "\u20b91,443",
-      "change": -0.6
+      "price": 1451.7,
+      "display": "\u20b91,452",
+      "change": 0.4
     },
     "WIPRO": {
-      "price": 189.35,
-      "display": "\u20b9189",
-      "change": -0.1
+      "price": 189.6,
+      "display": "\u20b9190",
+      "change": 1.5
     },
     "TECHM": {
-      "price": 950.75,
-      "display": "\u20b9951",
-      "change": -0.2
+      "price": 952.5,
+      "display": "\u20b9952",
+      "change": -0.9
     },
     "LTIM": {
-      "price": 4193.1,
-      "display": "\u20b94,193",
-      "change": 0.1
+      "price": 4187.0,
+      "display": "\u20b94,187",
+      "change": 0.6
     },
     "MPHL": {
-      "price": 2383.1,
-      "display": "\u20b92,383",
-      "change": -1.4
+      "price": 2417.9,
+      "display": "\u20b92,418",
+      "change": 1.0
     },
     "PSYS": {
-      "price": 6325.0,
-      "display": "\u20b96,325",
-      "change": -0.1
+      "price": 6330.0,
+      "display": "\u20b96,330",
+      "change": -1.5
     },
     "COFG": {
-      "price": 2309.7,
-      "display": "\u20b92,310",
-      "change": 0.0
+      "price": 2309.0,
+      "display": "\u20b92,309",
+      "change": -0.9
     },
     "ACN": {
-      "price": 222.1,
-      "display": "$222",
-      "change": 1.5
+      "price": 223.75,
+      "display": "$224",
+      "change": 2.3
     },
     "CAP": {
       "price": 127.45,
@@ -68,36 +68,36 @@
       "change": 1.2
     },
     "DXC": {
-      "price": 14.7,
-      "display": "$14.70",
-      "change": 0.9
+      "price": 14.89,
+      "display": "$14.89",
+      "change": 2.2
     },
     "GIB": {
-      "price": 84.15,
-      "display": "$84.15",
-      "change": 0.8
+      "price": 84.31,
+      "display": "$84.31",
+      "change": 1.0
     }
   },
   "indices": {
     "SENSEX": {
-      "value": 82756.25,
-      "change": -0.63
+      "value": 83277.82,
+      "change": -0.45
     },
     "NIFTY_IT": {
-      "value": 32772.1,
-      "change": 0.09
+      "value": 32741.8,
+      "change": 0.15
     },
     "SP500": {
-      "value": 7291.28,
-      "change": -0.79
+      "value": 7318.07,
+      "change": -0.42
     },
     "USD_INR": {
       "value": 92.78,
       "change": 0.52
     },
     "EUR_INR": {
-      "value": 99.37,
-      "change": 1.01
+      "value": 99.3,
+      "change": 0.94
     }
   },
   "historical": {
@@ -170,8 +170,7 @@
         2562.0,
         2495.0,
         2540.0,
-        2514.0,
-        2533.0
+        2514.0
       ],
       "dl": [
         "Dec 2",
@@ -187,8 +186,7 @@
         "Dec 16",
         "Dec 17",
         "Dec 18",
-        "Dec 21",
-        "Dec 22"
+        "Dec 21"
       ],
       "mp": [
         3448.0,
@@ -310,8 +308,7 @@
         1128.0,
         1095.0,
         1099.0,
-        1115.0,
-        1118.0
+        1115.0
       ],
       "dl": [
         "Dec 2",
@@ -327,8 +324,7 @@
         "Dec 16",
         "Dec 17",
         "Dec 18",
-        "Dec 21",
-        "Dec 22"
+        "Dec 21"
       ],
       "mp": [
         1390.0,
@@ -590,8 +586,7 @@
         1462.0,
         1434.0,
         1446.0,
-        1452.0,
-        1443.0
+        1452.0
       ],
       "dl": [
         "Dec 2",
@@ -607,8 +602,7 @@
         "Dec 16",
         "Dec 17",
         "Dec 18",
-        "Dec 21",
-        "Dec 22"
+        "Dec 21"
       ],
       "mp": [
         1303.0,
@@ -730,8 +724,7 @@
         189.0,
         188.0,
         187.0,
-        190.0,
-        189.0
+        190.0
       ],
       "dl": [
         "Dec 2",
@@ -747,8 +740,7 @@
         "Dec 16",
         "Dec 17",
         "Dec 18",
-        "Dec 21",
-        "Dec 22"
+        "Dec 21"
       ],
       "mp": [
         218.0,
@@ -870,8 +862,7 @@
         945.0,
         932.0,
         961.0,
-        952.0,
-        951.0
+        952.0
       ],
       "dl": [
         "Dec 2",
@@ -887,8 +878,7 @@
         "Dec 16",
         "Dec 17",
         "Dec 18",
-        "Dec 21",
-        "Dec 22"
+        "Dec 21"
       ],
       "mp": [
         582.0,
@@ -1010,8 +1000,7 @@
         4325.0,
         4195.0,
         4161.0,
-        4187.0,
-        4193.0
+        4187.0
       ],
       "dl": [
         "Dec 2",
@@ -1027,8 +1016,7 @@
         "Dec 16",
         "Dec 17",
         "Dec 18",
-        "Dec 21",
-        "Dec 22"
+        "Dec 21"
       ],
       "mp": [
         6022.0,
@@ -1150,8 +1138,7 @@
         2462.0,
         2415.0,
         2395.0,
-        2418.0,
-        2383.0
+        2418.0
       ],
       "dl": [
         "Dec 2",
@@ -1167,8 +1154,7 @@
         "Dec 16",
         "Dec 17",
         "Dec 18",
-        "Dec 21",
-        "Dec 22"
+        "Dec 21"
       ],
       "mp": [
         2561.0,
@@ -1290,8 +1276,7 @@
         6292.0,
         6195.0,
         6429.0,
-        6330.0,
-        6325.0
+        6330.0
       ],
       "dl": [
         "Dec 2",
@@ -1307,8 +1292,7 @@
         "Dec 16",
         "Dec 17",
         "Dec 18",
-        "Dec 21",
-        "Dec 22"
+        "Dec 21"
       ],
       "mp": [
         3625.0,
@@ -1430,8 +1414,7 @@
         2258.0,
         2258.0,
         2330.0,
-        2309.0,
-        2310.0
+        2309.0
       ],
       "dl": [
         "Dec 2",
@@ -1447,8 +1430,7 @@
         "Dec 16",
         "Dec 17",
         "Dec 18",
-        "Dec 21",
-        "Dec 22"
+        "Dec 21"
       ],
       "mp": [
         1222.0,
@@ -1571,7 +1553,7 @@
         214.0,
         222.0,
         219.0,
-        222.0
+        224.0
       ],
       "dl": [
         "Dec 2",
@@ -2231,15 +2213,6 @@
       "url": "https://biztoc.com/x/b22f8f2c795f4edb"
     },
     {
-      "time": "2026-12-21 12:58",
-      "tk": "ACN",
-      "src": "Eclipse.org",
-      "cat": "MACRO",
-      "hl": "Eclipse S-CORE 1.0: How an Open Community Took On Safety-Critical Vehicle Software",
-      "detail": "Eclipse S-CORE 1.0: How an Open Community Took On Safety-Critical Vehicle Software\n\nNatalia Loungou\n\nMon, 2026-12-21 07:58\n\n\n Eclipse S-CORE 1.0 brings a complete open source middleware stack for safety-critical vehicle software, launched by Accenture, BMW, E\u2026",
-      "url": "https://newsroom.eclipse.org/eclipse-newsletter/2026/december/eclipse-s-core-10-how-open-community-took-safety-critical-vehicle"
-    },
-    {
       "time": "2026-12-21 15:23",
       "tk": "PSYS",
       "src": "BusinessLine",
@@ -2249,6 +2222,15 @@
       "url": "https://www.thehindubusinessline.com/info-tech/nagarro-persistent-deal-to-widen-client-base-combine-technology-strengths/article71841907.ece"
     },
     {
+      "time": "2026-12-21 18:57",
+      "tk": "Sector",
+      "src": "Business Standard",
+      "cat": "RESULTS",
+      "hl": "AI deflation made a tough year even worse for Indian IT services firms",
+      "detail": "Fewer billable hours, discounted renewals, and smaller deals are putting traditional revenue streams under strain",
+      "url": "https://www.business-standard.com/technology/tech-news/ai-deflation-made-a-tough-year-even-worse-for-indian-it-services-firms-126122200019_1.html"
+    },
+    {
       "time": "2026-12-21 07:53",
       "tk": "Sector",
       "src": "Ibtimes.com.au",
@@ -2256,6 +2238,24 @@
       "hl": "20 Best IT Support Companies in Wellington for 2027 as Capital Businesses Demand More Secure Tech Help",
       "detail": "Businesses in Wellington and the Hutt Valley can choose from 20 IT support providers, ranging from national technology companies to local specialists offering managed services, repairs and cybersecurity.",
       "url": "https://www.ibtimes.com.au/wellington-it-support-companies-businesses-1881320"
+    },
+    {
+      "time": "2026-12-21 19:22",
+      "tk": "LTIM",
+      "src": "Theregister.com",
+      "cat": "MACRO",
+      "hl": "OpenAI dangles experimental models in front of ROI-thirsty enterprises",
+      "detail": "Altman and crew claim GPT-Ada delivers big gains for chip design, layout, GPU optimization, robotics and more",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/21/openai-dangles-experimental-models-in-front-of-roi-thirsty-enterprises/5318017"
+    },
+    {
+      "time": "2026-12-21 12:58",
+      "tk": "ACN",
+      "src": "Eclipse.org",
+      "cat": "MACRO",
+      "hl": "Eclipse S-CORE 1.0: How an Open Community Took On Safety-Critical Vehicle Software",
+      "detail": "Eclipse S-CORE 1.0: How an Open Community Took On Safety-Critical Vehicle Software\n\nNatalia Loungou\n\nMon, 2026-12-21 07:58\n\n\n Eclipse S-CORE 1.0 brings a complete open source middleware stack for safety-critical vehicle software, launched by Accenture, BMW, E\u2026",
+      "url": "https://newsroom.eclipse.org/eclipse-newsletter/2026/december/eclipse-s-core-10-how-open-community-took-safety-critical-vehicle"
     }
   ],
   "quarterly": {
@@ -3214,8 +3214,8 @@
   "forex_rates": {
     "USD": 1.0,
     "EUR": 1.07032,
-    "JPY": 0.006185,
-    "CAD": 0.697107,
+    "JPY": 0.006186,
+    "CAD": 0.697131,
     "INR": 0.010778
   }
 }
