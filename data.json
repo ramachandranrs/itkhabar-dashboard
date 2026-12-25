@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-25T03:17:41.793258+00:00",
-  "updated_display": "25 Dec 2026, 03:17 UTC",
+  "updated": "2026-12-25T17:33:32.665415+00:00",
+  "updated_display": "25 Dec 2026, 17:33 UTC",
   "prices": {
     "TCS": {
       "price": 2474.9,
@@ -58,14 +58,14 @@
       "change": 0.8
     },
     "CAP": {
-      "price": 128.95,
-      "display": "\u20ac129",
-      "change": 1.2
+      "price": 129.75,
+      "display": "\u20ac130",
+      "change": 0.6
     },
     "ATOS": {
-      "price": 26.28,
-      "display": "\u20ac26.28",
-      "change": 0.1
+      "price": 26.38,
+      "display": "\u20ac26.38",
+      "change": 0.4
     },
     "DXC": {
       "price": 14.36,
@@ -92,12 +92,12 @@
       "change": 0.71
     },
     "USD_INR": {
-      "value": 92.83,
-      "change": -0.02
+      "value": 92.93,
+      "change": 0.09
     },
     "EUR_INR": {
-      "value": 99.4,
-      "change": 0.35
+      "value": 99.46,
+      "change": 0.41
     }
   },
   "historical": {
@@ -1641,7 +1641,8 @@
         128.0,
         128.0,
         127.0,
-        129.0
+        129.0,
+        130.0
       ],
       "dl": [
         "Dec 7",
@@ -1656,7 +1657,8 @@
         "Dec 18",
         "Dec 21",
         "Dec 22",
-        "Dec 23"
+        "Dec 23",
+        "Dec 24"
       ],
       "mp": [
         176.0,
@@ -1773,6 +1775,7 @@
         24.0,
         26.0,
         26.0,
+        26.0,
         26.0
       ],
       "dl": [
@@ -1788,7 +1791,8 @@
         "Dec 18",
         "Dec 21",
         "Dec 22",
-        "Dec 23"
+        "Dec 23",
+        "Dec 24"
       ],
       "mp": [
         524.0,
@@ -2110,31 +2114,22 @@
   },
   "news": [
     {
-      "time": "2026-12-24 03:01",
-      "tk": "INFY",
-      "src": "Trak.in",
-      "cat": "PEOPLE",
-      "hl": "US Employers Need To Spend Rs 50 Lakh To Hire One H1B Employee",
-      "detail": "A December 2026 NFAP study shows US firms can spend up to $55,000 per H-1B hire, squeezing Indian techies and driving steep visa filing drops at TCS and Infosys.\nThe post US Employers Need To Spend Rs 50 Lakh To Hire One H1B Employee appeared first on Trak.in\u2026",
-      "url": "https://trak.in/stories/us-h1b-hiring-costs-hit-rs-50-lakh-indian-techies-at-risk/"
-    },
-    {
-      "time": "2026-12-23 14:20",
-      "tk": "INFY",
-      "src": "BusinessLine",
+      "time": "2026-12-24 12:05",
+      "tk": "TCS",
+      "src": "News9live.com",
       "cat": "MACRO",
-      "hl": "Trained but unallocated: Infosys employees face prolonged bench periods",
-      "detail": "Infosys trainees face prolonged bench periods, limited project allocations, and evolving career paths amid AI-driven upskilling and transparency concerns.",
-      "url": "https://www.thehindubusinessline.com/news/trained-but-unallocated-infosys-employees-face-prolonged-bench-periods/article71849278.ece"
+      "hl": "Stocks to watch today: BEL, NHPC, Eicher Motors and more in focus",
+      "detail": "Today (December 24) investors will be watching the stock market for dozens of companies, including Bharat Electronics, Eicher Motors, Keystone Realtors, TCS, and NHPC. BEL has received new orders worth \u20b91,035 crore, while Eicher Motors will invest up to \u20b943 c\u2026",
+      "url": "https://www.news9live.com/business/markets/stocks-to-watch-today-bel-nhpc-eicher-motors-and-more-in-focus-3036078"
     },
     {
-      "time": "2026-12-23 13:30",
-      "tk": "LTIM",
-      "src": "Biztoc.com",
-      "cat": "AI",
-      "hl": "LTM Launches BlueVerse\u2122 QuantumAssure\u2122 to Address Cryptographic Risk in the AI and Quantum Era",
-      "detail": "Transformative, risk-led offering pairs immediate protection for high-risk data in transit with a phased migration to post-quantum standards MUMBAI, India",
-      "url": "https://biztoc.com/x/ee8d9e636f7b7f71"
+      "time": "2026-12-24 02:23",
+      "tk": "COFG",
+      "src": "Business Standard",
+      "cat": "MACRO",
+      "hl": "Stocks to watch: NHPC, BEL, Chalet Hotel, Coforge, Gujarat Alkalies",
+      "detail": "Jubilant Ingrevia, Chalet Hotels, BEL, TVS Supply Chain, Great Eastern Shipping and Gujarat Alkalies are among the stocks in focus on key business developments.",
+      "url": "https://www.business-standard.com/markets/news/stocks-to-watch-nhpc-bel-chalet-hotel-coforge-gujarat-alkalies-126122400086_1.html"
     },
     {
       "time": "2026-12-23 03:37",
@@ -2146,13 +2141,22 @@
       "url": "https://timesofindia.indiatimes.com/technology/tech-news/indias-it-industry-has-always-delivered-what-clients-asked-for-ai-changes-the-question/articleshow/136968349.cms"
     },
     {
-      "time": "2026-12-24 02:23",
-      "tk": "COFG",
-      "src": "Business Standard",
-      "cat": "MACRO",
-      "hl": "Stocks to watch: NHPC, BEL, Chalet Hotel, Coforge, Gujarat Alkalies",
-      "detail": "Jubilant Ingrevia, Chalet Hotels, BEL, TVS Supply Chain, Great Eastern Shipping and Gujarat Alkalies are among the stocks in focus on key business developments.",
-      "url": "https://www.business-standard.com/markets/news/stocks-to-watch-nhpc-bel-chalet-hotel-coforge-gujarat-alkalies-126122400086_1.html"
+      "time": "2026-12-24 09:23",
+      "tk": "INFY",
+      "src": "Economictimes.com",
+      "cat": "RESULTS",
+      "hl": "Infosys shares fall over 2%, down for second consecutive session. What are analysts saying ahead of Q3?",
+      "detail": "Infosys shares fell 2% on Thursday, extending losses to a second session amid concerns over weak IT spending and rising US rate hike expectations. Ahead of Q3 results, ICICI Securities and Motilal Oswal expect subdued revenue growth and margin pressure, while\u2026",
+      "url": "https://m.economictimes.com/markets/stocks/news/infosys-shares-fall-over-2-down-for-second-consecutive-session-what-are-analysts-saying-ahead-of-q3/articleshow/137009891.cms"
+    },
+    {
+      "time": "2026-12-24 03:01",
+      "tk": "INFY",
+      "src": "Trak.in",
+      "cat": "PEOPLE",
+      "hl": "US Employers Need To Spend Rs 50 Lakh To Hire One H1B Employee",
+      "detail": "A December 2026 NFAP study shows US firms can spend up to $55,000 per H-1B hire, squeezing Indian techies and driving steep visa filing drops at TCS and Infosys.\nThe post US Employers Need To Spend Rs 50 Lakh To Hire One H1B Employee appeared first on Trak.in\u2026",
+      "url": "https://trak.in/stories/us-h1b-hiring-costs-hit-rs-50-lakh-indian-techies-at-risk/"
     }
   ],
   "quarterly": {
@@ -3110,9 +3114,9 @@
   },
   "forex_rates": {
     "USD": 1.0,
-    "EUR": 1.070205,
-    "JPY": 0.006177,
-    "CAD": 0.697788,
-    "INR": 0.010773
+    "EUR": 1.071582,
+    "JPY": 0.00618,
+    "CAD": 0.697301,
+    "INR": 0.010761
   }
 }
