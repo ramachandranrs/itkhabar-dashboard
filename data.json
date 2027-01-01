@@ -1,16 +1,16 @@
 {
-  "updated": "2027-01-01T03:54:54.362558+00:00",
-  "updated_display": "01 Jan 2027, 03:54 UTC",
+  "updated": "2027-01-01T18:47:29.840053+00:00",
+  "updated_display": "01 Jan 2027, 18:47 UTC",
   "prices": {
     "TCS": {
-      "price": 2509.8,
-      "display": "\u20b92,510",
-      "change": -0.4
+      "price": 2518.9,
+      "display": "\u20b92,519",
+      "change": 3.6
     },
     "INFY": {
-      "price": 1086.8,
-      "display": "\u20b91,087",
-      "change": 0.0
+      "price": 1086.4,
+      "display": "\u20b91,086",
+      "change": -0.1
     },
     "CTSH": {
       "price": 61.56,
@@ -18,39 +18,39 @@
       "change": 0.9
     },
     "HCLT": {
-      "price": 1421.5,
-      "display": "\u20b91,422",
-      "change": 1.8
+      "price": 1434.5,
+      "display": "\u20b91,434",
+      "change": 2.7
     },
     "WIPRO": {
-      "price": 184.75,
+      "price": 185.26,
       "display": "\u20b9185",
-      "change": -0.3
+      "change": -1.4
     },
     "TECHM": {
-      "price": 919.15,
-      "display": "\u20b9919",
-      "change": 0.1
+      "price": 918.0,
+      "display": "\u20b9918",
+      "change": 1.3
     },
     "LTIM": {
-      "price": 4100.0,
-      "display": "\u20b94,100",
-      "change": -0.1
+      "price": 4104.0,
+      "display": "\u20b94,104",
+      "change": 0.1
     },
     "MPHL": {
-      "price": 2272.7,
-      "display": "\u20b92,273",
-      "change": -0.3
+      "price": 2279.5,
+      "display": "\u20b92,280",
+      "change": 1.3
     },
     "PSYS": {
-      "price": 6195.0,
-      "display": "\u20b96,195",
-      "change": 1.0
+      "price": 6136.0,
+      "display": "\u20b96,136",
+      "change": -0.0
     },
     "COFG": {
-      "price": 2272.8,
-      "display": "\u20b92,273",
-      "change": -0.8
+      "price": 2290.0,
+      "display": "\u20b92,290",
+      "change": -0.0
     },
     "ACN": {
       "price": 234.04,
@@ -58,14 +58,14 @@
       "change": 1.2
     },
     "CAP": {
-      "price": 131.8,
-      "display": "\u20ac132",
-      "change": 0.8
+      "price": 131.25,
+      "display": "\u20ac131",
+      "change": -0.4
     },
     "ATOS": {
-      "price": 29.18,
-      "display": "\u20ac29.18",
-      "change": 5.0
+      "price": 28.66,
+      "display": "\u20ac28.66",
+      "change": -1.8
     },
     "DXC": {
       "price": 14.58,
@@ -84,20 +84,20 @@
       "change": 0.86
     },
     "NIFTY_IT": {
-      "value": 32037.25,
-      "change": -0.19
+      "value": 32097.05,
+      "change": 1.09
     },
     "SP500": {
       "value": 7265.61,
       "change": -0.9
     },
     "USD_INR": {
-      "value": 93.6,
-      "change": -0.09
+      "value": 93.56,
+      "change": -0.13
     },
     "EUR_INR": {
-      "value": 98.69,
-      "change": -0.51
+      "value": 98.64,
+      "change": -0.56
     }
   },
   "historical": {
@@ -167,8 +167,7 @@
         2492.0,
         2471.0,
         2432.0,
-        2519.0,
-        2510.0
+        2519.0
       ],
       "dl": [
         "Dec 14",
@@ -183,8 +182,7 @@
         "Dec 28",
         "Dec 29",
         "Dec 30",
-        "Dec 31",
-        "Jan 1"
+        "Dec 31"
       ],
       "mp": [
         3548.0,
@@ -301,8 +299,7 @@
         1093.0,
         1088.0,
         1088.0,
-        1086.0,
-        1087.0
+        1086.0
       ],
       "dl": [
         "Dec 14",
@@ -317,8 +314,7 @@
         "Dec 28",
         "Dec 29",
         "Dec 30",
-        "Dec 31",
-        "Jan 1"
+        "Dec 31"
       ],
       "mp": [
         1350.0,
@@ -567,7 +563,7 @@
         1410.0,
         1400.0,
         1397.0,
-        1422.0
+        1434.0
       ],
       "dl": [
         "Dec 14",
@@ -582,7 +578,7 @@
         "Dec 28",
         "Dec 29",
         "Dec 30",
-        "Jan 1"
+        "Dec 31"
       ],
       "mp": [
         1383.0,
@@ -699,7 +695,6 @@
         183.0,
         183.0,
         188.0,
-        185.0,
         185.0
       ],
       "dl": [
@@ -715,8 +710,7 @@
         "Dec 28",
         "Dec 29",
         "Dec 30",
-        "Dec 31",
-        "Jan 1"
+        "Dec 31"
       ],
       "mp": [
         222.0,
@@ -833,8 +827,7 @@
         904.0,
         905.0,
         906.0,
-        918.0,
-        919.0
+        918.0
       ],
       "dl": [
         "Dec 14",
@@ -849,8 +842,7 @@
         "Dec 28",
         "Dec 29",
         "Dec 30",
-        "Dec 31",
-        "Jan 1"
+        "Dec 31"
       ],
       "mp": [
         571.0,
@@ -967,8 +959,7 @@
         4113.0,
         4066.0,
         4100.0,
-        4104.0,
-        4100.0
+        4104.0
       ],
       "dl": [
         "Dec 14",
@@ -983,8 +974,7 @@
         "Dec 28",
         "Dec 29",
         "Dec 30",
-        "Dec 31",
-        "Jan 1"
+        "Dec 31"
       ],
       "mp": [
         4724.0,
@@ -1101,8 +1091,7 @@
         2263.0,
         2257.0,
         2251.0,
-        2280.0,
-        2273.0
+        2280.0
       ],
       "dl": [
         "Dec 14",
@@ -1117,8 +1106,7 @@
         "Dec 28",
         "Dec 29",
         "Dec 30",
-        "Dec 31",
-        "Jan 1"
+        "Dec 31"
       ],
       "mp": [
         2232.0,
@@ -1235,8 +1223,7 @@
         6108.0,
         6108.0,
         6139.0,
-        6136.0,
-        6195.0
+        6136.0
       ],
       "dl": [
         "Dec 14",
@@ -1251,8 +1238,7 @@
         "Dec 28",
         "Dec 29",
         "Dec 30",
-        "Dec 31",
-        "Jan 1"
+        "Dec 31"
       ],
       "mp": [
         3924.0,
@@ -1369,8 +1355,7 @@
         2222.0,
         2248.0,
         2291.0,
-        2290.0,
-        2272.0
+        2290.0
       ],
       "dl": [
         "Dec 14",
@@ -1385,8 +1370,7 @@
         "Dec 28",
         "Dec 29",
         "Dec 30",
-        "Dec 31",
-        "Jan 1"
+        "Dec 31"
       ],
       "mp": [
         1075.0,
@@ -1634,7 +1618,8 @@
         130.0,
         130.0,
         131.0,
-        132.0
+        132.0,
+        131.0
       ],
       "dl": [
         "Dec 14",
@@ -1648,7 +1633,8 @@
         "Dec 24",
         "Dec 28",
         "Dec 29",
-        "Dec 30"
+        "Dec 30",
+        "Dec 31"
       ],
       "mp": [
         199.0,
@@ -1764,6 +1750,7 @@
         26.0,
         26.0,
         28.0,
+        29.0,
         29.0
       ],
       "dl": [
@@ -1778,7 +1765,8 @@
         "Dec 24",
         "Dec 28",
         "Dec 29",
-        "Dec 30"
+        "Dec 30",
+        "Dec 31"
       ],
       "mp": [
         141.0,
@@ -2096,13 +2084,40 @@
   },
   "news": [
     {
-      "time": "2026-12-30 17:53",
-      "tk": "INFY",
-      "src": "Livemint",
-      "cat": "DEAL",
-      "hl": "From Infosys intern in Bengaluru to Hugging Face co-founder: Now his AI startup clinched $12.9B buyout from Nvidia",
-      "detail": "Hugging Face co-founder Julien Chaumond once interned at Infosys in Bengaluru. Now his AI startup is set for a $12.9 billion Nvidia acquisition.",
-      "url": "https://www.livemint.com/companies/people/from-infosys-intern-in-bengaluru-to-hugging-face-co-founder-now-his-ai-startup-clinched-12-9b-buyout-from-nvidia-11798650007328.html"
+      "time": "2026-12-31 17:39",
+      "tk": "Sector",
+      "src": "Thedailyjagran.com",
+      "cat": "RESULTS",
+      "hl": "IT Industry Review 2026: AI Trade, FPI Outflow; Why Nifty IT Index Drops 15.91% | Outlook For 2027",
+      "detail": "IT Sector Review 2026 Indian IT stock corrected significantly throughout the year amid FPI outflow due to higher US bond yields and AI trade Nifty IT plunged over 15 per cent",
+      "url": "https://www.thedailyjagran.com/business/news/it-industry-review-2026-ai-trade-fpi-outflow-why-nifty-it-index-drops-15pc-outlook-for-2027-10342069"
+    },
+    {
+      "time": "2026-12-31 08:25",
+      "tk": "TCS",
+      "src": "BusinessLine",
+      "cat": "RESULTS",
+      "hl": "TCS shares gain 3% ahead of January 12 results",
+      "detail": "The move came a day after India\u2019s IT services company told stock exchanges it would announce results for the October-December quarter of FY27 on January 12, after market hours.",
+      "url": "https://www.thehindubusinessline.com/markets/stock-markets/tcs-shares-gain-3-ahead-of-january-12-results/article71875828.ece"
+    },
+    {
+      "time": "2026-12-31 06:05",
+      "tk": "Sector",
+      "src": "Insurance Journal",
+      "cat": "MACRO",
+      "hl": "Cyberattack on IT Provider Affects Dozens of Italian Financial Firms, Sources Say",
+      "detail": "Dozens of Italian financial firms were hit by a cyberattack on a shared IT services provider months ago, but have only recently notified customers that their data was stolen, according to people familiar with the matter and company documents. The \u2026",
+      "url": "https://www.insurancejournal.com/news/international/2026/12/31/897567.htm"
+    },
+    {
+      "time": "2026-12-31 07:23",
+      "tk": "Sector",
+      "src": "BusinessLine",
+      "cat": "RESULTS",
+      "hl": "India IT companies face weak demand, flat growth in December quarter",
+      "detail": "DAM Capital forecasts subdued December quarter IT services growth in India, with flat large-cap revenue, modest mid-sized gains, and currency-driven margins.",
+      "url": "https://www.thehindubusinessline.com/info-tech/india-it-companies-face-weak-demand-flat-growth-in-december-quarter/article71875712.ece"
     },
     {
       "time": "2026-12-30 17:44",
@@ -2114,15 +2129,6 @@
       "url": "https://www.livemint.com/companies/news/infosys-new-salary-structure-how-fy27-hikes-50-basic-pay-rule-may-affect-employees-salaries-what-we-know-11798650170989.html"
     },
     {
-      "time": "2026-12-30 15:13",
-      "tk": "TCS",
-      "src": "Economictimes.com",
-      "cat": "MACRO",
-      "hl": "Adani Ports hits the high notes as ITC, TCS drag in Nifty 50\u2019s 2026 scorecard",
-      "detail": "Adani Ports and Special Economic Zone was among the standout Nifty 50 performers in 2026, even as the benchmark slipped into negative territory. The stock gained 24.9% as of December 28, emerging as the best performing stock in the Nifty 50. Bharat Electronic\u2026",
-      "url": "https://m.economictimes.com/markets/stocks/news/adani-ports-hits-the-high-notes-as-itc-tcs-drag-in-nifty-50s-2026-scorecard/winners-circle/slideshow/137175528.cms"
-    },
-    {
       "time": "2026-12-30 13:16",
       "tk": "TCS",
       "src": "Livemint",
@@ -2130,15 +2136,6 @@
       "hl": "A billion-dollar cybersecurity business takes shape at Infosys",
       "detail": "Infosys\u2019s disclosure puts its cybersecurity business ahead of its bigger rival, Tata Consultancy Services.",
       "url": "https://www.livemint.com/companies/infosys-cybersecurity-revenue-nomura-tcs-wipro-hcltech-accenture-ai-deflation-11798615629181.html"
-    },
-    {
-      "time": "2026-12-30 18:21",
-      "tk": "Sector",
-      "src": "CNA",
-      "cat": "MACRO",
-      "hl": "Exclusive-Cyberattack on IT provider affects dozens of Italian financial firms, sources say",
-      "detail": "MILAN, Dec 30 : Dozens of Italian financial firms were hit by a cyberattack on a shared IT services provider months ago, but have only recently notified customers that their data was stolen, according to people familiar with the matter and company documents.T\u2026",
-      "url": "https://www.channelnewsasia.com/business/exclusive-cyberattack-it-provider-affects-dozens-italian-financial-firms-sources-say-6743606"
     }
   ],
   "quarterly": {
@@ -3097,8 +3094,8 @@
   "forex_rates": {
     "USD": 1.0,
     "EUR": 1.055186,
-    "JPY": 0.00614,
-    "CAD": 0.691262,
-    "INR": 0.010684
+    "JPY": 0.006152,
+    "CAD": 0.691372,
+    "INR": 0.010689
   }
 }
