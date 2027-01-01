@@ -1,6 +1,6 @@
 {
-  "updated": "2027-01-01T18:47:29.840053+00:00",
-  "updated_display": "01 Jan 2027, 18:47 UTC",
+  "updated": "2027-01-01T22:22:44.884721+00:00",
+  "updated_display": "01 Jan 2027, 22:22 UTC",
   "prices": {
     "TCS": {
       "price": 2518.9,
@@ -2084,6 +2084,15 @@
   },
   "news": [
     {
+      "time": "2026-12-31 20:48",
+      "tk": "INFY",
+      "src": "Digital Journal",
+      "cat": "ANALYST",
+      "hl": "Insurers expect AI to take the lead on more of their work",
+      "detail": "Integrating AI with older systems and addressing data quality problems are among insurers' biggest challenges, according to Infosys.\nThe post Insurers expect AI to take the lead on more of their work appeared first on Digital Journal.",
+      "url": "https://www.digitaljournal.com/article/insurers-expect-ai-to-take-the-lead-on-more-of-their-work/"
+    },
+    {
       "time": "2026-12-31 17:39",
       "tk": "Sector",
       "src": "Thedailyjagran.com",
@@ -3093,7 +3102,7 @@
   },
   "forex_rates": {
     "USD": 1.0,
-    "EUR": 1.055186,
+    "EUR": 1.054407,
     "JPY": 0.006152,
     "CAD": 0.691372,
     "INR": 0.010689
